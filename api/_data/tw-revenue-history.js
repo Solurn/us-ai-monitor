@@ -1,10 +1,250 @@
 window.twRevenueHistory = {
-  "generatedAt": "2026-11-10T22:08:27+08:00",
-  "latestPeriod": "115/10",
+  "generatedAt": "2026-12-02T20:35:41+08:00",
+  "latestPeriod": "115/11",
   "source": "MOPS 月營收彙總表",
   "periods": [
     {
-      "generatedAt": "2026-11-10T22:08:27+08:00",
+      "generatedAt": "2026-12-02T20:35:41+08:00",
+      "period": "115/11",
+      "source": "MOPS 月營收彙總表",
+      "filters": {
+        "markets": [
+          "sii",
+          "otc"
+        ],
+        "momThresholdPct": 30.0,
+        "yoyThresholdPct": 30.0,
+        "requirePositiveYtdYoy": true,
+        "requireNonNegativeMomYoy": true,
+        "excludedIndustryKeywords": [
+          "生技",
+          "建材營造",
+          "營建",
+          "金融"
+        ],
+        "publicIssueDateCutoff": "89/01/01"
+      },
+      "stats": {
+        "selected": 8,
+        "stories": 5,
+        "highs": 2,
+        "storyHighs": 1
+      },
+      "selected": [
+        {
+          "market": "上市",
+          "code": "3006",
+          "name": "晶豪科",
+          "industry": "半導體業",
+          "currentRevenue": 7171290,
+          "momPct": 9.55330000884518,
+          "yoyPct": 411.8408825204593,
+          "ytdYoyPct": 360.1606450826507,
+          "remark": "本期營收較前期成長係因產品市場供需因素所致",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 7904796,
+          "publicIssueDate": "89/04/21",
+          "businessDescription": "動、靜態隨機存取記憶體(DRAM/SRAM)、快閃記憶體(FLASH)\n類比積體電路、類比與數位混合積體電路\n與本公司業務相關之產品設計及研發之技術服務"
+        },
+        {
+          "market": "上櫃",
+          "code": "3228",
+          "name": "金麗科",
+          "industry": "半導體業",
+          "currentRevenue": 34797,
+          "momPct": 23.328017012227537,
+          "yoyPct": 71.99841826899313,
+          "ytdYoyPct": 16.292530613545367,
+          "remark": "115年11月單月營收較去年同期增加，係因去年同期營收基期較低，故增加比率高。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 92913,
+          "publicIssueDate": "91/11/11",
+          "businessDescription": "微控制器IC、嵌入式微處理器及網路單晶片IC等設計、製造及販賣"
+        },
+        {
+          "market": "上櫃",
+          "code": "4760",
+          "name": "勤凱科技",
+          "industry": "其他電子業",
+          "currentRevenue": 314870,
+          "momPct": 1.6723120788140438,
+          "yoyPct": 62.1461565794149,
+          "ytdYoyPct": 66.06795736329451,
+          "remark": "本月較去年同月份出貨量增加",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：314,870 千元",
+          "previousHighRevenue": 309691,
+          "publicIssueDate": "102/06/28",
+          "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
+        },
+        {
+          "market": "上市",
+          "code": "3168",
+          "name": "眾福科",
+          "industry": "光電業",
+          "currentRevenue": 426381,
+          "momPct": 12.885811866246591,
+          "yoyPct": 59.273301855781014,
+          "ytdYoyPct": 23.03717818567512,
+          "remark": "今年營收回穩。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 501142,
+          "publicIssueDate": "91/04/23",
+          "businessDescription": "液晶顯示器模組"
+        },
+        {
+          "market": "上櫃",
+          "code": "8109",
+          "name": "博大",
+          "industry": "電子零組件業",
+          "currentRevenue": 212196,
+          "momPct": 1.8244287263548855,
+          "yoyPct": 50.83057895298006,
+          "ytdYoyPct": 34.158165217169525,
+          "remark": "全球客戶出貨需求強勁,各領域產品皆呈現穩定成長",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 227249,
+          "publicIssueDate": "90/06/28",
+          "businessDescription": "各種電腦軟硬體及週邊設備暨零組件之製造、加工、買賣\n各種交直流電源供應器.轉換器.電信器材及其零組件之製造加工買賣\n資訊軟體服務業"
+        },
+        {
+          "market": "上市",
+          "code": "6830",
+          "name": "汎銓",
+          "industry": "其他電子業",
+          "currentRevenue": 275683,
+          "momPct": 8.195415245623055,
+          "yoyPct": 33.0876105511142,
+          "ytdYoyPct": 27.407039517841522,
+          "remark": "-",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：275,683 千元",
+          "previousHighRevenue": 264589,
+          "publicIssueDate": "110/03/11",
+          "businessDescription": "技術分析服務"
+        },
+        {
+          "market": "上櫃",
+          "code": "3625",
+          "name": "西勝",
+          "industry": "電腦及週邊設備業",
+          "currentRevenue": 33688,
+          "momPct": 60.99402628434886,
+          "yoyPct": 32.172002510985564,
+          "ytdYoyPct": 4.089649164488794,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 301503,
+          "publicIssueDate": "97/04/02",
+          "businessDescription": "鋰電池模組之研發、製造及銷售\n電池零件買賣\n電子材料買賣"
+        },
+        {
+          "market": "上櫃",
+          "code": "4972",
+          "name": "湯石照明",
+          "industry": "光電業",
+          "currentRevenue": 85970,
+          "momPct": 31.764886198176104,
+          "yoyPct": 28.734220811308607,
+          "ytdYoyPct": 10.304161053605098,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 128487,
+          "publicIssueDate": "99/09/07",
+          "businessDescription": "專業商用照明燈具設計及製造"
+        }
+      ],
+      "stories": [
+        {
+          "market": "上市",
+          "code": "3006",
+          "name": "晶豪科",
+          "industry": "半導體業",
+          "currentRevenue": 7171290,
+          "momPct": 9.55330000884518,
+          "yoyPct": 411.8408825204593,
+          "ytdYoyPct": 360.1606450826507,
+          "remark": "本期營收較前期成長係因產品市場供需因素所致",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 7904796,
+          "publicIssueDate": "89/04/21",
+          "businessDescription": "動、靜態隨機存取記憶體(DRAM/SRAM)、快閃記憶體(FLASH)\n類比積體電路、類比與數位混合積體電路\n與本公司業務相關之產品設計及研發之技術服務"
+        },
+        {
+          "market": "上櫃",
+          "code": "3228",
+          "name": "金麗科",
+          "industry": "半導體業",
+          "currentRevenue": 34797,
+          "momPct": 23.328017012227537,
+          "yoyPct": 71.99841826899313,
+          "ytdYoyPct": 16.292530613545367,
+          "remark": "115年11月單月營收較去年同期增加，係因去年同期營收基期較低，故增加比率高。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 92913,
+          "publicIssueDate": "91/11/11",
+          "businessDescription": "微控制器IC、嵌入式微處理器及網路單晶片IC等設計、製造及販賣"
+        },
+        {
+          "market": "上櫃",
+          "code": "4760",
+          "name": "勤凱科技",
+          "industry": "其他電子業",
+          "currentRevenue": 314870,
+          "momPct": 1.6723120788140438,
+          "yoyPct": 62.1461565794149,
+          "ytdYoyPct": 66.06795736329451,
+          "remark": "本月較去年同月份出貨量增加",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：314,870 千元",
+          "previousHighRevenue": 309691,
+          "publicIssueDate": "102/06/28",
+          "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
+        },
+        {
+          "market": "上市",
+          "code": "3168",
+          "name": "眾福科",
+          "industry": "光電業",
+          "currentRevenue": 426381,
+          "momPct": 12.885811866246591,
+          "yoyPct": 59.273301855781014,
+          "ytdYoyPct": 23.03717818567512,
+          "remark": "今年營收回穩。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 501142,
+          "publicIssueDate": "91/04/23",
+          "businessDescription": "液晶顯示器模組"
+        },
+        {
+          "market": "上櫃",
+          "code": "8109",
+          "name": "博大",
+          "industry": "電子零組件業",
+          "currentRevenue": 212196,
+          "momPct": 1.8244287263548855,
+          "yoyPct": 50.83057895298006,
+          "ytdYoyPct": 34.158165217169525,
+          "remark": "全球客戶出貨需求強勁,各領域產品皆呈現穩定成長",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 227249,
+          "publicIssueDate": "90/06/28",
+          "businessDescription": "各種電腦軟硬體及週邊設備暨零組件之製造、加工、買賣\n各種交直流電源供應器.轉換器.電信器材及其零組件之製造加工買賣\n資訊軟體服務業"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-02T20:35:44+08:00",
       "period": "115/10",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -27,8 +267,8 @@ window.twRevenueHistory = {
       "stats": {
         "selected": 212,
         "stories": 148,
-        "highs": 78,
-        "storyHighs": 56
+        "highs": 77,
+        "storyHighs": 55
       },
       "selected": [
         {
@@ -1721,9 +1961,9 @@ window.twRevenueHistory = {
           "yoyPct": 64.01821889150756,
           "ytdYoyPct": 66.5700393914921,
           "remark": "本月較去年同月份出貨量增加",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：309,691 千元",
-          "previousHighRevenue": 305090,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -5115,9 +5355,9 @@ window.twRevenueHistory = {
           "yoyPct": 64.01821889150756,
           "ytdYoyPct": 66.5700393914921,
           "remark": "本月較去年同月份出貨量增加",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：309,691 千元",
-          "previousHighRevenue": 305090,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -5796,7 +6036,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-11-10T22:08:30+08:00",
+      "generatedAt": "2026-12-02T20:35:47+08:00",
       "period": "115/9",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -5819,7 +6059,7 @@ window.twRevenueHistory = {
       "stats": {
         "selected": 199,
         "stories": 130,
-        "highs": 45,
+        "highs": 44,
         "storyHighs": 32
       },
       "selected": [
@@ -8409,9 +8649,9 @@ window.twRevenueHistory = {
           "yoyPct": 36.70812170938758,
           "ytdYoyPct": 24.382632198999907,
           "remark": "-",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：264,589 千元",
-          "previousHighRevenue": 254801,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 275683,
           "publicIssueDate": "110/03/11",
           "businessDescription": "技術分析服務"
         },
@@ -11092,7 +11332,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-11-10T22:08:32+08:00",
+      "generatedAt": "2026-12-02T20:35:51+08:00",
       "period": "115/8",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -12315,7 +12555,7 @@ window.twRevenueHistory = {
           "remark": "本月較去年同月份出貨量增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 309691,
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -14203,7 +14443,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 264589,
+          "previousHighRevenue": 275683,
           "publicIssueDate": "110/03/11",
           "businessDescription": "技術分析服務"
         },
@@ -15597,7 +15837,7 @@ window.twRevenueHistory = {
           "remark": "本月較去年同月份出貨量增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 309691,
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -16660,7 +16900,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-11-10T22:08:34+08:00",
+      "generatedAt": "2026-12-02T20:35:54+08:00",
       "period": "115/7",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -18091,7 +18331,7 @@ window.twRevenueHistory = {
           "remark": "本月較去年同月份出貨量增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 309691,
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -22301,7 +22541,7 @@ window.twRevenueHistory = {
           "remark": "本月較去年同月份出貨量增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 309691,
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -23428,7 +23668,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-11-10T22:08:35+08:00",
+      "generatedAt": "2026-12-02T20:35:57+08:00",
       "period": "115/6",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -25067,7 +25307,7 @@ window.twRevenueHistory = {
           "remark": "本月較去年同月份出貨量增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 309691,
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -29133,7 +29373,7 @@ window.twRevenueHistory = {
           "remark": "本月較去年同月份出貨量增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 309691,
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -30036,7 +30276,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-11-10T22:08:37+08:00",
+      "generatedAt": "2026-12-02T20:36:00+08:00",
       "period": "115/5",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -31275,7 +31515,7 @@ window.twRevenueHistory = {
           "remark": "本月較去年同月份出貨量增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 309691,
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -34109,7 +34349,7 @@ window.twRevenueHistory = {
           "remark": "本月較去年同月份出貨量增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 309691,
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -34612,7 +34852,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-11-10T22:08:39+08:00",
+      "generatedAt": "2026-12-02T20:36:03+08:00",
       "period": "115/4",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -38772,7 +39012,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-11-10T22:08:41+08:00",
+      "generatedAt": "2026-12-02T20:36:07+08:00",
       "period": "115/3",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -40107,7 +40347,7 @@ window.twRevenueHistory = {
           "remark": "本月較去年同月份出貨量增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 309691,
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
@@ -42187,7 +42427,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 264589,
+          "previousHighRevenue": 275683,
           "publicIssueDate": "110/03/11",
           "businessDescription": "技術分析服務"
         },
@@ -44781,7 +45021,7 @@ window.twRevenueHistory = {
           "remark": "本月較去年同月份出貨量增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 309691,
+          "previousHighRevenue": 314870,
           "publicIssueDate": "102/06/28",
           "businessDescription": "先進封裝接著、散熱材料及陶瓷元件導電材料設計製造及銷售"
         },
