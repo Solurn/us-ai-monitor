@@ -1,5 +1,5 @@
 window.twRevenueLatest = {
-  "generatedAt": "2026-12-02T20:35:41+08:00",
+  "generatedAt": "2026-12-03T21:31:22+08:00",
   "period": "115/11",
   "source": "MOPS 月營收彙總表",
   "filters": {
@@ -20,10 +20,10 @@ window.twRevenueLatest = {
     "publicIssueDateCutoff": "89/01/01"
   },
   "stats": {
-    "selected": 8,
-    "stories": 5,
-    "highs": 2,
-    "storyHighs": 1
+    "selected": 16,
+    "stories": 10,
+    "highs": 8,
+    "storyHighs": 5
   },
   "selected": [
     {
@@ -41,6 +41,54 @@ window.twRevenueLatest = {
       "previousHighRevenue": 7904796,
       "publicIssueDate": "89/04/21",
       "businessDescription": "動、靜態隨機存取記憶體(DRAM/SRAM)、快閃記憶體(FLASH)\n類比積體電路、類比與數位混合積體電路\n與本公司業務相關之產品設計及研發之技術服務"
+    },
+    {
+      "market": "上市",
+      "code": "6672",
+      "name": "騰輝電子-KY",
+      "industry": "電子零組件業",
+      "currentRevenue": 1289447,
+      "momPct": 9.959715312445104,
+      "yoyPct": 260.22801876223974,
+      "ytdYoyPct": 101.52104610669399,
+      "remark": "產品組合優化及漲價效應",
+      "allTimeHigh": true,
+      "allTimeHighNote": "創歷史新高：1,289,447 千元",
+      "previousHighRevenue": 1172654,
+      "publicIssueDate": "106/12/27",
+      "businessDescription": "生產與銷售印刷電路板所需使用之黏合片、銅箔基板和鋁基板"
+    },
+    {
+      "market": "上櫃",
+      "code": "6510",
+      "name": "精測",
+      "industry": "半導體業",
+      "currentRevenue": 801204,
+      "momPct": 14.122357586349827,
+      "yoyPct": 101.0085500963391,
+      "ytdYoyPct": 45.06415741498638,
+      "remark": "本月營收主要來自於AI、高效能運算（HPC）應用等先進製程帶動的測試需求持續擴大，致營收變動達50%以上。",
+      "allTimeHigh": true,
+      "allTimeHighNote": "創歷史新高：801,204 千元",
+      "previousHighRevenue": 702057,
+      "publicIssueDate": "103/10/30",
+      "businessDescription": "晶圓測試卡\nIC測試板\n技術服務與其他"
+    },
+    {
+      "market": "上市",
+      "code": "3563",
+      "name": "牧德",
+      "industry": "光電業",
+      "currentRevenue": 405385,
+      "momPct": 0.5090099471403211,
+      "yoyPct": 77.50459760049041,
+      "ytdYoyPct": 28.66771106460095,
+      "remark": "主係訂單量增加，致本期營收較去年同期成長。",
+      "allTimeHigh": true,
+      "allTimeHighNote": "創歷史新高：405,385 千元",
+      "previousHighRevenue": 403332,
+      "publicIssueDate": "96/05/29",
+      "businessDescription": "非接觸式機械視覺檢測系統設備"
     },
     {
       "market": "上櫃",
@@ -92,6 +140,22 @@ window.twRevenueLatest = {
     },
     {
       "market": "上櫃",
+      "code": "6680",
+      "name": "鑫創電子",
+      "industry": "電腦及週邊設備業",
+      "currentRevenue": 71883,
+      "momPct": 12.39270134621699,
+      "yoyPct": 53.08912788840379,
+      "ytdYoyPct": 19.536998962789298,
+      "remark": "本月較去年同期增加主要係因專案出貨量增加所致",
+      "allTimeHigh": false,
+      "allTimeHighNote": "",
+      "previousHighRevenue": 78709,
+      "publicIssueDate": "107/03/27",
+      "businessDescription": "智能車載電腦系統及嵌入式電腦產品\n工業自動化及邊緣運算AI電腦產品\n軍規強固智能運算及無人載具電腦產品之研發、製造與銷售"
+    },
+    {
+      "market": "上櫃",
       "code": "8109",
       "name": "博大",
       "industry": "電子零組件業",
@@ -105,6 +169,54 @@ window.twRevenueLatest = {
       "previousHighRevenue": 227249,
       "publicIssueDate": "90/06/28",
       "businessDescription": "各種電腦軟硬體及週邊設備暨零組件之製造、加工、買賣\n各種交直流電源供應器.轉換器.電信器材及其零組件之製造加工買賣\n資訊軟體服務業"
+    },
+    {
+      "market": "上櫃",
+      "code": "4749",
+      "name": "新應材",
+      "industry": "半導體業",
+      "currentRevenue": 541170,
+      "momPct": 21.429228549567277,
+      "yoyPct": 48.062522400759505,
+      "ytdYoyPct": 22.93207719923861,
+      "remark": "-",
+      "allTimeHigh": true,
+      "allTimeHighNote": "創歷史新高：541,170 千元",
+      "previousHighRevenue": 484959,
+      "publicIssueDate": "110/09/01",
+      "businessDescription": "電子材料批發業\n其他化學製品製造業\n資源回收業"
+    },
+    {
+      "market": "上市",
+      "code": "4555",
+      "name": "氣立",
+      "industry": "電機機械",
+      "currentRevenue": 174240,
+      "momPct": 7.028999305884015,
+      "yoyPct": 44.117914657447,
+      "ytdYoyPct": 21.866570425611346,
+      "remark": "-",
+      "allTimeHigh": false,
+      "allTimeHighNote": "",
+      "previousHighRevenue": 201926,
+      "publicIssueDate": "103/07/24",
+      "businessDescription": "氣動執行元件\n氣動控制元件\n氣源處理元件及氣動輔助元件之研發,生產及銷售"
+    },
+    {
+      "market": "上櫃",
+      "code": "6877",
+      "name": "鏵友益",
+      "industry": "其他電子業",
+      "currentRevenue": 102601,
+      "momPct": 39.52296123040102,
+      "yoyPct": 36.33053854024104,
+      "ytdYoyPct": 0.8349679687057089,
+      "remark": "本月增加係因出貨增加所致",
+      "allTimeHigh": true,
+      "allTimeHighNote": "創歷史新高：102,601 千元",
+      "previousHighRevenue": 76890,
+      "publicIssueDate": "110/12/07",
+      "businessDescription": "AOI檢測設備\n智能自動化設備\nOEM設備"
     },
     {
       "market": "上市",
@@ -153,6 +265,22 @@ window.twRevenueLatest = {
       "previousHighRevenue": 128487,
       "publicIssueDate": "99/09/07",
       "businessDescription": "專業商用照明燈具設計及製造"
+    },
+    {
+      "market": "上櫃",
+      "code": "6690",
+      "name": "安碁資訊",
+      "industry": "數位雲端",
+      "currentRevenue": 292355,
+      "momPct": 38.9704903694408,
+      "yoyPct": 25.792238749456782,
+      "ytdYoyPct": 13.85798490485573,
+      "remark": "-",
+      "allTimeHigh": true,
+      "allTimeHighNote": "創歷史新高：292,355 千元",
+      "previousHighRevenue": 265300,
+      "publicIssueDate": "107/06/13",
+      "businessDescription": "資訊安全管理服務"
     }
   ],
   "stories": [
@@ -171,6 +299,54 @@ window.twRevenueLatest = {
       "previousHighRevenue": 7904796,
       "publicIssueDate": "89/04/21",
       "businessDescription": "動、靜態隨機存取記憶體(DRAM/SRAM)、快閃記憶體(FLASH)\n類比積體電路、類比與數位混合積體電路\n與本公司業務相關之產品設計及研發之技術服務"
+    },
+    {
+      "market": "上市",
+      "code": "6672",
+      "name": "騰輝電子-KY",
+      "industry": "電子零組件業",
+      "currentRevenue": 1289447,
+      "momPct": 9.959715312445104,
+      "yoyPct": 260.22801876223974,
+      "ytdYoyPct": 101.52104610669399,
+      "remark": "產品組合優化及漲價效應",
+      "allTimeHigh": true,
+      "allTimeHighNote": "創歷史新高：1,289,447 千元",
+      "previousHighRevenue": 1172654,
+      "publicIssueDate": "106/12/27",
+      "businessDescription": "生產與銷售印刷電路板所需使用之黏合片、銅箔基板和鋁基板"
+    },
+    {
+      "market": "上櫃",
+      "code": "6510",
+      "name": "精測",
+      "industry": "半導體業",
+      "currentRevenue": 801204,
+      "momPct": 14.122357586349827,
+      "yoyPct": 101.0085500963391,
+      "ytdYoyPct": 45.06415741498638,
+      "remark": "本月營收主要來自於AI、高效能運算（HPC）應用等先進製程帶動的測試需求持續擴大，致營收變動達50%以上。",
+      "allTimeHigh": true,
+      "allTimeHighNote": "創歷史新高：801,204 千元",
+      "previousHighRevenue": 702057,
+      "publicIssueDate": "103/10/30",
+      "businessDescription": "晶圓測試卡\nIC測試板\n技術服務與其他"
+    },
+    {
+      "market": "上市",
+      "code": "3563",
+      "name": "牧德",
+      "industry": "光電業",
+      "currentRevenue": 405385,
+      "momPct": 0.5090099471403211,
+      "yoyPct": 77.50459760049041,
+      "ytdYoyPct": 28.66771106460095,
+      "remark": "主係訂單量增加，致本期營收較去年同期成長。",
+      "allTimeHigh": true,
+      "allTimeHighNote": "創歷史新高：405,385 千元",
+      "previousHighRevenue": 403332,
+      "publicIssueDate": "96/05/29",
+      "businessDescription": "非接觸式機械視覺檢測系統設備"
     },
     {
       "market": "上櫃",
@@ -222,6 +398,22 @@ window.twRevenueLatest = {
     },
     {
       "market": "上櫃",
+      "code": "6680",
+      "name": "鑫創電子",
+      "industry": "電腦及週邊設備業",
+      "currentRevenue": 71883,
+      "momPct": 12.39270134621699,
+      "yoyPct": 53.08912788840379,
+      "ytdYoyPct": 19.536998962789298,
+      "remark": "本月較去年同期增加主要係因專案出貨量增加所致",
+      "allTimeHigh": false,
+      "allTimeHighNote": "",
+      "previousHighRevenue": 78709,
+      "publicIssueDate": "107/03/27",
+      "businessDescription": "智能車載電腦系統及嵌入式電腦產品\n工業自動化及邊緣運算AI電腦產品\n軍規強固智能運算及無人載具電腦產品之研發、製造與銷售"
+    },
+    {
+      "market": "上櫃",
       "code": "8109",
       "name": "博大",
       "industry": "電子零組件業",
@@ -235,6 +427,22 @@ window.twRevenueLatest = {
       "previousHighRevenue": 227249,
       "publicIssueDate": "90/06/28",
       "businessDescription": "各種電腦軟硬體及週邊設備暨零組件之製造、加工、買賣\n各種交直流電源供應器.轉換器.電信器材及其零組件之製造加工買賣\n資訊軟體服務業"
+    },
+    {
+      "market": "上櫃",
+      "code": "6877",
+      "name": "鏵友益",
+      "industry": "其他電子業",
+      "currentRevenue": 102601,
+      "momPct": 39.52296123040102,
+      "yoyPct": 36.33053854024104,
+      "ytdYoyPct": 0.8349679687057089,
+      "remark": "本月增加係因出貨增加所致",
+      "allTimeHigh": true,
+      "allTimeHighNote": "創歷史新高：102,601 千元",
+      "previousHighRevenue": 76890,
+      "publicIssueDate": "110/12/07",
+      "businessDescription": "AOI檢測設備\n智能自動化設備\nOEM設備"
     }
   ]
 };
