@@ -1,10 +1,10 @@
 window.twRevenueHistory = {
-  "generatedAt": "2026-12-03T21:31:22+08:00",
+  "generatedAt": "2026-12-04T21:01:34+08:00",
   "latestPeriod": "115/11",
   "source": "MOPS 月營收彙總表",
   "periods": [
     {
-      "generatedAt": "2026-12-03T21:31:22+08:00",
+      "generatedAt": "2026-12-04T21:01:34+08:00",
       "period": "115/11",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -25,12 +25,28 @@ window.twRevenueHistory = {
         "publicIssueDateCutoff": "89/01/01"
       },
       "stats": {
-        "selected": 16,
-        "stories": 10,
-        "highs": 8,
-        "storyHighs": 5
+        "selected": 38,
+        "stories": 24,
+        "highs": 22,
+        "storyHighs": 15
       },
       "selected": [
+        {
+          "market": "上櫃",
+          "code": "3693",
+          "name": "營邦",
+          "industry": "電腦及週邊設備業",
+          "currentRevenue": 2047347,
+          "momPct": 3.761226435318856,
+          "yoyPct": 432.6251079638282,
+          "ytdYoyPct": 76.5031180976676,
+          "remark": "主要係受惠於伺服器相關應用需求持續成長，帶動市場需求增加，客戶訂單量隨之提升。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,047,347 千元",
+          "previousHighRevenue": 1973133,
+          "publicIssueDate": "98/09/28",
+          "businessDescription": "產業用電腦及伺服器用機箱類\n存儲平台類\n系統平台類"
+        },
         {
           "market": "上市",
           "code": "3006",
@@ -46,6 +62,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 7904796,
           "publicIssueDate": "89/04/21",
           "businessDescription": "動、靜態隨機存取記憶體(DRAM/SRAM)、快閃記憶體(FLASH)\n類比積體電路、類比與數位混合積體電路\n與本公司業務相關之產品設計及研發之技術服務"
+        },
+        {
+          "market": "上市",
+          "code": "6581",
+          "name": "鋼聯",
+          "industry": "綠能環保",
+          "currentRevenue": 313578,
+          "momPct": 237.8672786630895,
+          "yoyPct": 326.5554860298719,
+          "ytdYoyPct": 18.639501147667993,
+          "remark": "今年11月銷貨數量較去年11月增加。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 387939,
+          "publicIssueDate": "105/05/19",
+          "businessDescription": "廢棄物清除再利用\n銷售氧化鋅"
         },
         {
           "market": "上市",
@@ -65,6 +97,86 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "3081",
+          "name": "聯亞",
+          "industry": "通信網路業",
+          "currentRevenue": 635968,
+          "momPct": 11.551023128707591,
+          "yoyPct": 202.4386532242724,
+          "ytdYoyPct": 148.14553397851492,
+          "remark": "數據中心產品出貨量較同期增加",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：635,968 千元",
+          "previousHighRevenue": 570114,
+          "publicIssueDate": "103/03/20",
+          "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
+        },
+        {
+          "market": "上市",
+          "code": "3167",
+          "name": "大量",
+          "industry": "電機機械",
+          "currentRevenue": 1428007,
+          "momPct": 4.16398598899135,
+          "yoyPct": 190.9614926169902,
+          "ytdYoyPct": 149.54231887784968,
+          "remark": "主係因客戶需求量增加所致",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：1,428,007 千元",
+          "previousHighRevenue": 1370922,
+          "publicIssueDate": "91/04/24",
+          "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
+        },
+        {
+          "market": "上櫃",
+          "code": "6654",
+          "name": "天正國際",
+          "industry": "其他電子業",
+          "currentRevenue": 122102,
+          "momPct": 9.7516471465938,
+          "yoyPct": 181.30212413030458,
+          "ytdYoyPct": 164.08924775580738,
+          "remark": "主係因為客戶需求增加及新設備出貨所致",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 144050,
+          "publicIssueDate": "106/08/17",
+          "businessDescription": "電阻、電容及電感測試包裝機、電感層間耐壓測試機\nLED分選機、打孔機、各式機械自動化設備開發、製造及銷售"
+        },
+        {
+          "market": "上櫃",
+          "code": "5274",
+          "name": "信驊",
+          "industry": "半導體業",
+          "currentRevenue": 2106515,
+          "momPct": 3.792066528935189,
+          "yoyPct": 150.68964450283713,
+          "ytdYoyPct": 94.09683414425605,
+          "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,106,515 千元",
+          "previousHighRevenue": 2029553,
+          "publicIssueDate": "101/01/11",
+          "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
+        },
+        {
+          "market": "上市",
+          "code": "2432",
+          "name": "倚天酷碁-創",
+          "industry": "電腦及週邊設備業",
+          "currentRevenue": 639717,
+          "momPct": 23.73708164650859,
+          "yoyPct": 118.86155330438977,
+          "ytdYoyPct": 75.00986397146886,
+          "remark": "本月營收及本年累計營收較去年同期增加，主係電腦周邊及智慧生活周邊產品挹注成長所致。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 675179,
+          "publicIssueDate": "111/09/30",
+          "businessDescription": "電信加值網路業務、電腦軟硬體應用系統之設計、銷售、出租\n電腦創新週邊商品與生活智慧產品之銷售"
+        },
+        {
+          "market": "上櫃",
           "code": "6510",
           "name": "精測",
           "industry": "半導體業",
@@ -78,6 +190,38 @@ window.twRevenueHistory = {
           "previousHighRevenue": 702057,
           "publicIssueDate": "103/10/30",
           "businessDescription": "晶圓測試卡\nIC測試板\n技術服務與其他"
+        },
+        {
+          "market": "上市",
+          "code": "3090",
+          "name": "日電貿",
+          "industry": "電子零組件業",
+          "currentRevenue": 2522172,
+          "momPct": 25.06443701535877,
+          "yoyPct": 96.51792733695851,
+          "ytdYoyPct": 37.71011089930099,
+          "remark": "被動元件市場需求增加。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,522,172 千元",
+          "previousHighRevenue": 2095232,
+          "publicIssueDate": "91/04/16",
+          "businessDescription": "電子零件組件及其材料之製造加工及買賣業務。\n電腦週邊設備之製造加工買賣及軟體程式設計業務。\n前各項有關產品之進出口貿易業務。"
+        },
+        {
+          "market": "上櫃",
+          "code": "6739",
+          "name": "竹陞科技",
+          "industry": "其他電子業",
+          "currentRevenue": 165287,
+          "momPct": 3.049970385610524,
+          "yoyPct": 94.12414117094369,
+          "ytdYoyPct": 96.78886360057031,
+          "remark": "因客戶產線升級需求",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：165,287 千元",
+          "previousHighRevenue": 160395,
+          "publicIssueDate": "108/06/10",
+          "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
         {
           "market": "上市",
@@ -113,6 +257,54 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "3689",
+          "name": "湧德",
+          "industry": "電子零組件業",
+          "currentRevenue": 930840,
+          "momPct": 26.871540588834204,
+          "yoyPct": 71.65555293284551,
+          "ytdYoyPct": 49.49854832222525,
+          "remark": "本年度營收新增浙江榆陽電子股份有限公司營收",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：930,840 千元",
+          "previousHighRevenue": 842762,
+          "publicIssueDate": "98/09/15",
+          "businessDescription": "整合型訊號連接器"
+        },
+        {
+          "market": "上櫃",
+          "code": "3324",
+          "name": "雙鴻",
+          "industry": "其他電子業",
+          "currentRevenue": 4186386,
+          "momPct": 24.151165759738934,
+          "yoyPct": 71.31986799846784,
+          "ytdYoyPct": 69.11545866507487,
+          "remark": "成長動能來自 AI 伺服器液冷散熱系統市佔率持續攀升",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：4,186,386 千元",
+          "previousHighRevenue": 3765466,
+          "publicIssueDate": "92/08/26",
+          "businessDescription": "散熱模組"
+        },
+        {
+          "market": "上市",
+          "code": "4961",
+          "name": "天鈺",
+          "industry": "半導體業",
+          "currentRevenue": 2282182,
+          "momPct": 9.627474047212912,
+          "yoyPct": 71.30617673904689,
+          "ytdYoyPct": 23.628176238027446,
+          "remark": "本月營收較去年同期增加主係顯示器驅動IC出貨量增加所致",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2290904,
+          "publicIssueDate": "99/07/22",
+          "businessDescription": "積體電路設計業"
+        },
+        {
+          "market": "上櫃",
           "code": "4760",
           "name": "勤凱科技",
           "industry": "其他電子業",
@@ -144,6 +336,22 @@ window.twRevenueHistory = {
           "businessDescription": "液晶顯示器模組"
         },
         {
+          "market": "上市",
+          "code": "3189",
+          "name": "景碩",
+          "industry": "半導體業",
+          "currentRevenue": 5472054,
+          "momPct": 1.9466931367748945,
+          "yoyPct": 55.39502519322664,
+          "ytdYoyPct": 37.345681063481585,
+          "remark": "主係因客戶訂單需求增加所致",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：5,472,054 千元",
+          "previousHighRevenue": 5367564,
+          "publicIssueDate": "91/06/10",
+          "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
+        },
+        {
           "market": "上櫃",
           "code": "6680",
           "name": "鑫創電子",
@@ -158,6 +366,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 78709,
           "publicIssueDate": "107/03/27",
           "businessDescription": "智能車載電腦系統及嵌入式電腦產品\n工業自動化及邊緣運算AI電腦產品\n軍規強固智能運算及無人載具電腦產品之研發、製造與銷售"
+        },
+        {
+          "market": "上市",
+          "code": "8070",
+          "name": "長華*",
+          "industry": "電子通路業",
+          "currentRevenue": 2522963,
+          "momPct": 10.126505477160746,
+          "yoyPct": 52.73624672562707,
+          "ytdYoyPct": 31.69098353869112,
+          "remark": "主要係半導體市場需求增加、產品銷售收入成長及設備銷售收入挹注所致。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,522,963 千元",
+          "previousHighRevenue": 2295985,
+          "publicIssueDate": "91/05/23",
+          "businessDescription": "半導體封裝材料之銷售\n封裝機器設備之買賣與安裝\n提供封裝技術服務"
         },
         {
           "market": "上櫃",
@@ -177,6 +401,22 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "6548",
+          "name": "長科*",
+          "industry": "半導體業",
+          "currentRevenue": 1739717,
+          "momPct": 1.4473764006680288,
+          "yoyPct": 49.02875694938194,
+          "ytdYoyPct": 33.779512525383765,
+          "remark": "-",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：1,739,717 千元",
+          "previousHighRevenue": 1714896,
+          "publicIssueDate": "104/06/15",
+          "businessDescription": "導線架製造"
+        },
+        {
+          "market": "上櫃",
           "code": "4749",
           "name": "新應材",
           "industry": "半導體業",
@@ -190,6 +430,38 @@ window.twRevenueHistory = {
           "previousHighRevenue": 484959,
           "publicIssueDate": "110/09/01",
           "businessDescription": "電子材料批發業\n其他化學製品製造業\n資源回收業"
+        },
+        {
+          "market": "上櫃",
+          "code": "6651",
+          "name": "全宇昕",
+          "industry": "半導體業",
+          "currentRevenue": 173972,
+          "momPct": 3.265863358461447,
+          "yoyPct": 46.761036265933306,
+          "ytdYoyPct": 24.97127531855027,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 186686,
+          "publicIssueDate": "106/08/08",
+          "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
+        },
+        {
+          "market": "上市",
+          "code": "3413",
+          "name": "京鼎",
+          "industry": "半導體業",
+          "currentRevenue": 2507483,
+          "momPct": 10.472853452746156,
+          "yoyPct": 44.525265147301496,
+          "ytdYoyPct": 21.927604523650796,
+          "remark": "-",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,507,483 千元",
+          "previousHighRevenue": 2450864,
+          "publicIssueDate": "93/06/17",
+          "businessDescription": "半導體設備、次系統及系統整合\n平面顯示器設備、次系統及系統整合"
         },
         {
           "market": "上市",
@@ -208,6 +480,54 @@ window.twRevenueHistory = {
           "businessDescription": "氣動執行元件\n氣動控制元件\n氣源處理元件及氣動輔助元件之研發,生產及銷售"
         },
         {
+          "market": "上市",
+          "code": "4919",
+          "name": "新唐",
+          "industry": "半導體業",
+          "currentRevenue": 3301701,
+          "momPct": 22.484645370759207,
+          "yoyPct": 43.996854635487495,
+          "ytdYoyPct": 6.2346626836416075,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 3901456,
+          "publicIssueDate": "98/12/15",
+          "businessDescription": "一般IC產品\n六吋晶圓廠產品生產，測試及代工業務"
+        },
+        {
+          "market": "上櫃",
+          "code": "6683",
+          "name": "雍智科技",
+          "industry": "半導體業",
+          "currentRevenue": 272557,
+          "momPct": 6.149544139239077,
+          "yoyPct": 39.85816985750279,
+          "ytdYoyPct": 31.320121179055565,
+          "remark": "-",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：272,557 千元",
+          "previousHighRevenue": 256767,
+          "publicIssueDate": "107/04/13",
+          "businessDescription": "IC測試載板"
+        },
+        {
+          "market": "上市",
+          "code": "6776",
+          "name": "展碁國際",
+          "industry": "電子通路業",
+          "currentRevenue": 3628740,
+          "momPct": 0.7553723620622873,
+          "yoyPct": 39.35986647530995,
+          "ytdYoyPct": 36.075387620726644,
+          "remark": "-",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：3,628,740 千元",
+          "previousHighRevenue": 3601535,
+          "publicIssueDate": "109/01/06",
+          "businessDescription": "系統資訊及數位娛樂產品\n電腦軟體\n其他"
+        },
+        {
           "market": "上櫃",
           "code": "6877",
           "name": "鏵友益",
@@ -222,6 +542,38 @@ window.twRevenueHistory = {
           "previousHighRevenue": 76890,
           "publicIssueDate": "110/12/07",
           "businessDescription": "AOI檢測設備\n智能自動化設備\nOEM設備"
+        },
+        {
+          "market": "上市",
+          "code": "6525",
+          "name": "捷敏-KY",
+          "industry": "半導體業",
+          "currentRevenue": 599332,
+          "momPct": 2.40632619620025,
+          "yoyPct": 36.23194335526839,
+          "ytdYoyPct": 23.515333384833607,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 614164,
+          "publicIssueDate": "105/01/19",
+          "businessDescription": "功率半導體封裝測試"
+        },
+        {
+          "market": "上櫃",
+          "code": "6532",
+          "name": "瑞耘",
+          "industry": "半導體業",
+          "currentRevenue": 85595,
+          "momPct": 8.25902738253336,
+          "yoyPct": 35.071800536531484,
+          "ytdYoyPct": 26.14223022134972,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 87975,
+          "publicIssueDate": "104/04/24",
+          "businessDescription": "半導體零組件\n系統設備"
         },
         {
           "market": "上市",
@@ -290,6 +642,22 @@ window.twRevenueHistory = {
       ],
       "stories": [
         {
+          "market": "上櫃",
+          "code": "3693",
+          "name": "營邦",
+          "industry": "電腦及週邊設備業",
+          "currentRevenue": 2047347,
+          "momPct": 3.761226435318856,
+          "yoyPct": 432.6251079638282,
+          "ytdYoyPct": 76.5031180976676,
+          "remark": "主要係受惠於伺服器相關應用需求持續成長，帶動市場需求增加，客戶訂單量隨之提升。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,047,347 千元",
+          "previousHighRevenue": 1973133,
+          "publicIssueDate": "98/09/28",
+          "businessDescription": "產業用電腦及伺服器用機箱類\n存儲平台類\n系統平台類"
+        },
+        {
           "market": "上市",
           "code": "3006",
           "name": "晶豪科",
@@ -304,6 +672,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 7904796,
           "publicIssueDate": "89/04/21",
           "businessDescription": "動、靜態隨機存取記憶體(DRAM/SRAM)、快閃記憶體(FLASH)\n類比積體電路、類比與數位混合積體電路\n與本公司業務相關之產品設計及研發之技術服務"
+        },
+        {
+          "market": "上市",
+          "code": "6581",
+          "name": "鋼聯",
+          "industry": "綠能環保",
+          "currentRevenue": 313578,
+          "momPct": 237.8672786630895,
+          "yoyPct": 326.5554860298719,
+          "ytdYoyPct": 18.639501147667993,
+          "remark": "今年11月銷貨數量較去年11月增加。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 387939,
+          "publicIssueDate": "105/05/19",
+          "businessDescription": "廢棄物清除再利用\n銷售氧化鋅"
         },
         {
           "market": "上市",
@@ -323,6 +707,86 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "3081",
+          "name": "聯亞",
+          "industry": "通信網路業",
+          "currentRevenue": 635968,
+          "momPct": 11.551023128707591,
+          "yoyPct": 202.4386532242724,
+          "ytdYoyPct": 148.14553397851492,
+          "remark": "數據中心產品出貨量較同期增加",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：635,968 千元",
+          "previousHighRevenue": 570114,
+          "publicIssueDate": "103/03/20",
+          "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
+        },
+        {
+          "market": "上市",
+          "code": "3167",
+          "name": "大量",
+          "industry": "電機機械",
+          "currentRevenue": 1428007,
+          "momPct": 4.16398598899135,
+          "yoyPct": 190.9614926169902,
+          "ytdYoyPct": 149.54231887784968,
+          "remark": "主係因客戶需求量增加所致",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：1,428,007 千元",
+          "previousHighRevenue": 1370922,
+          "publicIssueDate": "91/04/24",
+          "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
+        },
+        {
+          "market": "上櫃",
+          "code": "6654",
+          "name": "天正國際",
+          "industry": "其他電子業",
+          "currentRevenue": 122102,
+          "momPct": 9.7516471465938,
+          "yoyPct": 181.30212413030458,
+          "ytdYoyPct": 164.08924775580738,
+          "remark": "主係因為客戶需求增加及新設備出貨所致",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 144050,
+          "publicIssueDate": "106/08/17",
+          "businessDescription": "電阻、電容及電感測試包裝機、電感層間耐壓測試機\nLED分選機、打孔機、各式機械自動化設備開發、製造及銷售"
+        },
+        {
+          "market": "上櫃",
+          "code": "5274",
+          "name": "信驊",
+          "industry": "半導體業",
+          "currentRevenue": 2106515,
+          "momPct": 3.792066528935189,
+          "yoyPct": 150.68964450283713,
+          "ytdYoyPct": 94.09683414425605,
+          "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,106,515 千元",
+          "previousHighRevenue": 2029553,
+          "publicIssueDate": "101/01/11",
+          "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
+        },
+        {
+          "market": "上市",
+          "code": "2432",
+          "name": "倚天酷碁-創",
+          "industry": "電腦及週邊設備業",
+          "currentRevenue": 639717,
+          "momPct": 23.73708164650859,
+          "yoyPct": 118.86155330438977,
+          "ytdYoyPct": 75.00986397146886,
+          "remark": "本月營收及本年累計營收較去年同期增加，主係電腦周邊及智慧生活周邊產品挹注成長所致。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 675179,
+          "publicIssueDate": "111/09/30",
+          "businessDescription": "電信加值網路業務、電腦軟硬體應用系統之設計、銷售、出租\n電腦創新週邊商品與生活智慧產品之銷售"
+        },
+        {
+          "market": "上櫃",
           "code": "6510",
           "name": "精測",
           "industry": "半導體業",
@@ -336,6 +800,38 @@ window.twRevenueHistory = {
           "previousHighRevenue": 702057,
           "publicIssueDate": "103/10/30",
           "businessDescription": "晶圓測試卡\nIC測試板\n技術服務與其他"
+        },
+        {
+          "market": "上市",
+          "code": "3090",
+          "name": "日電貿",
+          "industry": "電子零組件業",
+          "currentRevenue": 2522172,
+          "momPct": 25.06443701535877,
+          "yoyPct": 96.51792733695851,
+          "ytdYoyPct": 37.71011089930099,
+          "remark": "被動元件市場需求增加。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,522,172 千元",
+          "previousHighRevenue": 2095232,
+          "publicIssueDate": "91/04/16",
+          "businessDescription": "電子零件組件及其材料之製造加工及買賣業務。\n電腦週邊設備之製造加工買賣及軟體程式設計業務。\n前各項有關產品之進出口貿易業務。"
+        },
+        {
+          "market": "上櫃",
+          "code": "6739",
+          "name": "竹陞科技",
+          "industry": "其他電子業",
+          "currentRevenue": 165287,
+          "momPct": 3.049970385610524,
+          "yoyPct": 94.12414117094369,
+          "ytdYoyPct": 96.78886360057031,
+          "remark": "因客戶產線升級需求",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：165,287 千元",
+          "previousHighRevenue": 160395,
+          "publicIssueDate": "108/06/10",
+          "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
         {
           "market": "上市",
@@ -371,6 +867,54 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "3689",
+          "name": "湧德",
+          "industry": "電子零組件業",
+          "currentRevenue": 930840,
+          "momPct": 26.871540588834204,
+          "yoyPct": 71.65555293284551,
+          "ytdYoyPct": 49.49854832222525,
+          "remark": "本年度營收新增浙江榆陽電子股份有限公司營收",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：930,840 千元",
+          "previousHighRevenue": 842762,
+          "publicIssueDate": "98/09/15",
+          "businessDescription": "整合型訊號連接器"
+        },
+        {
+          "market": "上櫃",
+          "code": "3324",
+          "name": "雙鴻",
+          "industry": "其他電子業",
+          "currentRevenue": 4186386,
+          "momPct": 24.151165759738934,
+          "yoyPct": 71.31986799846784,
+          "ytdYoyPct": 69.11545866507487,
+          "remark": "成長動能來自 AI 伺服器液冷散熱系統市佔率持續攀升",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：4,186,386 千元",
+          "previousHighRevenue": 3765466,
+          "publicIssueDate": "92/08/26",
+          "businessDescription": "散熱模組"
+        },
+        {
+          "market": "上市",
+          "code": "4961",
+          "name": "天鈺",
+          "industry": "半導體業",
+          "currentRevenue": 2282182,
+          "momPct": 9.627474047212912,
+          "yoyPct": 71.30617673904689,
+          "ytdYoyPct": 23.628176238027446,
+          "remark": "本月營收較去年同期增加主係顯示器驅動IC出貨量增加所致",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2290904,
+          "publicIssueDate": "99/07/22",
+          "businessDescription": "積體電路設計業"
+        },
+        {
+          "market": "上櫃",
           "code": "4760",
           "name": "勤凱科技",
           "industry": "其他電子業",
@@ -402,6 +946,22 @@ window.twRevenueHistory = {
           "businessDescription": "液晶顯示器模組"
         },
         {
+          "market": "上市",
+          "code": "3189",
+          "name": "景碩",
+          "industry": "半導體業",
+          "currentRevenue": 5472054,
+          "momPct": 1.9466931367748945,
+          "yoyPct": 55.39502519322664,
+          "ytdYoyPct": 37.345681063481585,
+          "remark": "主係因客戶訂單需求增加所致",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：5,472,054 千元",
+          "previousHighRevenue": 5367564,
+          "publicIssueDate": "91/06/10",
+          "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
+        },
+        {
           "market": "上櫃",
           "code": "6680",
           "name": "鑫創電子",
@@ -416,6 +976,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 78709,
           "publicIssueDate": "107/03/27",
           "businessDescription": "智能車載電腦系統及嵌入式電腦產品\n工業自動化及邊緣運算AI電腦產品\n軍規強固智能運算及無人載具電腦產品之研發、製造與銷售"
+        },
+        {
+          "market": "上市",
+          "code": "8070",
+          "name": "長華*",
+          "industry": "電子通路業",
+          "currentRevenue": 2522963,
+          "momPct": 10.126505477160746,
+          "yoyPct": 52.73624672562707,
+          "ytdYoyPct": 31.69098353869112,
+          "remark": "主要係半導體市場需求增加、產品銷售收入成長及設備銷售收入挹注所致。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,522,963 千元",
+          "previousHighRevenue": 2295985,
+          "publicIssueDate": "91/05/23",
+          "businessDescription": "半導體封裝材料之銷售\n封裝機器設備之買賣與安裝\n提供封裝技術服務"
         },
         {
           "market": "上櫃",
@@ -452,7 +1028,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-03T21:31:24+08:00",
+      "generatedAt": "2026-12-04T21:01:37+08:00",
       "period": "115/10",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -475,8 +1051,8 @@ window.twRevenueHistory = {
       "stats": {
         "selected": 212,
         "stories": 148,
-        "highs": 74,
-        "storyHighs": 52
+        "highs": 64,
+        "storyHighs": 45
       },
       "selected": [
         {
@@ -841,9 +1417,9 @@ window.twRevenueHistory = {
           "yoyPct": 231.86998570347322,
           "ytdYoyPct": 55.43319104476279,
           "remark": "主要係受惠於伺服器相關應用需求持續成長，帶動市場需求增加，客戶訂單量隨之增加。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,973,133 千元",
-          "previousHighRevenue": 1537099,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2047347,
           "publicIssueDate": "98/09/28",
           "businessDescription": "產業用電腦及伺服器用機箱類\n存儲平台類\n系統平台類"
         },
@@ -985,9 +1561,9 @@ window.twRevenueHistory = {
           "yoyPct": 182.96447768750093,
           "ytdYoyPct": 141.66565448913036,
           "remark": "數據中心產品出貨量較同期增加",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：570,114 千元",
-          "previousHighRevenue": 540492,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -1049,9 +1625,9 @@ window.twRevenueHistory = {
           "yoyPct": 177.78351108093904,
           "ytdYoyPct": 87.64650133681516,
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：2,029,553 千元",
-          "previousHighRevenue": 1636326,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -1097,9 +1673,9 @@ window.twRevenueHistory = {
           "yoyPct": 174.90740647903988,
           "ytdYoyPct": 144.49531376078457,
           "remark": "主係因客戶需求量增加所致",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,370,922 千元",
-          "previousHighRevenue": 1304413,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -1545,9 +2121,9 @@ window.twRevenueHistory = {
           "yoyPct": 94.95223278313927,
           "ytdYoyPct": 97.1476600280221,
           "remark": "因客戶產線升級需求",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：160,395 千元",
-          "previousHighRevenue": 156070,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -1803,7 +2379,7 @@ window.twRevenueHistory = {
           "remark": "高效能運算與半導體領域動能持續強勁，加上公司持續擴展HPC相關產品線，進一步推升整體營運成長曲線。",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：11,846,162 千元",
-          "previousHighRevenue": 9630165,
+          "previousHighRevenue": 11042832,
           "publicIssueDate": "100/01/17",
           "businessDescription": "電腦週邊零組件之研發、生產及銷售\n汽車、醫療、通訊及太陽能設備相關接線組之研發、生產及銷售\n連接器、線材、光電子元件等產品之研發、生產及銷售"
         },
@@ -1883,7 +2459,7 @@ window.twRevenueHistory = {
           "remark": "客戶訂單增加",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：129,762 千元",
-          "previousHighRevenue": 123551,
+          "previousHighRevenue": 123817,
           "publicIssueDate": "96/10/09",
           "businessDescription": "ODM防水及高功率連接器與線束設計加工製造之一體化服務\nPCBA客製化設計、電氣保護器與高溫壓電線及壓力感應器代理銷售\nAIoT空調、空氣、光環境等設備系統解決方案及創能與儲能系統整合"
         },
@@ -2235,7 +2811,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加，主係多元產品布局有成，尤以散熱系統產品銷售開始發酵所致。",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：675,149 千元",
-          "previousHighRevenue": 667193,
+          "previousHighRevenue": 670104,
           "publicIssueDate": "105/12/05",
           "businessDescription": "工業產品精密金屬零件製造販售\n汽車產品精密金屬零件製造販售\n航太產品精密金屬零件製造販售"
         },
@@ -2713,9 +3289,9 @@ window.twRevenueHistory = {
           "yoyPct": 50.828905672126446,
           "ytdYoyPct": 32.170321164630266,
           "remark": "市場需求回升及產品應用延伸至AI伺服器與低軌衛星造成整體接單及出貨強勁。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,714,896 千元",
-          "previousHighRevenue": 1713294,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1739717,
           "publicIssueDate": "104/06/15",
           "businessDescription": "導線架製造"
         },
@@ -2761,9 +3337,9 @@ window.twRevenueHistory = {
           "yoyPct": 49.04840634651238,
           "ytdYoyPct": 35.36817909154945,
           "remark": "-",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：5,367,564 千元",
-          "previousHighRevenue": 5181276,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 5472054,
           "publicIssueDate": "91/06/10",
           "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
         },
@@ -2779,7 +3355,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2095232,
+          "previousHighRevenue": 2522172,
           "publicIssueDate": "91/04/16",
           "businessDescription": "電子零件組件及其材料之製造加工及買賣業務。\n電腦週邊設備之製造加工買賣及軟體程式設計業務。\n前各項有關產品之進出口貿易業務。"
         },
@@ -2939,7 +3515,7 @@ window.twRevenueHistory = {
           "remark": "成長動能來自 AI 伺服器液冷散熱系統市佔率持續攀升。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3765466,
+          "previousHighRevenue": 4186386,
           "publicIssueDate": "92/08/26",
           "businessDescription": "散熱模組"
         },
@@ -3513,9 +4089,9 @@ window.twRevenueHistory = {
           "yoyPct": 32.58438717072375,
           "ytdYoyPct": 69.71513942160867,
           "remark": "本月認列設備營收較前期多",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：316,939 千元",
-          "previousHighRevenue": 311736,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -3625,9 +4201,9 @@ window.twRevenueHistory = {
           "yoyPct": 31.209758191443697,
           "ytdYoyPct": 30.37022024822169,
           "remark": "-",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：256,767 千元",
-          "previousHighRevenue": 247115,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 272557,
           "publicIssueDate": "107/04/13",
           "businessDescription": "IC測試載板"
         },
@@ -3641,9 +4217,9 @@ window.twRevenueHistory = {
           "yoyPct": 30.625235977282347,
           "ytdYoyPct": 35.719043043955764,
           "remark": "-",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：3,601,535 千元",
-          "previousHighRevenue": 3561496,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 3628740,
           "publicIssueDate": "109/01/06",
           "businessDescription": "系統資訊及數位娛樂產品\n電腦軟體\n其他"
         },
@@ -4235,9 +4811,9 @@ window.twRevenueHistory = {
           "yoyPct": 231.86998570347322,
           "ytdYoyPct": 55.43319104476279,
           "remark": "主要係受惠於伺服器相關應用需求持續成長，帶動市場需求增加，客戶訂單量隨之增加。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,973,133 千元",
-          "previousHighRevenue": 1537099,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2047347,
           "publicIssueDate": "98/09/28",
           "businessDescription": "產業用電腦及伺服器用機箱類\n存儲平台類\n系統平台類"
         },
@@ -4379,9 +4955,9 @@ window.twRevenueHistory = {
           "yoyPct": 182.96447768750093,
           "ytdYoyPct": 141.66565448913036,
           "remark": "數據中心產品出貨量較同期增加",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：570,114 千元",
-          "previousHighRevenue": 540492,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -4443,9 +5019,9 @@ window.twRevenueHistory = {
           "yoyPct": 177.78351108093904,
           "ytdYoyPct": 87.64650133681516,
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：2,029,553 千元",
-          "previousHighRevenue": 1636326,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -4491,9 +5067,9 @@ window.twRevenueHistory = {
           "yoyPct": 174.90740647903988,
           "ytdYoyPct": 144.49531376078457,
           "remark": "主係因客戶需求量增加所致",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,370,922 千元",
-          "previousHighRevenue": 1304413,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -4939,9 +5515,9 @@ window.twRevenueHistory = {
           "yoyPct": 94.95223278313927,
           "ytdYoyPct": 97.1476600280221,
           "remark": "因客戶產線升級需求",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：160,395 千元",
-          "previousHighRevenue": 156070,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -5197,7 +5773,7 @@ window.twRevenueHistory = {
           "remark": "高效能運算與半導體領域動能持續強勁，加上公司持續擴展HPC相關產品線，進一步推升整體營運成長曲線。",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：11,846,162 千元",
-          "previousHighRevenue": 9630165,
+          "previousHighRevenue": 11042832,
           "publicIssueDate": "100/01/17",
           "businessDescription": "電腦週邊零組件之研發、生產及銷售\n汽車、醫療、通訊及太陽能設備相關接線組之研發、生產及銷售\n連接器、線材、光電子元件等產品之研發、生產及銷售"
         },
@@ -5277,7 +5853,7 @@ window.twRevenueHistory = {
           "remark": "客戶訂單增加",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：129,762 千元",
-          "previousHighRevenue": 123551,
+          "previousHighRevenue": 123817,
           "publicIssueDate": "96/10/09",
           "businessDescription": "ODM防水及高功率連接器與線束設計加工製造之一體化服務\nPCBA客製化設計、電氣保護器與高溫壓電線及壓力感應器代理銷售\nAIoT空調、空氣、光環境等設備系統解決方案及創能與儲能系統整合"
         },
@@ -5629,7 +6205,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加，主係多元產品布局有成，尤以散熱系統產品銷售開始發酵所致。",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：675,149 千元",
-          "previousHighRevenue": 667193,
+          "previousHighRevenue": 670104,
           "publicIssueDate": "105/12/05",
           "businessDescription": "工業產品精密金屬零件製造販售\n汽車產品精密金屬零件製造販售\n航太產品精密金屬零件製造販售"
         },
@@ -6107,9 +6683,9 @@ window.twRevenueHistory = {
           "yoyPct": 50.828905672126446,
           "ytdYoyPct": 32.170321164630266,
           "remark": "市場需求回升及產品應用延伸至AI伺服器與低軌衛星造成整體接單及出貨強勁。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,714,896 千元",
-          "previousHighRevenue": 1713294,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1739717,
           "publicIssueDate": "104/06/15",
           "businessDescription": "導線架製造"
         },
@@ -6157,7 +6733,7 @@ window.twRevenueHistory = {
           "remark": "成長動能來自 AI 伺服器液冷散熱系統市佔率持續攀升。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3765466,
+          "previousHighRevenue": 4186386,
           "publicIssueDate": "92/08/26",
           "businessDescription": "散熱模組"
         },
@@ -6219,9 +6795,9 @@ window.twRevenueHistory = {
           "yoyPct": 32.58438717072375,
           "ytdYoyPct": 69.71513942160867,
           "remark": "本月認列設備營收較前期多",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：316,939 千元",
-          "previousHighRevenue": 311736,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -6244,7 +6820,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-03T21:31:26+08:00",
+      "generatedAt": "2026-12-04T21:01:39+08:00",
       "period": "115/9",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -6267,7 +6843,7 @@ window.twRevenueHistory = {
       "stats": {
         "selected": 199,
         "stories": 130,
-        "highs": 44,
+        "highs": 43,
         "storyHighs": 32
       },
       "selected": [
@@ -6555,7 +7131,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -6571,7 +7147,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -6699,7 +7275,7 @@ window.twRevenueHistory = {
           "remark": "主要係受惠於伺服器相關應用需求持續成長，帶動市場需求增加，客戶訂單量隨之提升。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1973133,
+          "previousHighRevenue": 2047347,
           "publicIssueDate": "98/09/28",
           "businessDescription": "產業用電腦及伺服器用機箱類\n存儲平台類\n系統平台類"
         },
@@ -6971,7 +7547,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -7019,7 +7595,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -7051,7 +7627,7 @@ window.twRevenueHistory = {
           "remark": "本月營收及本年累計營收較去年同期增加，主係電腦週邊產品挹注成長所致。",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：675,179 千元",
-          "previousHighRevenue": 516997,
+          "previousHighRevenue": 639717,
           "publicIssueDate": "111/09/30",
           "businessDescription": "電信加值網路業務、電腦軟硬體應用系統之設計、銷售、出租\n電腦創新週邊商品與生活智慧產品之銷售"
         },
@@ -7803,7 +8379,7 @@ window.twRevenueHistory = {
           "remark": "本年度營收新增浙江榆陽電子股份有限公司營收",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 842762,
+          "previousHighRevenue": 930840,
           "publicIssueDate": "98/09/15",
           "businessDescription": "整合型訊號連接器"
         },
@@ -8491,7 +9067,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 5367564,
+          "previousHighRevenue": 5472054,
           "publicIssueDate": "91/06/10",
           "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
         },
@@ -8587,7 +9163,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1714896,
+          "previousHighRevenue": 1739717,
           "publicIssueDate": "104/06/15",
           "businessDescription": "導線架製造"
         },
@@ -8795,7 +9371,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -8923,7 +9499,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3601535,
+          "previousHighRevenue": 3628740,
           "publicIssueDate": "109/01/06",
           "businessDescription": "系統資訊及數位娛樂產品\n電腦軟體\n其他"
         },
@@ -8953,9 +9529,9 @@ window.twRevenueHistory = {
           "yoyPct": 35.30818171960379,
           "ytdYoyPct": 28.588546052086915,
           "remark": "-",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：2,295,985 千元",
-          "previousHighRevenue": 2290968,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2522963,
           "publicIssueDate": "91/05/23",
           "businessDescription": "半導體封裝材料之銷售\n封裝機器設備之買賣與安裝\n提供封裝技術服務"
         },
@@ -9051,7 +9627,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 256767,
+          "previousHighRevenue": 272557,
           "publicIssueDate": "107/04/13",
           "businessDescription": "IC測試載板"
         },
@@ -9741,7 +10317,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -9757,7 +10333,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -9885,7 +10461,7 @@ window.twRevenueHistory = {
           "remark": "主要係受惠於伺服器相關應用需求持續成長，帶動市場需求增加，客戶訂單量隨之提升。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1973133,
+          "previousHighRevenue": 2047347,
           "publicIssueDate": "98/09/28",
           "businessDescription": "產業用電腦及伺服器用機箱類\n存儲平台類\n系統平台類"
         },
@@ -10157,7 +10733,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -10205,7 +10781,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -10237,7 +10813,7 @@ window.twRevenueHistory = {
           "remark": "本月營收及本年累計營收較去年同期增加，主係電腦週邊產品挹注成長所致。",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：675,179 千元",
-          "previousHighRevenue": 516997,
+          "previousHighRevenue": 639717,
           "publicIssueDate": "111/09/30",
           "businessDescription": "電信加值網路業務、電腦軟硬體應用系統之設計、銷售、出租\n電腦創新週邊商品與生活智慧產品之銷售"
         },
@@ -10989,7 +11565,7 @@ window.twRevenueHistory = {
           "remark": "本年度營收新增浙江榆陽電子股份有限公司營收",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 842762,
+          "previousHighRevenue": 930840,
           "publicIssueDate": "98/09/15",
           "businessDescription": "整合型訊號連接器"
         },
@@ -11437,7 +12013,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -11540,7 +12116,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-03T21:31:28+08:00",
+      "generatedAt": "2026-12-04T21:01:41+08:00",
       "period": "115/8",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -11931,7 +12507,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -11963,7 +12539,7 @@ window.twRevenueHistory = {
           "remark": "營收成長",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1973133,
+          "previousHighRevenue": 2047347,
           "publicIssueDate": "98/09/28",
           "businessDescription": "產業用電腦及伺服器用機箱類\n存儲平台類\n系統平台類"
         },
@@ -12027,7 +12603,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -12235,7 +12811,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -12683,7 +13259,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -13019,7 +13595,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -14043,7 +14619,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1714896,
+          "previousHighRevenue": 1739717,
           "publicIssueDate": "104/06/15",
           "businessDescription": "導線架製造"
         },
@@ -14123,7 +14699,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 5367564,
+          "previousHighRevenue": 5472054,
           "publicIssueDate": "91/06/10",
           "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
         },
@@ -14299,7 +14875,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2295985,
+          "previousHighRevenue": 2522963,
           "publicIssueDate": "91/05/23",
           "businessDescription": "半導體封裝材料之銷售\n封裝機器設備之買賣與安裝\n提供封裝技術服務"
         },
@@ -15213,7 +15789,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -15245,7 +15821,7 @@ window.twRevenueHistory = {
           "remark": "營收成長",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1973133,
+          "previousHighRevenue": 2047347,
           "publicIssueDate": "98/09/28",
           "businessDescription": "產業用電腦及伺服器用機箱類\n存儲平台類\n系統平台類"
         },
@@ -15309,7 +15885,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -15517,7 +16093,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -15965,7 +16541,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -16301,7 +16877,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -17108,7 +17684,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-03T21:31:30+08:00",
+      "generatedAt": "2026-12-04T21:01:43+08:00",
       "period": "115/7",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -17131,8 +17707,8 @@ window.twRevenueHistory = {
       "stats": {
         "selected": 263,
         "stories": 158,
-        "highs": 31,
-        "storyHighs": 19
+        "highs": 28,
+        "storyHighs": 16
       },
       "selected": [
         {
@@ -17659,7 +18235,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -17771,7 +18347,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -17787,7 +18363,7 @@ window.twRevenueHistory = {
           "remark": "營收成長",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1973133,
+          "previousHighRevenue": 2047347,
           "publicIssueDate": "98/09/28",
           "businessDescription": "產業用電腦及伺服器用機箱類\n存儲平台類\n系統平台類"
         },
@@ -17961,9 +18537,9 @@ window.twRevenueHistory = {
           "yoyPct": 116.69713862814596,
           "ytdYoyPct": 83.28059163271227,
           "remark": "成長動能來自AI伺服器液冷散熱系統市佔率持續攀升。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：3,765,466 千元",
-          "previousHighRevenue": 3372007,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 4186386,
           "publicIssueDate": "92/08/26",
           "businessDescription": "散熱模組"
         },
@@ -18139,7 +18715,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -18235,7 +18811,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -18889,9 +19465,9 @@ window.twRevenueHistory = {
           "yoyPct": 66.62056943729836,
           "ytdYoyPct": 28.751184145266702,
           "remark": "被動元件市場需求增加。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：2,095,232 千元",
-          "previousHighRevenue": 2016698,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2522172,
           "publicIssueDate": "91/04/16",
           "businessDescription": "電子零件組件及其材料之製造加工及買賣業務。\n電腦週邊設備之製造加工買賣及軟體程式設計業務。\n前各項有關產品之進出口貿易業務。"
         },
@@ -18953,9 +19529,9 @@ window.twRevenueHistory = {
           "yoyPct": 64.90051323392157,
           "ytdYoyPct": 40.78636874283747,
           "remark": "本年度營收新增浙江榆陽電子股份有限公司營收",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：842,762 千元",
-          "previousHighRevenue": 829725,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 930840,
           "publicIssueDate": "98/09/15",
           "businessDescription": "整合型訊號連接器"
         },
@@ -19019,7 +19595,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -19627,7 +20203,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：87,975 千元",
-          "previousHighRevenue": 80069,
+          "previousHighRevenue": 85595,
           "publicIssueDate": "104/04/24",
           "businessDescription": "半導體零組件\n系統設備"
         },
@@ -20571,7 +21147,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 5367564,
+          "previousHighRevenue": 5472054,
           "publicIssueDate": "91/06/10",
           "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
         },
@@ -20651,7 +21227,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1714896,
+          "previousHighRevenue": 1739717,
           "publicIssueDate": "104/06/15",
           "businessDescription": "導線架製造"
         },
@@ -20779,7 +21355,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2295985,
+          "previousHighRevenue": 2522963,
           "publicIssueDate": "91/05/23",
           "businessDescription": "半導體封裝材料之銷售\n封裝機器設備之買賣與安裝\n提供封裝技術服務"
         },
@@ -21869,7 +22445,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -21981,7 +22557,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -21997,7 +22573,7 @@ window.twRevenueHistory = {
           "remark": "營收成長",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1973133,
+          "previousHighRevenue": 2047347,
           "publicIssueDate": "98/09/28",
           "businessDescription": "產業用電腦及伺服器用機箱類\n存儲平台類\n系統平台類"
         },
@@ -22171,9 +22747,9 @@ window.twRevenueHistory = {
           "yoyPct": 116.69713862814596,
           "ytdYoyPct": 83.28059163271227,
           "remark": "成長動能來自AI伺服器液冷散熱系統市佔率持續攀升。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：3,765,466 千元",
-          "previousHighRevenue": 3372007,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 4186386,
           "publicIssueDate": "92/08/26",
           "businessDescription": "散熱模組"
         },
@@ -22349,7 +22925,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -22445,7 +23021,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -23099,9 +23675,9 @@ window.twRevenueHistory = {
           "yoyPct": 66.62056943729836,
           "ytdYoyPct": 28.751184145266702,
           "remark": "被動元件市場需求增加。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：2,095,232 千元",
-          "previousHighRevenue": 2016698,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2522172,
           "publicIssueDate": "91/04/16",
           "businessDescription": "電子零件組件及其材料之製造加工及買賣業務。\n電腦週邊設備之製造加工買賣及軟體程式設計業務。\n前各項有關產品之進出口貿易業務。"
         },
@@ -23163,9 +23739,9 @@ window.twRevenueHistory = {
           "yoyPct": 64.90051323392157,
           "ytdYoyPct": 40.78636874283747,
           "remark": "本年度營收新增浙江榆陽電子股份有限公司營收",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：842,762 千元",
-          "previousHighRevenue": 829725,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 930840,
           "publicIssueDate": "98/09/15",
           "businessDescription": "整合型訊號連接器"
         },
@@ -23229,7 +23805,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -23876,7 +24452,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-03T21:31:32+08:00",
+      "generatedAt": "2026-12-04T21:01:45+08:00",
       "period": "115/6",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -23899,7 +24475,7 @@ window.twRevenueHistory = {
       "stats": {
         "selected": 254,
         "stories": 157,
-        "highs": 28,
+        "highs": 27,
         "storyHighs": 22
       },
       "selected": [
@@ -24427,7 +25003,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -24459,7 +25035,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -24843,7 +25419,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -25243,7 +25819,7 @@ window.twRevenueHistory = {
           "remark": "本年度營收新增浙江榆陽電子股份有限公司營收",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 842762,
+          "previousHighRevenue": 930840,
           "publicIssueDate": "98/09/15",
           "businessDescription": "整合型訊號連接器"
         },
@@ -25403,7 +25979,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -26091,7 +26667,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -26107,7 +26683,7 @@ window.twRevenueHistory = {
           "remark": "主要係因持續擴大營運版圖，自115.4.1起新增併入子公司納入合併報表範圍",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3601535,
+          "previousHighRevenue": 3628740,
           "publicIssueDate": "109/01/06",
           "businessDescription": "系統資訊及數位娛樂產品\n電腦軟體\n其他"
         },
@@ -26793,9 +27369,9 @@ window.twRevenueHistory = {
           "yoyPct": 39.75269641874535,
           "ytdYoyPct": 17.698513809699495,
           "remark": "-",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：2,450,864 千元",
-          "previousHighRevenue": 2358998,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2507483,
           "publicIssueDate": "93/06/17",
           "businessDescription": "半導體設備、次系統及系統整合\n平面顯示器設備、次系統及系統整合"
         },
@@ -26923,7 +27499,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1714896,
+          "previousHighRevenue": 1739717,
           "publicIssueDate": "104/06/15",
           "businessDescription": "導線架製造"
         },
@@ -27275,7 +27851,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2295985,
+          "previousHighRevenue": 2522963,
           "publicIssueDate": "91/05/23",
           "businessDescription": "半導體封裝材料之銷售\n封裝機器設備之買賣與安裝\n提供封裝技術服務"
         },
@@ -27355,7 +27931,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2095232,
+          "previousHighRevenue": 2522172,
           "publicIssueDate": "91/04/16",
           "businessDescription": "電子零件組件及其材料之製造加工及買賣業務。\n電腦週邊設備之製造加工買賣及軟體程式設計業務。\n前各項有關產品之進出口貿易業務。"
         },
@@ -27387,7 +27963,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 5367564,
+          "previousHighRevenue": 5472054,
           "publicIssueDate": "91/06/10",
           "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
         },
@@ -28493,7 +29069,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -28525,7 +29101,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -28909,7 +29485,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -29309,7 +29885,7 @@ window.twRevenueHistory = {
           "remark": "本年度營收新增浙江榆陽電子股份有限公司營收",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 842762,
+          "previousHighRevenue": 930840,
           "publicIssueDate": "98/09/15",
           "businessDescription": "整合型訊號連接器"
         },
@@ -29469,7 +30045,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -30157,7 +30733,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -30173,7 +30749,7 @@ window.twRevenueHistory = {
           "remark": "主要係因持續擴大營運版圖，自115.4.1起新增併入子公司納入合併報表範圍",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3601535,
+          "previousHighRevenue": 3628740,
           "publicIssueDate": "109/01/06",
           "businessDescription": "系統資訊及數位娛樂產品\n電腦軟體\n其他"
         },
@@ -30484,7 +31060,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-03T21:31:34+08:00",
+      "generatedAt": "2026-12-04T21:01:47+08:00",
       "period": "115/5",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -31067,7 +31643,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -31115,7 +31691,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -31243,7 +31819,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -31307,7 +31883,7 @@ window.twRevenueHistory = {
           "remark": "成長動能來自AI伺服器液冷散熱系統市佔率持續攀升",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3765466,
+          "previousHighRevenue": 4186386,
           "publicIssueDate": "92/08/26",
           "businessDescription": "散熱模組"
         },
@@ -31483,7 +32059,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -31627,7 +32203,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -32027,7 +32603,7 @@ window.twRevenueHistory = {
           "remark": "主要係因持續擴大營運版圖，自115.4.1起新增併入子公司納入合併報表範圍",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3601535,
+          "previousHighRevenue": 3628740,
           "publicIssueDate": "109/01/06",
           "businessDescription": "系統資訊及數位娛樂產品\n電腦軟體\n其他"
         },
@@ -32779,7 +33355,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1714896,
+          "previousHighRevenue": 1739717,
           "publicIssueDate": "104/06/15",
           "businessDescription": "導線架製造"
         },
@@ -33003,7 +33579,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 5367564,
+          "previousHighRevenue": 5472054,
           "publicIssueDate": "91/06/10",
           "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
         },
@@ -33901,7 +34477,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -33949,7 +34525,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -34077,7 +34653,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -34141,7 +34717,7 @@ window.twRevenueHistory = {
           "remark": "成長動能來自AI伺服器液冷散熱系統市佔率持續攀升",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3765466,
+          "previousHighRevenue": 4186386,
           "publicIssueDate": "92/08/26",
           "businessDescription": "散熱模組"
         },
@@ -34317,7 +34893,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -34461,7 +35037,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -34861,7 +35437,7 @@ window.twRevenueHistory = {
           "remark": "主要係因持續擴大營運版圖，自115.4.1起新增併入子公司納入合併報表範圍",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3601535,
+          "previousHighRevenue": 3628740,
           "publicIssueDate": "109/01/06",
           "businessDescription": "系統資訊及數位娛樂產品\n電腦軟體\n其他"
         },
@@ -35060,7 +35636,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-03T21:31:36+08:00",
+      "generatedAt": "2026-12-04T21:01:49+08:00",
       "period": "115/4",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -35643,7 +36219,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -35659,7 +36235,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -35707,7 +36283,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -35947,7 +36523,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -36043,7 +36619,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -36667,7 +37243,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3601535,
+          "previousHighRevenue": 3628740,
           "publicIssueDate": "109/01/06",
           "businessDescription": "系統資訊及數位娛樂產品\n電腦軟體\n其他"
         },
@@ -36795,7 +37371,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 842762,
+          "previousHighRevenue": 930840,
           "publicIssueDate": "98/09/15",
           "businessDescription": "整合型訊號連接器"
         },
@@ -38221,7 +38797,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -38237,7 +38813,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -38285,7 +38861,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -38525,7 +39101,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -38621,7 +39197,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -39220,7 +39796,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-03T21:31:39+08:00",
+      "generatedAt": "2026-12-04T21:01:51+08:00",
       "period": "115/3",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -39739,7 +40315,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -40123,7 +40699,7 @@ window.twRevenueHistory = {
           "remark": "成長動能來自AI 伺服器液冷散熱系統市佔率持續攀升",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3765466,
+          "previousHighRevenue": 4186386,
           "publicIssueDate": "92/08/26",
           "businessDescription": "散熱模組"
         },
@@ -40171,7 +40747,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -40187,7 +40763,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -40267,7 +40843,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -40859,7 +41435,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
@@ -41579,7 +42155,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 842762,
+          "previousHighRevenue": 930840,
           "publicIssueDate": "98/09/15",
           "businessDescription": "整合型訊號連接器"
         },
@@ -42027,7 +42603,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2095232,
+          "previousHighRevenue": 2522172,
           "publicIssueDate": "91/04/16",
           "businessDescription": "電子零件組件及其材料之製造加工及買賣業務。\n電腦週邊設備之製造加工買賣及軟體程式設計業務。\n前各項有關產品之進出口貿易業務。"
         },
@@ -42171,7 +42747,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2295985,
+          "previousHighRevenue": 2522963,
           "publicIssueDate": "91/05/23",
           "businessDescription": "半導體封裝材料之銷售\n封裝機器設備之買賣與安裝\n提供封裝技術服務"
         },
@@ -42587,7 +43163,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3601535,
+          "previousHighRevenue": 3628740,
           "publicIssueDate": "109/01/06",
           "businessDescription": "系統資訊及數位娛樂產品\n電腦軟體\n其他"
         },
@@ -44429,7 +45005,7 @@ window.twRevenueHistory = {
           "remark": "主係因客戶需求量增加所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1370922,
+          "previousHighRevenue": 1428007,
           "publicIssueDate": "91/04/24",
           "businessDescription": "各種機器之設計製造加工及買賣\n各種模具之設計製造加工及買賣\n上項有關業務之進出口貿易業務"
         },
@@ -44813,7 +45389,7 @@ window.twRevenueHistory = {
           "remark": "成長動能來自AI 伺服器液冷散熱系統市佔率持續攀升",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 3765466,
+          "previousHighRevenue": 4186386,
           "publicIssueDate": "92/08/26",
           "businessDescription": "散熱模組"
         },
@@ -44861,7 +45437,7 @@ window.twRevenueHistory = {
           "remark": "數據中心產品出貨量較同期增加",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 570114,
+          "previousHighRevenue": 635968,
           "publicIssueDate": "103/03/20",
           "businessDescription": "有線通信機械器材製造業、電子零組件製造業、國際貿易業\n研發、設計、生產及銷售下列產品:\n1.雷射磊晶片 2.檢光器磊晶片 3.兼營前述產品相關之國際貿易業"
         },
@@ -44877,7 +45453,7 @@ window.twRevenueHistory = {
           "remark": "因客戶產線升級需求",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 160395,
+          "previousHighRevenue": 165287,
           "publicIssueDate": "108/06/10",
           "businessDescription": "半導體、面板業相關自動化業務\n遠端控制及AI系統開發\n工業4.0相關系統整合"
         },
@@ -44957,7 +45533,7 @@ window.twRevenueHistory = {
           "remark": "本月認列設備營收較前期多",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 316939,
+          "previousHighRevenue": 319329,
           "publicIssueDate": "114/03/19",
           "businessDescription": "高階自動光學檢量測設備產品之研發、製造及銷售"
         },
@@ -45549,7 +46125,7 @@ window.twRevenueHistory = {
           "remark": "本月及本年增減百分比達50%以上者，主係伺服器晶片營收較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 2029553,
+          "previousHighRevenue": 2106515,
           "publicIssueDate": "101/01/11",
           "businessDescription": "多媒體積體電路\n電腦周邊積體電路\n高階消費性電子積體電路"
         },
