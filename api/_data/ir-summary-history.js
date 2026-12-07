@@ -1,12 +1,12 @@
 window.irSummaryHistory = {
-  "generatedAt": "2026-12-04T13:03:47.702Z",
+  "generatedAt": "2026-12-07T12:43:37.613Z",
   "sourceRoot": "C:\\Users\\user\\Desktop\\Codex專案\\法說整理",
   "retentionDays": 30,
   "maxMeetingDate": "",
   "latestDate": "2026-12-04",
   "items": [
     {
-      "generatedAt": "2026-12-04T13:03:47.702Z",
+      "generatedAt": "2026-12-07T12:43:37.613Z",
       "queryDate": "2026-12-04",
       "displayDate": "2026-12-04",
       "count": 24,
@@ -955,38 +955,28 @@ window.irSummaryHistory = {
           "companyWebsite": "https://www.shinih.com/zh-hant/investors/shareholders-meeting/",
           "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/994420261204M001.pdf",
           "englishPdf": "https://mopsov.twse.com.tw/nas/STR/994420261204E001.pdf",
-          "mediaUrl": "",
-          "mediaStatus": "缺影音",
-          "transcriptStatus": "缺影音",
+          "mediaUrl": "https://www.youtube.com/watch?v=JYx3PxhXKYc",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
           "outlookBullets": [
-            "SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。",
-            "SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2 outlooks ,or predictions of our company based on information available at the time the statements were made. Such statements may be affected by known and unknown risks and inherent uncertainties, the existence or em",
-            "大綱 1. 公司簡介 報告人:簡裘裘 2. 產業市場及展望計劃 報告人:簡裘裘 3. 財務資訊 報告人:黃慧茹 4. Q&A",
-            "SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 15 產業市場及展望計劃",
-            "SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 16 展望計畫 價 值 創 造 H3：供應鏈整合 H2：高階製程 H1：既有核心 現在 時間 Supply Chain 供應鏈 Brand 品牌 Spunlace 水針布 Spunmelt 融紡布 Needlepunch 針軋棉 Chemica l樹脂棉 Thermal 熱融棉 H4：永續發展 生態循環系統運作 Value UP",
-            "SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 27 產品應用: 隔離材展望 衣著類 衣著類 生活、傢俱類 生活、傢俱類 其他類 其他類 REPLACEMENT FABRIC 面料取代 REPLACEMENT DOWN 羽絨取代 REPLACEMENT FOAM 泡棉取代 BRANDED INGREDIENT 材料品牌 成⾧動能",
-            "SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 28 高階製程:單組份→雙組份 多工段複合 工業材展望 產品應用: 汽車 汽車 建築 建築 土工類 土工類 過濾材 過濾材 包裝材 包裝材 地毯基布 地毯基布 COMPOSITE 複合材 STRENGTHENER 補強材 FILTRATION 過濾材 STRETCH SPUNMELT 彈性材 成⾧動能"
+            "未從簡報或轉錄稿擷取到明確展望段落。"
           ],
           "outlookTone": {
             "label": "中性觀望",
-            "score": 46,
-            "basis": "正向訊號 2、保守訊號 3"
+            "score": 50,
+            "basis": "正向訊號 0、保守訊號 0"
           },
           "summaryBullets": [
             "未使用 LLM 摘要，以下為程式抽取的初步重點。",
             "MOPS 擇要訊息：主要向投資人說明營運概況",
-            "WWW.SHINIH.COM 16 展望計畫 價 值 創 造 H3：供應鏈整合 H2：高階製程 H1：既有核心 現在 時間 Supply Chain 供應鏈 Brand 品牌 Spunlace 水針布 Spunmelt 融紡布 Needlepunch 針軋棉 Chemica l樹脂棉 Thermal 熱融棉 H4：永續發展 生態循環系統運作 Value UP --- page 17 --- SHINIH ENTERPRISE CO.,",
-            "WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。",
-            " 本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。",
-            "產業市場及展望計劃 報告人:簡裘裘 3.",
-            "WWW.SHINIH.COM 14 2024亞洲不織布製程佔比 2024年 2023年 Source：ANFA 2024 (ASIAN_Nonwovens_Production_(2024).pdf) 3% 5% 22% 17% 48% 2% 3% 3% 5% 22% 18% 47% 2% 3% Chemical bonded Thermal bonded Needle punched Spunlaced Spunbonded Othe"
+            "缺少可摘要的簡報文字或轉錄稿。"
           ],
           "financialBullets": [],
           "riskBullets": [],
           "qnaBullets": [],
           "crossCheckBullets": [],
           "sourceReport": "../法說整理/reports/ir_summary_2026-12-04.md",
-          "detailMarkdown": "## 9944 新麗 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（46 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 2、保守訊號 3。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- 未使用 LLM 摘要，以下為程式抽取的初步重點。\n- MOPS 擇要訊息：主要向投資人說明營運概況\n- WWW.SHINIH.COM 16 展望計畫 價 值 創 造 H3：供應鏈整合 H2：高階製程 H1：既有核心 現在 時間 Supply Chain 供應鏈 Brand 品牌 Spunlace 水針布 Spunmelt 融紡布 Needlepunch 針軋棉 Chemica l樹脂棉 Thermal 熱融棉 H4：永續發展 生態循環系統運作 Value UP --- page 17 --- SHINIH ENTERPRISE CO.,\n- WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。\n-  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。\n- 產業市場及展望計劃 報告人:簡裘裘 3.\n\n### 展望與成長利基\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2 outlooks ,or predictions of our company based on information available at the time the statements were made. Such statements may be affected by known and unknown risks and inherent uncertainties, the existence or em\n- 大綱 1. 公司簡介 報告人:簡裘裘 2. 產業市場及展望計劃 報告人:簡裘裘 3. 財務資訊 報告人:黃慧茹 4. Q&A\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 15 產業市場及展望計劃\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 16 展望計畫 價 值 創 造 H3：供應鏈整合 H2：高階製程 H1：既有核心 現在 時間 Supply Chain 供應鏈 Brand 品牌 Spunlace 水針布 Spunmelt 融紡布 Needlepunch 針軋棉 Chemica l樹脂棉 Thermal 熱融棉 H4：永續發展 生態循環系統運作 Value UP\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 27 產品應用: 隔離材展望 衣著類 衣著類 生活、傢俱類 生活、傢俱類 其他類 其他類 REPLACEMENT FABRIC 面料取代 REPLACEMENT DOWN 羽絨取代 REPLACEMENT FOAM 泡棉取代 BRANDED INGREDIENT 材料品牌 成⾧動能\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 28 高階製程:單組份→雙組份 多工段複合 工業材展望 產品應用: 汽車 汽車 建築 建築 土工類 土工類 過濾材 過濾材 包裝材 包裝材 地毯基布 地毯基布 COMPOSITE 複合材 STRENGTHENER 補強材 FILTRATION 過濾材 STRETCH SPUNMELT 彈性材 成⾧動能\n\n### 產品、客戶與市場位置\n- WWW.SHINIH.COM 16 展望計畫 價 值 創 造 H3：供應鏈整合 H2：高階製程 H1：既有核心 現在 時間 Supply Chain 供應鏈 Brand 品牌 Spunlace 水針布 Spunmelt 融紡布 Needlepunch 針軋棉 Chemica l樹脂棉 Thermal 熱融棉 H4：永續發展 生態循環系統運作 Value UP --- page 17 --- SHINIH ENTERPRISE CO.,\n-  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。\n- 產業市場及展望計劃 報告人:簡裘裘 3.\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2 outlooks ,or predictions of our company based on information available at the time the statements were made. Such statements may be affected by known and unknown risks and inherent uncertainties, the existence or em\n- 大綱 1. 公司簡介 報告人:簡裘裘 2. 產業市場及展望計劃 報告人:簡裘裘 3. 財務資訊 報告人:黃慧茹 4. Q&A\n\n### 風險與不確定性\n- WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。\n-  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2 outlooks ,or predictions of our company based on information available at the time the statements were made. Such statements may be affected by known and unknown risks and inherent uncertainties, the existence or em\n\n### Q&A 與管理層口氣\n- WWW.SHINIH.COM 16 展望計畫 價 值 創 造 H3：供應鏈整合 H2：高階製程 H1：既有核心 現在 時間 Supply Chain 供應鏈 Brand 品牌 Spunlace 水針布 Spunmelt 融紡布 Needlepunch 針軋棉 Chemica l樹脂棉 Thermal 熱融棉 H4：永續發展 生態循環系統運作 Value UP --- page 17 --- SHINIH ENTERPRISE CO.,\n-  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。\n- 大綱 1. 公司簡介 報告人:簡裘裘 2. 產業市場及展望計劃 報告人:簡裘裘 3. 財務資訊 報告人:黃慧茹 4. Q&A\n- SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 16 展望計畫 價 值 創 造 H3：供應鏈整合 H2：高階製程 H1：既有核心 現在 時間 Supply Chain 供應鏈 Brand 品牌 Spunlace 水針布 Spunmelt 融紡布 Needlepunch 針軋棉 Chemica l樹脂棉 Thermal 熱融棉 H4：永續發展 生態循環系統運作 Value UP\n\n### 評分利基點\n- 加分主因：WWW.SHINIH.COM 16 展望計畫 價 值 創 造 H3：供應鏈整合 H2：高階製程 H1：既有核心 現在 時間 Supply Chain 供應鏈 Brand 品牌 Spunlace 水針布 Spunmelt 融紡布 Needlepunch 針軋棉 Chemica l樹脂棉 Thermal 熱融棉 H4：永續發展 生態循環系統運作 Value UP --- page 17 --- SHINIH ENTERPRISE CO.,； 本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。；SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。。\n- 扣分或保留：WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。； 本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。；SHINIH ENTERPRISE CO., LTD. WWW.SHINIH.COM 2  本簡報與同時發布之相關訊息，取自公司內部與外部資料， 及對未來的展望，反映本公司迄今對未來的看法。對於這些 看法在未來若有任何改變或調整時，本公司不負責隨時提醒 或更新。  本公司並未發布財務預測，簡報中有關公司的財務、業務或 Q&A之說明，可能與未來實際結果存有差異。此差異原因可 能包括市場需求變化、出廠價格與原物料價格波動、同業競 爭行為、國際經濟局勢、匯率波動、上下游供應鏈等其他各 種本公司所不能掌控之風險因素。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+          "detailMarkdown": "## 9944 新麗 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（50 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 0、保守訊號 0。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- 未使用 LLM 摘要，以下為程式抽取的初步重點。\n- MOPS 擇要訊息：主要向投資人說明營運概況\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### 展望與成長利基\n- 未從簡報或轉錄稿擷取到明確展望段落。\n\n### 產品、客戶與市場位置\n- 尚未擷取到足夠的產品或市場資訊。\n\n### 風險與不確定性\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 扣分或保留：缺少可摘要的簡報文字或轉錄稿。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
         }
       ]
     },
