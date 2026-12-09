@@ -1,10 +1,10 @@
 window.twRevenueHistory = {
-  "generatedAt": "2026-12-08T21:58:36+08:00",
+  "generatedAt": "2026-12-09T21:34:44+08:00",
   "latestPeriod": "115/11",
   "source": "MOPS 月營收彙總表",
   "periods": [
     {
-      "generatedAt": "2026-12-08T21:58:36+08:00",
+      "generatedAt": "2026-12-09T21:34:44+08:00",
       "period": "115/11",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -25,10 +25,10 @@ window.twRevenueHistory = {
         "publicIssueDateCutoff": "89/01/01"
       },
       "stats": {
-        "selected": 130,
-        "stories": 80,
-        "highs": 55,
-        "storyHighs": 41
+        "selected": 173,
+        "stories": 108,
+        "highs": 70,
+        "storyHighs": 53
       },
       "selected": [
         {
@@ -112,6 +112,22 @@ window.twRevenueHistory = {
           "businessDescription": "伺服器相關 (含 AI 伺服器)\n數據中心及 AI 基礎建設\n軟體服務、資安及顧問"
         },
         {
+          "market": "上櫃",
+          "code": "6265",
+          "name": "方土昶",
+          "industry": "電子通路業",
+          "currentRevenue": 375027,
+          "momPct": 44.89093395767171,
+          "yoyPct": 261.4892283965492,
+          "ytdYoyPct": 538.9881897089567,
+          "remark": "受市場需求成長影響",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1364620,
+          "publicIssueDate": "89/11/15",
+          "businessDescription": "電子零件買賣"
+        },
+        {
           "market": "上市",
           "code": "6672",
           "name": "騰輝電子-KY",
@@ -142,6 +158,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 242318,
           "publicIssueDate": "90/08/01",
           "businessDescription": "通訊設備\n物聯網"
+        },
+        {
+          "market": "上櫃",
+          "code": "8088",
+          "name": "品安",
+          "industry": "半導體業",
+          "currentRevenue": 666555,
+          "momPct": 301.8126797157101,
+          "yoyPct": 248.23597636474773,
+          "ytdYoyPct": 72.23120716279303,
+          "remark": "係因DRAM IC 報價上漲所致",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：666,555 千元",
+          "previousHighRevenue": 413991,
+          "publicIssueDate": "91/07/02",
+          "businessDescription": "記憶體模組 積體電路 快閃記憶體 代工"
         },
         {
           "market": "上櫃",
@@ -273,6 +305,38 @@ window.twRevenueHistory = {
         },
         {
           "market": "上市",
+          "code": "6933",
+          "name": "AMAX-KY",
+          "industry": "電腦及週邊設備業",
+          "currentRevenue": 1491166,
+          "momPct": 3.0706235113102407,
+          "yoyPct": 179.88610598074987,
+          "ytdYoyPct": 85.1869916398538,
+          "remark": "本期營收受惠於核心產品市場需求持續成長，相關業務穩健推進，帶動整體營運規模擴大，並逐步展現AI基礎設施市場布局成效。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：1,491,166 千元",
+          "previousHighRevenue": 1446742,
+          "publicIssueDate": "112/08/28",
+          "businessDescription": "AI高效能運算\n高密度伺服器和存儲\n液冷整機櫃解決方案"
+        },
+        {
+          "market": "上櫃",
+          "code": "6613",
+          "name": "朋億*",
+          "industry": "其他電子業",
+          "currentRevenue": 2411189,
+          "momPct": 80.5099699423177,
+          "yoyPct": 170.7147949588795,
+          "ytdYoyPct": 84.5683656833453,
+          "remark": "營收較去年同期增加主係半導體擴廠暢旺",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,411,189 千元",
+          "previousHighRevenue": 1992776,
+          "publicIssueDate": "105/10/18",
+          "businessDescription": "高科技產業製程系統、設備製造、安裝及銷售"
+        },
+        {
+          "market": "上市",
           "code": "6834",
           "name": "天二科技",
           "industry": "電子零組件業",
@@ -302,6 +366,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 285684,
           "publicIssueDate": "114/04/10",
           "businessDescription": "半導體自動化設備開發、製造及銷售業務"
+        },
+        {
+          "market": "上櫃",
+          "code": "8024",
+          "name": "佑華",
+          "industry": "半導體業",
+          "currentRevenue": 25970,
+          "momPct": 12.707230275149726,
+          "yoyPct": 160.3769801483858,
+          "ytdYoyPct": 47.73192444705699,
+          "remark": "本月營收較去年同期增加，主係客戶需求增加。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 78887,
+          "publicIssueDate": "89/06/20",
+          "businessDescription": "研究、設計、開發、製作及銷售各種微電子積體電路產品\n電腦與電腦週邊及其零件之設計、製造及買賣業務\n事務機器、通訊器材之設計、製造及買賣業務"
         },
         {
           "market": "上櫃",
@@ -352,6 +432,54 @@ window.twRevenueHistory = {
           "businessDescription": "金屬沖壓、塑膠射出成型及組裝等EMS電子專業供應鏈的銷售服務"
         },
         {
+          "market": "上櫃",
+          "code": "6234",
+          "name": "高僑",
+          "industry": "光電業",
+          "currentRevenue": 123297,
+          "momPct": 11.246751840623647,
+          "yoyPct": 135.14255745208354,
+          "ytdYoyPct": 74.27384258347828,
+          "remark": "本月專案驗收入帳金額較高",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 624416,
+          "publicIssueDate": "90/07/16",
+          "businessDescription": "自動化輸送及倉儲設備\n產業專業自動化機器及各類腔體組裝\n精密微型鑽頭"
+        },
+        {
+          "market": "上櫃",
+          "code": "5536",
+          "name": "聖暉*",
+          "industry": "其他電子業",
+          "currentRevenue": 8725194,
+          "momPct": 70.80285540787989,
+          "yoyPct": 134.1155525742076,
+          "ytdYoyPct": 41.83847225413392,
+          "remark": "係因半導體業廠務工程與設備採購等資本支出增加，故使營收本期單月成長50%以上。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：8,725,194 千元",
+          "previousHighRevenue": 5192188,
+          "publicIssueDate": "98/09/24",
+          "businessDescription": "電子及生技醫藥等高科技產業無塵室機電.製程設施之設計與建造\n節能技術服務\n機電空調系統整合"
+        },
+        {
+          "market": "上櫃",
+          "code": "3224",
+          "name": "三顧",
+          "industry": "電子通路業",
+          "currentRevenue": 233188,
+          "momPct": 14.565615772743575,
+          "yoyPct": 130.4092642728692,
+          "ytdYoyPct": 30.91496502394418,
+          "remark": "主要受惠於香港、新加坡及台灣等主要營運據點業務成長，致本月合併營收較去年同期大幅增加。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 243780,
+          "publicIssueDate": "91/09/26",
+          "businessDescription": "電子材料零售業、生物技術服務業\n西藥製造業(批發、零售業)、醫療器材製造業(批發、零售業)\n資訊軟體服務業、化粧品製造業(批發、零售業)"
+        },
+        {
           "market": "上市",
           "code": "6924",
           "name": "榮惠-KY創",
@@ -366,6 +494,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 304352,
           "publicIssueDate": "113/10/16",
           "businessDescription": "印刷電路板\n工業電腦及工控領域相關電子產品"
+        },
+        {
+          "market": "上櫃",
+          "code": "3226",
+          "name": "龍鋒",
+          "industry": "電機機械",
+          "currentRevenue": 227072,
+          "momPct": 3.827600239596527,
+          "yoyPct": 123.24776577232015,
+          "ytdYoyPct": 42.071381931027986,
+          "remark": "因受讓自龍鋒企業之特定營業部門併入整體營運，受惠於組織整併效應帶動整體銷售成長所致。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 289232,
+          "publicIssueDate": "91/10/15",
+          "businessDescription": "汽車車燈\n車用週邊零組件"
         },
         {
           "market": "上市",
@@ -400,6 +544,22 @@ window.twRevenueHistory = {
           "businessDescription": "活動扳手\n其他手工具"
         },
         {
+          "market": "上櫃",
+          "code": "5220",
+          "name": "萬達光電",
+          "industry": "光電業",
+          "currentRevenue": 92598,
+          "momPct": 24.387786628695782,
+          "yoyPct": 120.71842299716349,
+          "ytdYoyPct": 49.429755944931166,
+          "remark": "新客戶導入量產及產品線組合多元化",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 158518,
+          "publicIssueDate": "100/01/05",
+          "businessDescription": "單點及多點投射式電容觸控面板、五線電阻式觸控面製造製造買賣\n觸控面板控制器及IC買賣\n勞務收入"
+        },
+        {
           "market": "上市",
           "code": "2432",
           "name": "倚天酷碁-創",
@@ -414,6 +574,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 675179,
           "publicIssueDate": "111/09/30",
           "businessDescription": "電信加值網路業務、電腦軟硬體應用系統之設計、銷售、出租\n電腦創新週邊商品與生活智慧產品之銷售"
+        },
+        {
+          "market": "上市",
+          "code": "4977",
+          "name": "眾達-KY",
+          "industry": "通信網路業",
+          "currentRevenue": 220546,
+          "momPct": 15.136359839625793,
+          "yoyPct": 118.78044183439643,
+          "ytdYoyPct": 44.54076196175674,
+          "remark": "因納入品固集團營收",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 325897,
+          "publicIssueDate": "101/12/03",
+          "businessDescription": "設計、研發、生產及銷售光收發模組"
         },
         {
           "market": "上市",
@@ -432,6 +608,22 @@ window.twRevenueHistory = {
           "businessDescription": "一、研究、開發、生產、製造及銷售：各種應用積體電路1.嵌入式記\n憶體及邏輯元件。2.設計用元件資料庫。3.設計用自動化工具\n二、提供前述產品相關及客戶委託之技術服務。"
         },
         {
+          "market": "上櫃",
+          "code": "3332",
+          "name": "幸康",
+          "industry": "電子零組件業",
+          "currentRevenue": 224292,
+          "momPct": 21.673655601907356,
+          "yoyPct": 116.8832675794848,
+          "ytdYoyPct": 31.315713249307,
+          "remark": "配合客戶訂單交貨時程出貨",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：224,292 千元",
+          "previousHighRevenue": 207862,
+          "publicIssueDate": "92/09/08",
+          "businessDescription": "電源供應器、電源轉換器、電池充電器、各式變壓器\n塑膠射出成型加工及買賣業務\n各種無線通訊器材之買賣、裝設及進出口業務"
+        },
+        {
           "market": "上市",
           "code": "4927",
           "name": "泰鼎-KY",
@@ -448,6 +640,22 @@ window.twRevenueHistory = {
           "businessDescription": "單面、雙面與多層印刷電路板之製造與銷售"
         },
         {
+          "market": "上櫃",
+          "code": "1595",
+          "name": "川寶",
+          "industry": "半導體業",
+          "currentRevenue": 111628,
+          "momPct": 0.6519092917361706,
+          "yoyPct": 109.6143012731438,
+          "ytdYoyPct": 41.85449609206692,
+          "remark": "主係本月設備出貨較去年同期增加所致",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 253639,
+          "publicIssueDate": "99/09/21",
+          "businessDescription": "電子零組件製造業\n設計、研發、生產CCD自動對位曝光機"
+        },
+        {
           "market": "上市",
           "code": "4770",
           "name": "上品",
@@ -462,6 +670,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 697874,
           "publicIssueDate": "109/06/23",
           "businessDescription": "氟素樹脂應用材料之製造、加工及買賣。\n氟素樹脂內襯設備之製造、加工及買賣。\n各式化學品儲存槽、運送管道及輸送設備等系統工程設計與製造。"
+        },
+        {
+          "market": "上櫃",
+          "code": "3115",
+          "name": "富榮綱",
+          "industry": "電子零組件業",
+          "currentRevenue": 1168,
+          "momPct": 58.91156462585034,
+          "yoyPct": 105.63380281690141,
+          "ytdYoyPct": 91.13858835651726,
+          "remark": "去年受限於發票開立額度，今年配合業務擴展需求向稅局申請發票增量致營收增加。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 274902,
+          "publicIssueDate": "90/06/27",
+          "businessDescription": "電子零組件製造業；電器及視聽電子產品製造業；模具製造業；\n電子材料批發業；鋼鐵、鋁、銅及鎂基本工業；電子材料零售業\n國際貿易業；其他金屬製品製造業；資訊軟體服務業；其他"
         },
         {
           "market": "上市",
@@ -526,6 +750,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 460065063,
           "publicIssueDate": "91/12/03",
           "businessDescription": "3C電子產品\n其他"
+        },
+        {
+          "market": "上櫃",
+          "code": "3581",
+          "name": "博磊",
+          "industry": "半導體業",
+          "currentRevenue": 255478,
+          "momPct": 60.58507027380384,
+          "yoyPct": 98.05724386008434,
+          "ytdYoyPct": 25.669221255698666,
+          "remark": "主要係因市場需求較去年同期成長所致。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：255,478 千元",
+          "previousHighRevenue": 217890,
+          "publicIssueDate": "96/09/07",
+          "businessDescription": "電子零組件製造\n機械設備製造業務\n電子零件材料批發及零售業務"
         },
         {
           "market": "上市",
@@ -609,6 +849,54 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "4991",
+          "name": "環宇-KY",
+          "industry": "半導體業",
+          "currentRevenue": 391711,
+          "momPct": 24.951274518247732,
+          "yoyPct": 92.53617632023908,
+          "ytdYoyPct": 54.38617938980875,
+          "remark": "因自有光電元件產品的客戶需求持續成長、基板供應穩定、並晶圓代工訂單需求持續穩健，致本月銷量較去年同期增加93%。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：391,711 千元",
+          "previousHighRevenue": 338030,
+          "publicIssueDate": "101/01/17",
+          "businessDescription": "砷化鎵/磷化銦/氮化鎵及碳化矽高階射頻及光電元件化合物晶圓代工\n自有品牌光電元件產品之研究、開發、製造及銷售業務\n相關智慧財產權授權"
+        },
+        {
+          "market": "上櫃",
+          "code": "3485",
+          "name": "敘豐",
+          "industry": "電子零組件業",
+          "currentRevenue": 76770,
+          "momPct": 25.646481178396073,
+          "yoyPct": 91.63754368447329,
+          "ytdYoyPct": 25.484653405862478,
+          "remark": "配合客戶裝機",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：76,770 千元",
+          "previousHighRevenue": 62678,
+          "publicIssueDate": "94/06/21",
+          "businessDescription": "高階IC覆晶載板FCBGA設備\nLCD(光電)製程設備\n智能自動化設備"
+        },
+        {
+          "market": "上櫃",
+          "code": "4577",
+          "name": "達航科技",
+          "industry": "其他電子業",
+          "currentRevenue": 157797,
+          "momPct": 51.84030484108426,
+          "yoyPct": 91.08611148112716,
+          "ytdYoyPct": 53.47244230377006,
+          "remark": "本期較去年同期變動53.47%，主係設備產銷較去年同期增加 64,517仟元所致。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 170420,
+          "publicIssueDate": "107/09/12",
+          "businessDescription": "雷射加工機相關服務\nPCB鑽孔機及其服務\n自有品牌及其設備"
+        },
+        {
+          "market": "上櫃",
           "code": "1599",
           "name": "宏佳騰",
           "industry": "電機機械",
@@ -622,6 +910,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 537982,
           "publicIssueDate": "100/08/25",
           "businessDescription": "機車及其零件製造及銷售\n沙灘車及其零件製造及銷售\n其他車輛及其零件製造及銷售"
+        },
+        {
+          "market": "上櫃",
+          "code": "1815",
+          "name": "富喬",
+          "industry": "電子零組件業",
+          "currentRevenue": 1082779,
+          "momPct": 3.234581013735957,
+          "yoyPct": 88.96699645200079,
+          "ytdYoyPct": 61.61504299527478,
+          "remark": "主要受惠於AI伺服器與高速傳輸需求帶動高階產品出貨比重提高，電子級玻纖布產品市場價格走高。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：1,082,779 千元",
+          "previousHighRevenue": 1048853,
+          "publicIssueDate": "92/01/21",
+          "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
         {
           "market": "上市",
@@ -736,6 +1040,22 @@ window.twRevenueHistory = {
           "businessDescription": "繼電器"
         },
         {
+          "market": "上櫃",
+          "code": "7751",
+          "name": "竑騰",
+          "industry": "半導體業",
+          "currentRevenue": 322838,
+          "momPct": 7.2964996477047634,
+          "yoyPct": 84.26300619274564,
+          "ytdYoyPct": 63.70007792626295,
+          "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：322,838 千元",
+          "previousHighRevenue": 300884,
+          "publicIssueDate": "113/06/04",
+          "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
+        },
+        {
           "market": "上市",
           "code": "4576",
           "name": "大銀微系統",
@@ -832,6 +1152,22 @@ window.twRevenueHistory = {
           "businessDescription": "IC測試分選機及其相關設備整合性解決方案"
         },
         {
+          "market": "上市",
+          "code": "6201",
+          "name": "亞弘電",
+          "industry": "其他電子業",
+          "currentRevenue": 456829,
+          "momPct": 25.675448900822285,
+          "yoyPct": 72.76839234996237,
+          "ytdYoyPct": 12.784552291923932,
+          "remark": "訂單增加",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 469208,
+          "publicIssueDate": "89/12/04",
+          "businessDescription": "專業音訊產品\n小家電產品.醫療器材產品\n電子零組件製造業"
+        },
+        {
           "market": "上櫃",
           "code": "8383",
           "name": "千附",
@@ -910,6 +1246,38 @@ window.twRevenueHistory = {
           "previousHighRevenue": 2290904,
           "publicIssueDate": "99/07/22",
           "businessDescription": "積體電路設計業"
+        },
+        {
+          "market": "上櫃",
+          "code": "3555",
+          "name": "博士旺",
+          "industry": "半導體業",
+          "currentRevenue": 57598,
+          "momPct": 33.32561746255874,
+          "yoyPct": 68.68154395829673,
+          "ytdYoyPct": 201.90476994227458,
+          "remark": "本月因銷售電子產品，致本月及累計營收較去年同期增加。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 102925,
+          "publicIssueDate": "96/01/17",
+          "businessDescription": "電子零組件之批發與零售\n軟體開發\n生技產品之銷售"
+        },
+        {
+          "market": "上市",
+          "code": "5288",
+          "name": "豐祥-KY",
+          "industry": "電機機械",
+          "currentRevenue": 912825,
+          "momPct": 11.021177123063751,
+          "yoyPct": 66.26625186242974,
+          "ytdYoyPct": 40.71480383406773,
+          "remark": "主係北美休閒車輛客戶新產品出貨所致",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：912,825 千元",
+          "previousHighRevenue": 857013,
+          "publicIssueDate": "103/08/06",
+          "businessDescription": "汽機車零組件之製造、加工、買賣、五金零組件、機械零組件及裝配\n醫療器材之製造、加工、買賣、五金零組件、機械零組件及裝配\n休閒車輛零組件之製造、加工、買賣"
         },
         {
           "market": "上櫃",
@@ -1009,6 +1377,22 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "8455",
+          "name": "大拓-KY",
+          "industry": "其他電子業",
+          "currentRevenue": 136527,
+          "momPct": 14.19311129326352,
+          "yoyPct": 58.82804592887307,
+          "ytdYoyPct": 15.480466943300144,
+          "remark": "本期營收較去年同期增加逾 50%，係因主要客戶之商品及設備專案訂單成長所致。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 301118,
+          "publicIssueDate": "104/12/01",
+          "businessDescription": "經營電機、電子零件代理經銷業務\n工廠自動化設備銷售組裝製品業務\n嵌入式電腦組裝製品業務"
+        },
+        {
+          "market": "上櫃",
           "code": "3290",
           "name": "東浦",
           "industry": "電子零組件業",
@@ -1022,6 +1406,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 525341,
           "publicIssueDate": "92/06/24",
           "businessDescription": "各種塑膠製品及模具製造、加工及買賣業務\n電子零組件製造加工及買賣業務\n有線通信機械器材製造及電信器材批發、零售"
+        },
+        {
+          "market": "上櫃",
+          "code": "4442",
+          "name": "竣邦-KY",
+          "industry": "紡織纖維",
+          "currentRevenue": 208184,
+          "momPct": 10.314276781882057,
+          "yoyPct": 56.335373408928774,
+          "ytdYoyPct": 39.16735135459204,
+          "remark": "客戶採用之產品品項及出貨量同步增加",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 277084,
+          "publicIssueDate": "112/10/18",
+          "businessDescription": "成衣服裝機能性布料之開發、設計、生產及銷售"
         },
         {
           "market": "上櫃",
@@ -1054,6 +1454,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 5367564,
           "publicIssueDate": "91/06/10",
           "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
+        },
+        {
+          "market": "上櫃",
+          "code": "8358",
+          "name": "金居",
+          "industry": "電子零組件業",
+          "currentRevenue": 1109122,
+          "momPct": 0.09783057981765968,
+          "yoyPct": 54.945342022729335,
+          "ytdYoyPct": 50.40949425201584,
+          "remark": "本月及本年營收較去年同期增加,係需求增加及優化產品組合所致",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：1,109,122 千元",
+          "previousHighRevenue": 1108038,
+          "publicIssueDate": "89/10/06",
+          "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
         {
           "market": "上市",
@@ -1118,6 +1534,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 2295985,
           "publicIssueDate": "91/05/23",
           "businessDescription": "半導體封裝材料之銷售\n封裝機器設備之買賣與安裝\n提供封裝技術服務"
+        },
+        {
+          "market": "上市",
+          "code": "7821",
+          "name": "神數",
+          "industry": "汽車工業",
+          "currentRevenue": 1100449,
+          "momPct": 24.07785753104627,
+          "yoyPct": 52.66648076701641,
+          "ytdYoyPct": 30.89510167010979,
+          "remark": "本月營收較去年同期增加，主要係客戶需求成長及出貨量增加所致",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1144409,
+          "publicIssueDate": "114/03/21",
+          "businessDescription": "汽車電子與智慧物聯暨工業電腦產品"
         },
         {
           "market": "上市",
@@ -1233,6 +1665,22 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "3131",
+          "name": "弘塑",
+          "industry": "半導體業",
+          "currentRevenue": 838583,
+          "momPct": 11.366343734022138,
+          "yoyPct": 48.26851537525814,
+          "ytdYoyPct": 29.57583155214169,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1007414,
+          "publicIssueDate": "97/09/11",
+          "businessDescription": "半導體及積體電路製造設備之工程承包、製造、買賣及維修工程。\n化學品：工業級、試藥級、電子級混酸（蝕刻液）、電鑄藥液。\n半導體相關之機械安裝、電子零組件製造。"
+        },
+        {
+          "market": "上櫃",
           "code": "4749",
           "name": "新應材",
           "industry": "半導體業",
@@ -1246,6 +1694,38 @@ window.twRevenueHistory = {
           "previousHighRevenue": 484959,
           "publicIssueDate": "110/09/01",
           "businessDescription": "電子材料批發業\n其他化學製品製造業\n資源回收業"
+        },
+        {
+          "market": "上櫃",
+          "code": "7703",
+          "name": "銳澤",
+          "industry": "其他電子業",
+          "currentRevenue": 451630,
+          "momPct": 31.548593432328047,
+          "yoyPct": 47.63444269738584,
+          "ytdYoyPct": 31.109935638600405,
+          "remark": "-",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：451,630 千元",
+          "previousHighRevenue": 368630,
+          "publicIssueDate": "112/09/19",
+          "businessDescription": "高科技廠房之設備及廠務系統相關配管設計規畫及工程管理\n特殊氣體供應系統之代理、製造及安裝\n半導體設備所需之相關儀器及其材料、零配件等進出口銷售業務"
+        },
+        {
+          "market": "上市",
+          "code": "3673",
+          "name": "TPK-KY",
+          "industry": "光電業",
+          "currentRevenue": 6867119,
+          "momPct": 17.880053159257706,
+          "yoyPct": 47.06549773002224,
+          "ytdYoyPct": 20.48262588615976,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 19774280,
+          "publicIssueDate": "99/07/27",
+          "businessDescription": "觸控感應器、觸控模組、觸控螢幕、\nITO玻璃及保護玻璃相關產品之研發、生產及銷售。"
         },
         {
           "market": "上櫃",
@@ -1328,6 +1808,22 @@ window.twRevenueHistory = {
           "businessDescription": "自攻螺絲、木螺絲與烤漆螺絲等建築產品及五金製品製造。\n各種有關螺絲機械之製造及加工買賣。\n表面處理、熱處理及伸線製造及買賣業務。"
         },
         {
+          "market": "上櫃",
+          "code": "6185",
+          "name": "幃翔",
+          "industry": "電子零組件業",
+          "currentRevenue": 79298,
+          "momPct": 11.838542254315694,
+          "yoyPct": 45.559675465325455,
+          "ytdYoyPct": 43.7912701071353,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 193147,
+          "publicIssueDate": "90/01/02",
+          "businessDescription": "連接器"
+        },
+        {
           "market": "上市",
           "code": "6197",
           "name": "佳必琪",
@@ -1374,6 +1870,38 @@ window.twRevenueHistory = {
           "previousHighRevenue": 2450864,
           "publicIssueDate": "93/06/17",
           "businessDescription": "半導體設備、次系統及系統整合\n平面顯示器設備、次系統及系統整合"
+        },
+        {
+          "market": "上市",
+          "code": "6887",
+          "name": "寶綠特-KY",
+          "industry": "綠能環保",
+          "currentRevenue": 455123,
+          "momPct": 27.93266095482246,
+          "yoyPct": 44.39731208040915,
+          "ytdYoyPct": 4.241252292106076,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 872356,
+          "publicIssueDate": "113/11/22",
+          "businessDescription": "再生聚酯生產設備、再生聚酯粒、聚酯纖維之生產銷售"
+        },
+        {
+          "market": "上櫃",
+          "code": "4430",
+          "name": "耀億",
+          "industry": "其他",
+          "currentRevenue": 231639,
+          "momPct": 11.079728005984636,
+          "yoyPct": 44.337753296278755,
+          "ytdYoyPct": 16.60553998781192,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 244968,
+          "publicIssueDate": "98/09/11",
+          "businessDescription": "體育用品、工業用線、尼龍線、釣漁線、割草線等\n各種紡紗、織布、不織布、其他紡織及製品製造\n育樂用品、布疋、衣著、鞋、帽、傘、服飾品、漁具等批發買賣"
         },
         {
           "market": "上櫃",
@@ -1584,6 +2112,22 @@ window.twRevenueHistory = {
           "businessDescription": "資訊軟硬體產品整合規劃銷售、顧問諮詢\n導入、雲端建置及管理維運等服務"
         },
         {
+          "market": "上市",
+          "code": "6916",
+          "name": "華凌",
+          "industry": "光電業",
+          "currentRevenue": 241973,
+          "momPct": 15.833086003695584,
+          "yoyPct": 40.943377543234256,
+          "ytdYoyPct": 26.717220102297638,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 328849,
+          "publicIssueDate": "111/08/16",
+          "businessDescription": "STN、TFT及PMOLED顯示器面板及模組\n系統整合模組、電子紙及Embeded產品研發設計\n電子零組件製造、電子材料批發及零售"
+        },
+        {
           "market": "上櫃",
           "code": "6683",
           "name": "雍智科技",
@@ -1617,6 +2161,22 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "8038",
+          "name": "長園科",
+          "industry": "電子零組件業",
+          "currentRevenue": 53225,
+          "momPct": 27.56141402037148,
+          "yoyPct": 39.26319369946885,
+          "ytdYoyPct": 24.50731444237208,
+          "remark": "無",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 107418,
+          "publicIssueDate": "89/12/16",
+          "businessDescription": "研發及生產鋰二次電池正極材料\n各類高容量鋰電池模組與應用系統\n鋰電池及高分子電池製造技術移轉顧問服務業"
+        },
+        {
+          "market": "上櫃",
           "code": "6829",
           "name": "千附精密",
           "industry": "半導體業",
@@ -1633,6 +2193,22 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "4979",
+          "name": "華星光",
+          "industry": "通信網路業",
+          "currentRevenue": 572048,
+          "momPct": 2.4285343384334404,
+          "yoyPct": 37.88475537151039,
+          "ytdYoyPct": 32.262725327589244,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 574774,
+          "publicIssueDate": "99/09/23",
+          "businessDescription": "電子零組件製造業及電子材料批發業等相關產業"
+        },
+        {
+          "market": "上櫃",
           "code": "8074",
           "name": "鉅橡",
           "industry": "電子零組件業",
@@ -1646,6 +2222,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 148286,
           "publicIssueDate": "91/05/24",
           "businessDescription": "印刷電路基板之製造加工買賣業務\n絕緣材料之製造加工買賣業務\n電木管.電木棒之製造加工買賣業務"
+        },
+        {
+          "market": "上櫃",
+          "code": "3191",
+          "name": "雲嘉南",
+          "industry": "電子零組件業",
+          "currentRevenue": 17176,
+          "momPct": 11.121174872226176,
+          "yoyPct": 37.507005043631416,
+          "ytdYoyPct": 12.615557420600615,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 174098,
+          "publicIssueDate": "91/06/11",
+          "businessDescription": "電子零件,電子材料之製造加工及進出口貿易等業務\n變壓器線架製造及銷售\nNULL"
         },
         {
           "market": "上市",
@@ -1694,6 +2286,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 614164,
           "publicIssueDate": "105/01/19",
           "businessDescription": "功率半導體封裝測試"
+        },
+        {
+          "market": "上櫃",
+          "code": "3158",
+          "name": "嘉實",
+          "industry": "資訊服務業",
+          "currentRevenue": 132701,
+          "momPct": 27.243525204000424,
+          "yoyPct": 35.7485550611222,
+          "ytdYoyPct": 21.20728824081045,
+          "remark": "-",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：132,701 千元",
+          "previousHighRevenue": 115665,
+          "publicIssueDate": "89/07/12",
+          "businessDescription": "資訊費收入\n其他"
         },
         {
           "market": "上市",
@@ -1825,6 +2433,22 @@ window.twRevenueHistory = {
         },
         {
           "market": "上市",
+          "code": "3501",
+          "name": "維熹",
+          "industry": "電子零組件業",
+          "currentRevenue": 580668,
+          "momPct": 10.4338862622336,
+          "yoyPct": 33.1181439919304,
+          "ytdYoyPct": 1.9783702819686635,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 625417,
+          "publicIssueDate": "94/09/15",
+          "businessDescription": "電子、資訊、電機及電器類電源線組\n插座、插頭、轉接頭、組合式插頭\n其他"
+        },
+        {
+          "market": "上市",
           "code": "6830",
           "name": "汎銓",
           "industry": "其他電子業",
@@ -1918,6 +2542,38 @@ window.twRevenueHistory = {
           "previousHighRevenue": 42730,
           "publicIssueDate": "104/04/17",
           "businessDescription": "光收發模組及光學次模組等光纖通訊相關產品之研發、生產與銷售"
+        },
+        {
+          "market": "上市",
+          "code": "6952",
+          "name": "大武山",
+          "industry": "其他",
+          "currentRevenue": 238267,
+          "momPct": 1.2265273175291018,
+          "yoyPct": 30.961266812138266,
+          "ytdYoyPct": 28.644904962364013,
+          "remark": "-",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：238,267 千元",
+          "previousHighRevenue": 235380,
+          "publicIssueDate": "112/03/17",
+          "businessDescription": "鮮蛋\n蛋加工品"
+        },
+        {
+          "market": "上櫃",
+          "code": "8043",
+          "name": "蜜望實",
+          "industry": "電子零組件業",
+          "currentRevenue": 683886,
+          "momPct": 33.37350807395273,
+          "yoyPct": 30.802157447785174,
+          "ytdYoyPct": 41.89409676623449,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1008392,
+          "publicIssueDate": "91/05/10",
+          "businessDescription": "(1).一般進出口業務\n(2).電子零件之買買\n(3).代理國內外廠商有關產品之經銷報價及投標業務"
         },
         {
           "market": "上市",
@@ -2032,6 +2688,22 @@ window.twRevenueHistory = {
           "businessDescription": "影像處理IC設計\n通信電子系列產品之研究開發生產及銷售\n超大型積體電路晶片及其組合電路板之設計及測試服務"
         },
         {
+          "market": "上櫃",
+          "code": "4741",
+          "name": "泓瀚",
+          "industry": "化學工業",
+          "currentRevenue": 52874,
+          "momPct": 76.81246655965757,
+          "yoyPct": 17.709655157060485,
+          "ytdYoyPct": 11.862174360998354,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 87086,
+          "publicIssueDate": "97/12/16",
+          "businessDescription": "噴墨印刷、廣告設備及墨水生產\nMicro LED, 半導體零配件,細胞染色,病毒檢測等噴墨製程代工\n電子材料及特用化學品奈米化製造"
+        },
+        {
           "market": "上市",
           "code": "3515",
           "name": "華擎",
@@ -2078,6 +2750,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 1207040,
           "publicIssueDate": "99/10/19",
           "businessDescription": "馬口鐵、鋁罐及相關產品製造與銷售，充填代工生產"
+        },
+        {
+          "market": "上市",
+          "code": "8473",
+          "name": "山林水",
+          "industry": "綠能環保",
+          "currentRevenue": 542615,
+          "momPct": 30.569692594597846,
+          "yoyPct": 8.640114042938288,
+          "ytdYoyPct": 2.4315343676923713,
+          "remark": "-",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 829580,
+          "publicIssueDate": "103/12/27",
+          "businessDescription": "環境保護工程營造業\n廢(污)水處理業"
         },
         {
           "market": "上櫃",
@@ -2194,6 +2882,22 @@ window.twRevenueHistory = {
           "businessDescription": "伺服器相關 (含 AI 伺服器)\n數據中心及 AI 基礎建設\n軟體服務、資安及顧問"
         },
         {
+          "market": "上櫃",
+          "code": "6265",
+          "name": "方土昶",
+          "industry": "電子通路業",
+          "currentRevenue": 375027,
+          "momPct": 44.89093395767171,
+          "yoyPct": 261.4892283965492,
+          "ytdYoyPct": 538.9881897089567,
+          "remark": "受市場需求成長影響",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1364620,
+          "publicIssueDate": "89/11/15",
+          "businessDescription": "電子零件買賣"
+        },
+        {
           "market": "上市",
           "code": "6672",
           "name": "騰輝電子-KY",
@@ -2224,6 +2928,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 242318,
           "publicIssueDate": "90/08/01",
           "businessDescription": "通訊設備\n物聯網"
+        },
+        {
+          "market": "上櫃",
+          "code": "8088",
+          "name": "品安",
+          "industry": "半導體業",
+          "currentRevenue": 666555,
+          "momPct": 301.8126797157101,
+          "yoyPct": 248.23597636474773,
+          "ytdYoyPct": 72.23120716279303,
+          "remark": "係因DRAM IC 報價上漲所致",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：666,555 千元",
+          "previousHighRevenue": 413991,
+          "publicIssueDate": "91/07/02",
+          "businessDescription": "記憶體模組 積體電路 快閃記憶體 代工"
         },
         {
           "market": "上櫃",
@@ -2355,6 +3075,38 @@ window.twRevenueHistory = {
         },
         {
           "market": "上市",
+          "code": "6933",
+          "name": "AMAX-KY",
+          "industry": "電腦及週邊設備業",
+          "currentRevenue": 1491166,
+          "momPct": 3.0706235113102407,
+          "yoyPct": 179.88610598074987,
+          "ytdYoyPct": 85.1869916398538,
+          "remark": "本期營收受惠於核心產品市場需求持續成長，相關業務穩健推進，帶動整體營運規模擴大，並逐步展現AI基礎設施市場布局成效。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：1,491,166 千元",
+          "previousHighRevenue": 1446742,
+          "publicIssueDate": "112/08/28",
+          "businessDescription": "AI高效能運算\n高密度伺服器和存儲\n液冷整機櫃解決方案"
+        },
+        {
+          "market": "上櫃",
+          "code": "6613",
+          "name": "朋億*",
+          "industry": "其他電子業",
+          "currentRevenue": 2411189,
+          "momPct": 80.5099699423177,
+          "yoyPct": 170.7147949588795,
+          "ytdYoyPct": 84.5683656833453,
+          "remark": "營收較去年同期增加主係半導體擴廠暢旺",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：2,411,189 千元",
+          "previousHighRevenue": 1992776,
+          "publicIssueDate": "105/10/18",
+          "businessDescription": "高科技產業製程系統、設備製造、安裝及銷售"
+        },
+        {
+          "market": "上市",
           "code": "6834",
           "name": "天二科技",
           "industry": "電子零組件業",
@@ -2384,6 +3136,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 285684,
           "publicIssueDate": "114/04/10",
           "businessDescription": "半導體自動化設備開發、製造及銷售業務"
+        },
+        {
+          "market": "上櫃",
+          "code": "8024",
+          "name": "佑華",
+          "industry": "半導體業",
+          "currentRevenue": 25970,
+          "momPct": 12.707230275149726,
+          "yoyPct": 160.3769801483858,
+          "ytdYoyPct": 47.73192444705699,
+          "remark": "本月營收較去年同期增加，主係客戶需求增加。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 78887,
+          "publicIssueDate": "89/06/20",
+          "businessDescription": "研究、設計、開發、製作及銷售各種微電子積體電路產品\n電腦與電腦週邊及其零件之設計、製造及買賣業務\n事務機器、通訊器材之設計、製造及買賣業務"
         },
         {
           "market": "上櫃",
@@ -2434,6 +3202,54 @@ window.twRevenueHistory = {
           "businessDescription": "金屬沖壓、塑膠射出成型及組裝等EMS電子專業供應鏈的銷售服務"
         },
         {
+          "market": "上櫃",
+          "code": "6234",
+          "name": "高僑",
+          "industry": "光電業",
+          "currentRevenue": 123297,
+          "momPct": 11.246751840623647,
+          "yoyPct": 135.14255745208354,
+          "ytdYoyPct": 74.27384258347828,
+          "remark": "本月專案驗收入帳金額較高",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 624416,
+          "publicIssueDate": "90/07/16",
+          "businessDescription": "自動化輸送及倉儲設備\n產業專業自動化機器及各類腔體組裝\n精密微型鑽頭"
+        },
+        {
+          "market": "上櫃",
+          "code": "5536",
+          "name": "聖暉*",
+          "industry": "其他電子業",
+          "currentRevenue": 8725194,
+          "momPct": 70.80285540787989,
+          "yoyPct": 134.1155525742076,
+          "ytdYoyPct": 41.83847225413392,
+          "remark": "係因半導體業廠務工程與設備採購等資本支出增加，故使營收本期單月成長50%以上。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：8,725,194 千元",
+          "previousHighRevenue": 5192188,
+          "publicIssueDate": "98/09/24",
+          "businessDescription": "電子及生技醫藥等高科技產業無塵室機電.製程設施之設計與建造\n節能技術服務\n機電空調系統整合"
+        },
+        {
+          "market": "上櫃",
+          "code": "3224",
+          "name": "三顧",
+          "industry": "電子通路業",
+          "currentRevenue": 233188,
+          "momPct": 14.565615772743575,
+          "yoyPct": 130.4092642728692,
+          "ytdYoyPct": 30.91496502394418,
+          "remark": "主要受惠於香港、新加坡及台灣等主要營運據點業務成長，致本月合併營收較去年同期大幅增加。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 243780,
+          "publicIssueDate": "91/09/26",
+          "businessDescription": "電子材料零售業、生物技術服務業\n西藥製造業(批發、零售業)、醫療器材製造業(批發、零售業)\n資訊軟體服務業、化粧品製造業(批發、零售業)"
+        },
+        {
           "market": "上市",
           "code": "6924",
           "name": "榮惠-KY創",
@@ -2448,6 +3264,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 304352,
           "publicIssueDate": "113/10/16",
           "businessDescription": "印刷電路板\n工業電腦及工控領域相關電子產品"
+        },
+        {
+          "market": "上櫃",
+          "code": "3226",
+          "name": "龍鋒",
+          "industry": "電機機械",
+          "currentRevenue": 227072,
+          "momPct": 3.827600239596527,
+          "yoyPct": 123.24776577232015,
+          "ytdYoyPct": 42.071381931027986,
+          "remark": "因受讓自龍鋒企業之特定營業部門併入整體營運，受惠於組織整併效應帶動整體銷售成長所致。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 289232,
+          "publicIssueDate": "91/10/15",
+          "businessDescription": "汽車車燈\n車用週邊零組件"
         },
         {
           "market": "上市",
@@ -2482,6 +3314,22 @@ window.twRevenueHistory = {
           "businessDescription": "活動扳手\n其他手工具"
         },
         {
+          "market": "上櫃",
+          "code": "5220",
+          "name": "萬達光電",
+          "industry": "光電業",
+          "currentRevenue": 92598,
+          "momPct": 24.387786628695782,
+          "yoyPct": 120.71842299716349,
+          "ytdYoyPct": 49.429755944931166,
+          "remark": "新客戶導入量產及產品線組合多元化",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 158518,
+          "publicIssueDate": "100/01/05",
+          "businessDescription": "單點及多點投射式電容觸控面板、五線電阻式觸控面製造製造買賣\n觸控面板控制器及IC買賣\n勞務收入"
+        },
+        {
           "market": "上市",
           "code": "2432",
           "name": "倚天酷碁-創",
@@ -2496,6 +3344,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 675179,
           "publicIssueDate": "111/09/30",
           "businessDescription": "電信加值網路業務、電腦軟硬體應用系統之設計、銷售、出租\n電腦創新週邊商品與生活智慧產品之銷售"
+        },
+        {
+          "market": "上市",
+          "code": "4977",
+          "name": "眾達-KY",
+          "industry": "通信網路業",
+          "currentRevenue": 220546,
+          "momPct": 15.136359839625793,
+          "yoyPct": 118.78044183439643,
+          "ytdYoyPct": 44.54076196175674,
+          "remark": "因納入品固集團營收",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 325897,
+          "publicIssueDate": "101/12/03",
+          "businessDescription": "設計、研發、生產及銷售光收發模組"
         },
         {
           "market": "上市",
@@ -2514,6 +3378,22 @@ window.twRevenueHistory = {
           "businessDescription": "一、研究、開發、生產、製造及銷售：各種應用積體電路1.嵌入式記\n憶體及邏輯元件。2.設計用元件資料庫。3.設計用自動化工具\n二、提供前述產品相關及客戶委託之技術服務。"
         },
         {
+          "market": "上櫃",
+          "code": "3332",
+          "name": "幸康",
+          "industry": "電子零組件業",
+          "currentRevenue": 224292,
+          "momPct": 21.673655601907356,
+          "yoyPct": 116.8832675794848,
+          "ytdYoyPct": 31.315713249307,
+          "remark": "配合客戶訂單交貨時程出貨",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：224,292 千元",
+          "previousHighRevenue": 207862,
+          "publicIssueDate": "92/09/08",
+          "businessDescription": "電源供應器、電源轉換器、電池充電器、各式變壓器\n塑膠射出成型加工及買賣業務\n各種無線通訊器材之買賣、裝設及進出口業務"
+        },
+        {
           "market": "上市",
           "code": "4927",
           "name": "泰鼎-KY",
@@ -2530,6 +3410,22 @@ window.twRevenueHistory = {
           "businessDescription": "單面、雙面與多層印刷電路板之製造與銷售"
         },
         {
+          "market": "上櫃",
+          "code": "1595",
+          "name": "川寶",
+          "industry": "半導體業",
+          "currentRevenue": 111628,
+          "momPct": 0.6519092917361706,
+          "yoyPct": 109.6143012731438,
+          "ytdYoyPct": 41.85449609206692,
+          "remark": "主係本月設備出貨較去年同期增加所致",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 253639,
+          "publicIssueDate": "99/09/21",
+          "businessDescription": "電子零組件製造業\n設計、研發、生產CCD自動對位曝光機"
+        },
+        {
           "market": "上市",
           "code": "4770",
           "name": "上品",
@@ -2544,6 +3440,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 697874,
           "publicIssueDate": "109/06/23",
           "businessDescription": "氟素樹脂應用材料之製造、加工及買賣。\n氟素樹脂內襯設備之製造、加工及買賣。\n各式化學品儲存槽、運送管道及輸送設備等系統工程設計與製造。"
+        },
+        {
+          "market": "上櫃",
+          "code": "3115",
+          "name": "富榮綱",
+          "industry": "電子零組件業",
+          "currentRevenue": 1168,
+          "momPct": 58.91156462585034,
+          "yoyPct": 105.63380281690141,
+          "ytdYoyPct": 91.13858835651726,
+          "remark": "去年受限於發票開立額度，今年配合業務擴展需求向稅局申請發票增量致營收增加。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 274902,
+          "publicIssueDate": "90/06/27",
+          "businessDescription": "電子零組件製造業；電器及視聽電子產品製造業；模具製造業；\n電子材料批發業；鋼鐵、鋁、銅及鎂基本工業；電子材料零售業\n國際貿易業；其他金屬製品製造業；資訊軟體服務業；其他"
         },
         {
           "market": "上市",
@@ -2608,6 +3520,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 460065063,
           "publicIssueDate": "91/12/03",
           "businessDescription": "3C電子產品\n其他"
+        },
+        {
+          "market": "上櫃",
+          "code": "3581",
+          "name": "博磊",
+          "industry": "半導體業",
+          "currentRevenue": 255478,
+          "momPct": 60.58507027380384,
+          "yoyPct": 98.05724386008434,
+          "ytdYoyPct": 25.669221255698666,
+          "remark": "主要係因市場需求較去年同期成長所致。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：255,478 千元",
+          "previousHighRevenue": 217890,
+          "publicIssueDate": "96/09/07",
+          "businessDescription": "電子零組件製造\n機械設備製造業務\n電子零件材料批發及零售業務"
         },
         {
           "market": "上市",
@@ -2691,6 +3619,54 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "4991",
+          "name": "環宇-KY",
+          "industry": "半導體業",
+          "currentRevenue": 391711,
+          "momPct": 24.951274518247732,
+          "yoyPct": 92.53617632023908,
+          "ytdYoyPct": 54.38617938980875,
+          "remark": "因自有光電元件產品的客戶需求持續成長、基板供應穩定、並晶圓代工訂單需求持續穩健，致本月銷量較去年同期增加93%。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：391,711 千元",
+          "previousHighRevenue": 338030,
+          "publicIssueDate": "101/01/17",
+          "businessDescription": "砷化鎵/磷化銦/氮化鎵及碳化矽高階射頻及光電元件化合物晶圓代工\n自有品牌光電元件產品之研究、開發、製造及銷售業務\n相關智慧財產權授權"
+        },
+        {
+          "market": "上櫃",
+          "code": "3485",
+          "name": "敘豐",
+          "industry": "電子零組件業",
+          "currentRevenue": 76770,
+          "momPct": 25.646481178396073,
+          "yoyPct": 91.63754368447329,
+          "ytdYoyPct": 25.484653405862478,
+          "remark": "配合客戶裝機",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：76,770 千元",
+          "previousHighRevenue": 62678,
+          "publicIssueDate": "94/06/21",
+          "businessDescription": "高階IC覆晶載板FCBGA設備\nLCD(光電)製程設備\n智能自動化設備"
+        },
+        {
+          "market": "上櫃",
+          "code": "4577",
+          "name": "達航科技",
+          "industry": "其他電子業",
+          "currentRevenue": 157797,
+          "momPct": 51.84030484108426,
+          "yoyPct": 91.08611148112716,
+          "ytdYoyPct": 53.47244230377006,
+          "remark": "本期較去年同期變動53.47%，主係設備產銷較去年同期增加 64,517仟元所致。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 170420,
+          "publicIssueDate": "107/09/12",
+          "businessDescription": "雷射加工機相關服務\nPCB鑽孔機及其服務\n自有品牌及其設備"
+        },
+        {
+          "market": "上櫃",
           "code": "1599",
           "name": "宏佳騰",
           "industry": "電機機械",
@@ -2704,6 +3680,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 537982,
           "publicIssueDate": "100/08/25",
           "businessDescription": "機車及其零件製造及銷售\n沙灘車及其零件製造及銷售\n其他車輛及其零件製造及銷售"
+        },
+        {
+          "market": "上櫃",
+          "code": "1815",
+          "name": "富喬",
+          "industry": "電子零組件業",
+          "currentRevenue": 1082779,
+          "momPct": 3.234581013735957,
+          "yoyPct": 88.96699645200079,
+          "ytdYoyPct": 61.61504299527478,
+          "remark": "主要受惠於AI伺服器與高速傳輸需求帶動高階產品出貨比重提高，電子級玻纖布產品市場價格走高。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：1,082,779 千元",
+          "previousHighRevenue": 1048853,
+          "publicIssueDate": "92/01/21",
+          "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
         {
           "market": "上市",
@@ -2818,6 +3810,22 @@ window.twRevenueHistory = {
           "businessDescription": "繼電器"
         },
         {
+          "market": "上櫃",
+          "code": "7751",
+          "name": "竑騰",
+          "industry": "半導體業",
+          "currentRevenue": 322838,
+          "momPct": 7.2964996477047634,
+          "yoyPct": 84.26300619274564,
+          "ytdYoyPct": 63.70007792626295,
+          "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：322,838 千元",
+          "previousHighRevenue": 300884,
+          "publicIssueDate": "113/06/04",
+          "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
+        },
+        {
           "market": "上市",
           "code": "4576",
           "name": "大銀微系統",
@@ -2914,6 +3922,22 @@ window.twRevenueHistory = {
           "businessDescription": "IC測試分選機及其相關設備整合性解決方案"
         },
         {
+          "market": "上市",
+          "code": "6201",
+          "name": "亞弘電",
+          "industry": "其他電子業",
+          "currentRevenue": 456829,
+          "momPct": 25.675448900822285,
+          "yoyPct": 72.76839234996237,
+          "ytdYoyPct": 12.784552291923932,
+          "remark": "訂單增加",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 469208,
+          "publicIssueDate": "89/12/04",
+          "businessDescription": "專業音訊產品\n小家電產品.醫療器材產品\n電子零組件製造業"
+        },
+        {
           "market": "上櫃",
           "code": "8383",
           "name": "千附",
@@ -2992,6 +4016,38 @@ window.twRevenueHistory = {
           "previousHighRevenue": 2290904,
           "publicIssueDate": "99/07/22",
           "businessDescription": "積體電路設計業"
+        },
+        {
+          "market": "上櫃",
+          "code": "3555",
+          "name": "博士旺",
+          "industry": "半導體業",
+          "currentRevenue": 57598,
+          "momPct": 33.32561746255874,
+          "yoyPct": 68.68154395829673,
+          "ytdYoyPct": 201.90476994227458,
+          "remark": "本月因銷售電子產品，致本月及累計營收較去年同期增加。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 102925,
+          "publicIssueDate": "96/01/17",
+          "businessDescription": "電子零組件之批發與零售\n軟體開發\n生技產品之銷售"
+        },
+        {
+          "market": "上市",
+          "code": "5288",
+          "name": "豐祥-KY",
+          "industry": "電機機械",
+          "currentRevenue": 912825,
+          "momPct": 11.021177123063751,
+          "yoyPct": 66.26625186242974,
+          "ytdYoyPct": 40.71480383406773,
+          "remark": "主係北美休閒車輛客戶新產品出貨所致",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：912,825 千元",
+          "previousHighRevenue": 857013,
+          "publicIssueDate": "103/08/06",
+          "businessDescription": "汽機車零組件之製造、加工、買賣、五金零組件、機械零組件及裝配\n醫療器材之製造、加工、買賣、五金零組件、機械零組件及裝配\n休閒車輛零組件之製造、加工、買賣"
         },
         {
           "market": "上櫃",
@@ -3091,6 +4147,22 @@ window.twRevenueHistory = {
         },
         {
           "market": "上櫃",
+          "code": "8455",
+          "name": "大拓-KY",
+          "industry": "其他電子業",
+          "currentRevenue": 136527,
+          "momPct": 14.19311129326352,
+          "yoyPct": 58.82804592887307,
+          "ytdYoyPct": 15.480466943300144,
+          "remark": "本期營收較去年同期增加逾 50%，係因主要客戶之商品及設備專案訂單成長所致。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 301118,
+          "publicIssueDate": "104/12/01",
+          "businessDescription": "經營電機、電子零件代理經銷業務\n工廠自動化設備銷售組裝製品業務\n嵌入式電腦組裝製品業務"
+        },
+        {
+          "market": "上櫃",
           "code": "3290",
           "name": "東浦",
           "industry": "電子零組件業",
@@ -3104,6 +4176,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 525341,
           "publicIssueDate": "92/06/24",
           "businessDescription": "各種塑膠製品及模具製造、加工及買賣業務\n電子零組件製造加工及買賣業務\n有線通信機械器材製造及電信器材批發、零售"
+        },
+        {
+          "market": "上櫃",
+          "code": "4442",
+          "name": "竣邦-KY",
+          "industry": "紡織纖維",
+          "currentRevenue": 208184,
+          "momPct": 10.314276781882057,
+          "yoyPct": 56.335373408928774,
+          "ytdYoyPct": 39.16735135459204,
+          "remark": "客戶採用之產品品項及出貨量同步增加",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 277084,
+          "publicIssueDate": "112/10/18",
+          "businessDescription": "成衣服裝機能性布料之開發、設計、生產及銷售"
         },
         {
           "market": "上櫃",
@@ -3136,6 +4224,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 5367564,
           "publicIssueDate": "91/06/10",
           "businessDescription": "電子零組件製造業\n電子材料批發業\n電子材料零售業"
+        },
+        {
+          "market": "上櫃",
+          "code": "8358",
+          "name": "金居",
+          "industry": "電子零組件業",
+          "currentRevenue": 1109122,
+          "momPct": 0.09783057981765968,
+          "yoyPct": 54.945342022729335,
+          "ytdYoyPct": 50.40949425201584,
+          "remark": "本月及本年營收較去年同期增加,係需求增加及優化產品組合所致",
+          "allTimeHigh": true,
+          "allTimeHighNote": "創歷史新高：1,109,122 千元",
+          "previousHighRevenue": 1108038,
+          "publicIssueDate": "89/10/06",
+          "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
         {
           "market": "上市",
@@ -3200,6 +4304,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 2295985,
           "publicIssueDate": "91/05/23",
           "businessDescription": "半導體封裝材料之銷售\n封裝機器設備之買賣與安裝\n提供封裝技術服務"
+        },
+        {
+          "market": "上市",
+          "code": "7821",
+          "name": "神數",
+          "industry": "汽車工業",
+          "currentRevenue": 1100449,
+          "momPct": 24.07785753104627,
+          "yoyPct": 52.66648076701641,
+          "ytdYoyPct": 30.89510167010979,
+          "remark": "本月營收較去年同期增加，主要係客戶需求成長及出貨量增加所致",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1144409,
+          "publicIssueDate": "114/03/21",
+          "businessDescription": "汽車電子與智慧物聯暨工業電腦產品"
         },
         {
           "market": "上市",
@@ -3330,6 +4450,22 @@ window.twRevenueHistory = {
           "businessDescription": "半導體儀器及其設備之製造加工買賣業務（度量衡除外）。\n電腦及其週邊設備之買賣業務。\n電子（特許除外）、機械及其零件之買賣業務。"
         },
         {
+          "market": "上櫃",
+          "code": "8038",
+          "name": "長園科",
+          "industry": "電子零組件業",
+          "currentRevenue": 53225,
+          "momPct": 27.56141402037148,
+          "yoyPct": 39.26319369946885,
+          "ytdYoyPct": 24.50731444237208,
+          "remark": "無",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 107418,
+          "publicIssueDate": "89/12/16",
+          "businessDescription": "研發及生產鋰二次電池正極材料\n各類高容量鋰電池模組與應用系統\n鋰電池及高分子電池製造技術移轉顧問服務業"
+        },
+        {
           "market": "上市",
           "code": "1342",
           "name": "八貫",
@@ -3396,7 +4532,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-08T21:58:38+08:00",
+      "generatedAt": "2026-12-09T21:34:47+08:00",
       "period": "115/10",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -3419,8 +4555,8 @@ window.twRevenueHistory = {
       "stats": {
         "selected": 212,
         "stories": 148,
-        "highs": 50,
-        "storyHighs": 34
+        "highs": 45,
+        "storyHighs": 30
       },
       "selected": [
         {
@@ -3977,9 +5113,9 @@ window.twRevenueHistory = {
           "yoyPct": 178.95401547535724,
           "ytdYoyPct": 76.42380057056756,
           "remark": "本期營收受惠於核心產品市場需求持續成長，相關業務穩健推進，帶動整體營運規模擴大，並逐步展現AI基礎設施市場布局成效。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,446,742 千元",
-          "previousHighRevenue": 1439432,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1491166,
           "publicIssueDate": "112/08/28",
           "businessDescription": "AI高效能運算\n高密度伺服器和存儲\n液冷整機櫃解決方案"
         },
@@ -4665,9 +5801,9 @@ window.twRevenueHistory = {
           "yoyPct": 85.61864445773708,
           "ytdYoyPct": 58.418318488169525,
           "remark": "主要受惠於AI伺服器與高速傳輸需求帶動高階產品出貨比重提高，電子級玻纖布產品市場價格走高。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,048,853 千元",
-          "previousHighRevenue": 938542,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -5081,9 +6217,9 @@ window.twRevenueHistory = {
           "yoyPct": 64.86433174067417,
           "ytdYoyPct": 61.2891331319488,
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：300,884 千元",
-          "previousHighRevenue": 275788,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -5305,9 +6441,9 @@ window.twRevenueHistory = {
           "yoyPct": 57.954023840546036,
           "ytdYoyPct": 49.9032426611067,
           "remark": "本月營收較去年同期增加,係需求增加及優化產品組合所致",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,108,038 千元",
-          "previousHighRevenue": 1104081,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -5979,7 +7115,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 857013,
+          "previousHighRevenue": 912825,
           "publicIssueDate": "103/08/06",
           "businessDescription": "汽機車零組件之製造、加工、買賣、五金零組件、機械零組件及裝配\n醫療器材之製造、加工、買賣、五金零組件、機械零組件及裝配\n休閒車輛零組件之製造、加工、買賣"
         },
@@ -6299,7 +7435,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 368630,
+          "previousHighRevenue": 451630,
           "publicIssueDate": "112/09/19",
           "businessDescription": "高科技廠房之設備及廠務系統相關配管設計規畫及工程管理\n特殊氣體供應系統之代理、製造及安裝\n半導體設備所需之相關儀器及其材料、零配件等進出口銷售業務"
         },
@@ -6441,9 +7577,9 @@ window.twRevenueHistory = {
           "yoyPct": 33.09810174896945,
           "ytdYoyPct": 28.376881238997488,
           "remark": "-",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：235,380 千元",
-          "previousHighRevenue": 221277,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 238267,
           "publicIssueDate": "112/03/17",
           "businessDescription": "鮮蛋\n蛋加工品"
         },
@@ -7371,9 +8507,9 @@ window.twRevenueHistory = {
           "yoyPct": 178.95401547535724,
           "ytdYoyPct": 76.42380057056756,
           "remark": "本期營收受惠於核心產品市場需求持續成長，相關業務穩健推進，帶動整體營運規模擴大，並逐步展現AI基礎設施市場布局成效。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,446,742 千元",
-          "previousHighRevenue": 1439432,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1491166,
           "publicIssueDate": "112/08/28",
           "businessDescription": "AI高效能運算\n高密度伺服器和存儲\n液冷整機櫃解決方案"
         },
@@ -8059,9 +9195,9 @@ window.twRevenueHistory = {
           "yoyPct": 85.61864445773708,
           "ytdYoyPct": 58.418318488169525,
           "remark": "主要受惠於AI伺服器與高速傳輸需求帶動高階產品出貨比重提高，電子級玻纖布產品市場價格走高。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,048,853 千元",
-          "previousHighRevenue": 938542,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -8475,9 +9611,9 @@ window.twRevenueHistory = {
           "yoyPct": 64.86433174067417,
           "ytdYoyPct": 61.2891331319488,
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：300,884 千元",
-          "previousHighRevenue": 275788,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -8699,9 +9835,9 @@ window.twRevenueHistory = {
           "yoyPct": 57.954023840546036,
           "ytdYoyPct": 49.9032426611067,
           "remark": "本月營收較去年同期增加,係需求增加及優化產品組合所致",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,108,038 千元",
-          "previousHighRevenue": 1104081,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -9188,7 +10324,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-08T21:58:40+08:00",
+      "generatedAt": "2026-12-09T21:34:49+08:00",
       "period": "115/9",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -9211,8 +10347,8 @@ window.twRevenueHistory = {
       "stats": {
         "selected": 199,
         "stories": 130,
-        "highs": 37,
-        "storyHighs": 27
+        "highs": 36,
+        "storyHighs": 26
       },
       "selected": [
         {
@@ -10043,7 +11179,7 @@ window.twRevenueHistory = {
           "remark": "去年同期因來料短缺，營收較少",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：574,774 千元",
-          "previousHighRevenue": 558485,
+          "previousHighRevenue": 572048,
           "publicIssueDate": "99/09/23",
           "businessDescription": "電子零組件製造業及電子材料批發業等相關產業"
         },
@@ -10315,7 +11451,7 @@ window.twRevenueHistory = {
           "remark": "主要受惠於AI伺服器與高速傳輸需求帶動高階產品出貨比重提高，電子級玻纖布產品市場價格走高。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1048853,
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -10507,7 +11643,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加，主要係客戶需求成長及出貨量增加所致",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：1,144,409 千元",
-          "previousHighRevenue": 1051004,
+          "previousHighRevenue": 1100449,
           "publicIssueDate": "114/03/21",
           "businessDescription": "汽車電子與智慧物聯暨工業電腦產品"
         },
@@ -10635,7 +11771,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加,係需求增加及優化產品組合所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1108038,
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -10793,9 +11929,9 @@ window.twRevenueHistory = {
           "yoyPct": 61.62070118419109,
           "ytdYoyPct": 23.532950841090443,
           "remark": "配合客戶訂單交貨時程出貨",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：207,862 千元",
-          "previousHighRevenue": 199378,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 224292,
           "publicIssueDate": "92/09/08",
           "businessDescription": "電源供應器、電源轉換器、電池充電器、各式變壓器\n塑膠射出成型加工及買賣業務\n各種無線通訊器材之買賣、裝設及進出口業務"
         },
@@ -10907,7 +12043,7 @@ window.twRevenueHistory = {
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 300884,
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -13229,7 +14365,7 @@ window.twRevenueHistory = {
           "remark": "去年同期因來料短缺，營收較少",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：574,774 千元",
-          "previousHighRevenue": 558485,
+          "previousHighRevenue": 572048,
           "publicIssueDate": "99/09/23",
           "businessDescription": "電子零組件製造業及電子材料批發業等相關產業"
         },
@@ -13501,7 +14637,7 @@ window.twRevenueHistory = {
           "remark": "主要受惠於AI伺服器與高速傳輸需求帶動高階產品出貨比重提高，電子級玻纖布產品市場價格走高。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1048853,
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -13693,7 +14829,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加，主要係客戶需求成長及出貨量增加所致",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：1,144,409 千元",
-          "previousHighRevenue": 1051004,
+          "previousHighRevenue": 1100449,
           "publicIssueDate": "114/03/21",
           "businessDescription": "汽車電子與智慧物聯暨工業電腦產品"
         },
@@ -13821,7 +14957,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加,係需求增加及優化產品組合所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1108038,
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -13979,9 +15115,9 @@ window.twRevenueHistory = {
           "yoyPct": 61.62070118419109,
           "ytdYoyPct": 23.532950841090443,
           "remark": "配合客戶訂單交貨時程出貨",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：207,862 千元",
-          "previousHighRevenue": 199378,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 224292,
           "publicIssueDate": "92/09/08",
           "businessDescription": "電源供應器、電源轉換器、電池充電器、各式變壓器\n塑膠射出成型加工及買賣業務\n各種無線通訊器材之買賣、裝設及進出口業務"
         },
@@ -14093,7 +15229,7 @@ window.twRevenueHistory = {
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 300884,
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -14484,7 +15620,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-08T21:58:42+08:00",
+      "generatedAt": "2026-12-09T21:34:52+08:00",
       "period": "115/8",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -14507,8 +15643,8 @@ window.twRevenueHistory = {
       "stats": {
         "selected": 205,
         "stories": 141,
-        "highs": 18,
-        "storyHighs": 15
+        "highs": 17,
+        "storyHighs": 14
       },
       "selected": [
         {
@@ -14859,7 +15995,7 @@ window.twRevenueHistory = {
           "remark": "營收增加主係半導體廠擴廠暢旺",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1992776,
+          "previousHighRevenue": 2411189,
           "publicIssueDate": "105/10/18",
           "businessDescription": "高科技產業製程系統、設備製造、安裝及銷售"
         },
@@ -15833,9 +16969,9 @@ window.twRevenueHistory = {
           "yoyPct": 83.25669260023365,
           "ytdYoyPct": 27.913056818480882,
           "remark": "本月營收較去年同期增加50%以上，主係產品組合及依案件進度認列所致。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：368,630 千元",
-          "previousHighRevenue": 343318,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 451630,
           "publicIssueDate": "112/09/19",
           "businessDescription": "高科技廠房之設備及廠務系統相關配管設計規畫及工程管理\n特殊氣體供應系統之代理、製造及安裝\n半導體設備所需之相關儀器及其材料、零配件等進出口銷售業務"
         },
@@ -15899,7 +17035,7 @@ window.twRevenueHistory = {
           "remark": "主要受惠於AI伺服器與高速傳輸需求帶動高階產品出貨比重提高，電子級玻纖布產品市場價格走高。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1048853,
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -16027,7 +17163,7 @@ window.twRevenueHistory = {
           "remark": "係因DRAM IC 報價上漲所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 413991,
+          "previousHighRevenue": 666555,
           "publicIssueDate": "91/07/02",
           "businessDescription": "記憶體模組 積體電路 快閃記憶體 代工"
         },
@@ -16315,7 +17451,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加,係需求增加及優化產品組合所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1108038,
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -16427,7 +17563,7 @@ window.twRevenueHistory = {
           "remark": "配合客戶訂單交貨時程出貨",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 207862,
+          "previousHighRevenue": 224292,
           "publicIssueDate": "92/09/08",
           "businessDescription": "電源供應器、電源轉換器、電池充電器、各式變壓器\n塑膠射出成型加工及買賣業務\n各種無線通訊器材之買賣、裝設及進出口業務"
         },
@@ -16843,7 +17979,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 338030,
+          "previousHighRevenue": 391711,
           "publicIssueDate": "101/01/17",
           "businessDescription": "砷化鎵/磷化銦/氮化鎵及碳化矽高階射頻及光電元件化合物晶圓代工\n自有品牌光電元件產品之研究、開發、製造及銷售業務\n相關智慧財產權授權"
         },
@@ -16939,7 +18075,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 5192188,
+          "previousHighRevenue": 8725194,
           "publicIssueDate": "98/09/24",
           "businessDescription": "電子及生技醫藥等高科技產業無塵室機電.製程設施之設計與建造\n節能技術服務\n機電空調系統整合"
         },
@@ -17147,7 +18283,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 115665,
+          "previousHighRevenue": 132701,
           "publicIssueDate": "89/07/12",
           "businessDescription": "資訊費收入\n其他"
         },
@@ -17547,7 +18683,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 179133,
+          "previousHighRevenue": 179359,
           "publicIssueDate": "105/11/25",
           "businessDescription": "工業縫紉機配件"
         },
@@ -18141,7 +19277,7 @@ window.twRevenueHistory = {
           "remark": "營收增加主係半導體廠擴廠暢旺",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1992776,
+          "previousHighRevenue": 2411189,
           "publicIssueDate": "105/10/18",
           "businessDescription": "高科技產業製程系統、設備製造、安裝及銷售"
         },
@@ -19115,9 +20251,9 @@ window.twRevenueHistory = {
           "yoyPct": 83.25669260023365,
           "ytdYoyPct": 27.913056818480882,
           "remark": "本月營收較去年同期增加50%以上，主係產品組合及依案件進度認列所致。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：368,630 千元",
-          "previousHighRevenue": 343318,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 451630,
           "publicIssueDate": "112/09/19",
           "businessDescription": "高科技廠房之設備及廠務系統相關配管設計規畫及工程管理\n特殊氣體供應系統之代理、製造及安裝\n半導體設備所需之相關儀器及其材料、零配件等進出口銷售業務"
         },
@@ -19181,7 +20317,7 @@ window.twRevenueHistory = {
           "remark": "主要受惠於AI伺服器與高速傳輸需求帶動高階產品出貨比重提高，電子級玻纖布產品市場價格走高。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1048853,
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -19309,7 +20445,7 @@ window.twRevenueHistory = {
           "remark": "係因DRAM IC 報價上漲所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 413991,
+          "previousHighRevenue": 666555,
           "publicIssueDate": "91/07/02",
           "businessDescription": "記憶體模組 積體電路 快閃記憶體 代工"
         },
@@ -19597,7 +20733,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加,係需求增加及優化產品組合所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1108038,
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -19709,7 +20845,7 @@ window.twRevenueHistory = {
           "remark": "配合客戶訂單交貨時程出貨",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 207862,
+          "previousHighRevenue": 224292,
           "publicIssueDate": "92/09/08",
           "businessDescription": "電源供應器、電源轉換器、電池充電器、各式變壓器\n塑膠射出成型加工及買賣業務\n各種無線通訊器材之買賣、裝設及進出口業務"
         },
@@ -20052,7 +21188,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-08T21:58:44+08:00",
+      "generatedAt": "2026-12-09T21:34:56+08:00",
       "period": "115/7",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -20555,7 +21691,7 @@ window.twRevenueHistory = {
           "remark": "本期營收受惠於核心產品市場需求持續成長，相關業務穩健推進，帶動整體營運規模擴大，並逐步展現AI基礎設施市場布局成效。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1446742,
+          "previousHighRevenue": 1491166,
           "publicIssueDate": "112/08/28",
           "businessDescription": "AI高效能運算\n高密度伺服器和存儲\n液冷整機櫃解決方案"
         },
@@ -21611,7 +22747,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加50%以上，主係產品組合及依案件進度認列所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 368630,
+          "previousHighRevenue": 451630,
           "publicIssueDate": "112/09/19",
           "businessDescription": "高科技廠房之設備及廠務系統相關配管設計規畫及工程管理\n特殊氣體供應系統之代理、製造及安裝\n半導體設備所需之相關儀器及其材料、零配件等進出口銷售業務"
         },
@@ -21755,7 +22891,7 @@ window.twRevenueHistory = {
           "remark": "主要受惠於AI伺服器與高速傳輸需求帶動高階產品出貨比重提高，電子級玻纖布產品市場價格走高。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1048853,
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -22299,7 +23435,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加,係需求增加及優化產品組合所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1108038,
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -22859,7 +23995,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 413991,
+          "previousHighRevenue": 666555,
           "publicIssueDate": "91/07/02",
           "businessDescription": "記憶體模組 積體電路 快閃記憶體 代工"
         },
@@ -24765,7 +25901,7 @@ window.twRevenueHistory = {
           "remark": "本期營收受惠於核心產品市場需求持續成長，相關業務穩健推進，帶動整體營運規模擴大，並逐步展現AI基礎設施市場布局成效。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1446742,
+          "previousHighRevenue": 1491166,
           "publicIssueDate": "112/08/28",
           "businessDescription": "AI高效能運算\n高密度伺服器和存儲\n液冷整機櫃解決方案"
         },
@@ -25821,7 +26957,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加50%以上，主係產品組合及依案件進度認列所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 368630,
+          "previousHighRevenue": 451630,
           "publicIssueDate": "112/09/19",
           "businessDescription": "高科技廠房之設備及廠務系統相關配管設計規畫及工程管理\n特殊氣體供應系統之代理、製造及安裝\n半導體設備所需之相關儀器及其材料、零配件等進出口銷售業務"
         },
@@ -25965,7 +27101,7 @@ window.twRevenueHistory = {
           "remark": "主要受惠於AI伺服器與高速傳輸需求帶動高階產品出貨比重提高，電子級玻纖布產品市場價格走高。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1048853,
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -26509,7 +27645,7 @@ window.twRevenueHistory = {
           "remark": "本月營收較去年同期增加,係需求增加及優化產品組合所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1108038,
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -26820,7 +27956,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-08T21:58:46+08:00",
+      "generatedAt": "2026-12-09T21:34:59+08:00",
       "period": "115/6",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -26843,8 +27979,8 @@ window.twRevenueHistory = {
       "stats": {
         "selected": 254,
         "stories": 157,
-        "highs": 23,
-        "storyHighs": 18
+        "highs": 20,
+        "storyHighs": 15
       },
       "selected": [
         {
@@ -27513,9 +28649,9 @@ window.twRevenueHistory = {
           "yoyPct": 120.4520161513358,
           "ytdYoyPct": 46.16790157848968,
           "remark": "營收較去年同期增加主係因半導體擴廠暢旺",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,992,776 千元",
-          "previousHighRevenue": 1690642,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2411189,
           "publicIssueDate": "105/10/18",
           "businessDescription": "高科技產業製程系統、設備製造、安裝及銷售"
         },
@@ -27851,7 +28987,7 @@ window.twRevenueHistory = {
           "remark": "主要係因市場需求較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 217890,
+          "previousHighRevenue": 255478,
           "publicIssueDate": "96/09/07",
           "businessDescription": "電子零組件製造\n機械設備製造業務\n電子零件材料批發及零售業務"
         },
@@ -28217,9 +29353,9 @@ window.twRevenueHistory = {
           "yoyPct": 71.58654077170728,
           "ytdYoyPct": 28.97151163964546,
           "remark": "主係美北休閒車輛客戶新產品出貨所致",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：857,013 千元",
-          "previousHighRevenue": 850522,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 912825,
           "publicIssueDate": "103/08/06",
           "businessDescription": "汽機車零組件之製造、加工、買賣、五金零組件、機械零組件及裝配\n醫療器材之製造、加工、買賣、五金零組件、機械零組件及裝配\n休閒車輛零組件之製造、加工、買賣"
         },
@@ -28363,7 +29499,7 @@ window.twRevenueHistory = {
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 300884,
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -28891,7 +30027,7 @@ window.twRevenueHistory = {
           "remark": "因晶圓代工訂單需求持續穩健，且權利金收入持續增加，致本月銷量較去年同期增加55%。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 338030,
+          "previousHighRevenue": 391711,
           "publicIssueDate": "101/01/17",
           "businessDescription": "砷化鎵/磷化銦/氮化鎵及碳化矽高階射頻及光電元件化合物晶圓代工\n自有品牌光電元件產品之研究、開發、製造及銷售業務\n相關智慧財產權授權"
         },
@@ -29499,7 +30635,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1108038,
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -30011,7 +31147,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 179133,
+          "previousHighRevenue": 179359,
           "publicIssueDate": "105/11/25",
           "businessDescription": "工業縫紉機配件"
         },
@@ -30043,7 +31179,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 115665,
+          "previousHighRevenue": 132701,
           "publicIssueDate": "89/07/12",
           "businessDescription": "資訊費收入\n其他"
         },
@@ -30683,7 +31819,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1446742,
+          "previousHighRevenue": 1491166,
           "publicIssueDate": "112/08/28",
           "businessDescription": "AI高效能運算\n高密度伺服器和存儲\n液冷整機櫃解決方案"
         },
@@ -30729,9 +31865,9 @@ window.twRevenueHistory = {
           "yoyPct": 22.44905933147088,
           "ytdYoyPct": 4.301662674566822,
           "remark": "配合客戶裝機",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：62,678 千元",
-          "previousHighRevenue": 61657,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 76770,
           "publicIssueDate": "94/06/21",
           "businessDescription": "高階IC覆晶載板FCBGA設備\nLCD(光電)製程設備\n智能自動化設備"
         },
@@ -31579,9 +32715,9 @@ window.twRevenueHistory = {
           "yoyPct": 120.4520161513358,
           "ytdYoyPct": 46.16790157848968,
           "remark": "營收較去年同期增加主係因半導體擴廠暢旺",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：1,992,776 千元",
-          "previousHighRevenue": 1690642,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 2411189,
           "publicIssueDate": "105/10/18",
           "businessDescription": "高科技產業製程系統、設備製造、安裝及銷售"
         },
@@ -31917,7 +33053,7 @@ window.twRevenueHistory = {
           "remark": "主要係因市場需求較去年同期成長所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 217890,
+          "previousHighRevenue": 255478,
           "publicIssueDate": "96/09/07",
           "businessDescription": "電子零組件製造\n機械設備製造業務\n電子零件材料批發及零售業務"
         },
@@ -32283,9 +33419,9 @@ window.twRevenueHistory = {
           "yoyPct": 71.58654077170728,
           "ytdYoyPct": 28.97151163964546,
           "remark": "主係美北休閒車輛客戶新產品出貨所致",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：857,013 千元",
-          "previousHighRevenue": 850522,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 912825,
           "publicIssueDate": "103/08/06",
           "businessDescription": "汽機車零組件之製造、加工、買賣、五金零組件、機械零組件及裝配\n醫療器材之製造、加工、買賣、五金零組件、機械零組件及裝配\n休閒車輛零組件之製造、加工、買賣"
         },
@@ -32429,7 +33565,7 @@ window.twRevenueHistory = {
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 300884,
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -32957,7 +34093,7 @@ window.twRevenueHistory = {
           "remark": "因晶圓代工訂單需求持續穩健，且權利金收入持續增加，致本月銷量較去年同期增加55%。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 338030,
+          "previousHighRevenue": 391711,
           "publicIssueDate": "101/01/17",
           "businessDescription": "砷化鎵/磷化銦/氮化鎵及碳化矽高階射頻及光電元件化合物晶圓代工\n自有品牌光電元件產品之研究、開發、製造及銷售業務\n相關智慧財產權授權"
         },
@@ -33403,9 +34539,9 @@ window.twRevenueHistory = {
           "yoyPct": 22.44905933147088,
           "ytdYoyPct": 4.301662674566822,
           "remark": "配合客戶裝機",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：62,678 千元",
-          "previousHighRevenue": 61657,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 76770,
           "publicIssueDate": "94/06/21",
           "businessDescription": "高階IC覆晶載板FCBGA設備\nLCD(光電)製程設備\n智能自動化設備"
         },
@@ -33428,7 +34564,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-08T21:58:48+08:00",
+      "generatedAt": "2026-12-09T21:35:03+08:00",
       "period": "115/5",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -34395,7 +35531,7 @@ window.twRevenueHistory = {
           "remark": "營收較去年同期增加主係半導體廠擴廠暢旺",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1992776,
+          "previousHighRevenue": 2411189,
           "publicIssueDate": "105/10/18",
           "businessDescription": "高科技產業製程系統、設備製造、安裝及銷售"
         },
@@ -34587,7 +35723,7 @@ window.twRevenueHistory = {
           "remark": "主係美北休閒車輛客戶新產品出貨所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 857013,
+          "previousHighRevenue": 912825,
           "publicIssueDate": "103/08/06",
           "businessDescription": "汽機車零組件之製造、加工、買賣、五金零組件、機械零組件及裝配\n醫療器材之製造、加工、買賣、五金零組件、機械零組件及裝配\n休閒車輛零組件之製造、加工、買賣"
         },
@@ -34747,7 +35883,7 @@ window.twRevenueHistory = {
           "remark": "係因DRAM IC 報價上漲所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 413991,
+          "previousHighRevenue": 666555,
           "publicIssueDate": "91/07/02",
           "businessDescription": "記憶體模組 積體電路 快閃記憶體 代工"
         },
@@ -34891,7 +36027,7 @@ window.twRevenueHistory = {
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 300884,
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -35323,7 +36459,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1108038,
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -37229,7 +38365,7 @@ window.twRevenueHistory = {
           "remark": "營收較去年同期增加主係半導體廠擴廠暢旺",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1992776,
+          "previousHighRevenue": 2411189,
           "publicIssueDate": "105/10/18",
           "businessDescription": "高科技產業製程系統、設備製造、安裝及銷售"
         },
@@ -37421,7 +38557,7 @@ window.twRevenueHistory = {
           "remark": "主係美北休閒車輛客戶新產品出貨所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 857013,
+          "previousHighRevenue": 912825,
           "publicIssueDate": "103/08/06",
           "businessDescription": "汽機車零組件之製造、加工、買賣、五金零組件、機械零組件及裝配\n醫療器材之製造、加工、買賣、五金零組件、機械零組件及裝配\n休閒車輛零組件之製造、加工、買賣"
         },
@@ -37581,7 +38717,7 @@ window.twRevenueHistory = {
           "remark": "係因DRAM IC 報價上漲所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 413991,
+          "previousHighRevenue": 666555,
           "publicIssueDate": "91/07/02",
           "businessDescription": "記憶體模組 積體電路 快閃記憶體 代工"
         },
@@ -37725,7 +38861,7 @@ window.twRevenueHistory = {
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 300884,
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -38004,7 +39140,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-08T21:58:50+08:00",
+      "generatedAt": "2026-12-09T21:35:06+08:00",
       "period": "115/4",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -39131,7 +40267,7 @@ window.twRevenueHistory = {
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 300884,
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -39371,7 +40507,7 @@ window.twRevenueHistory = {
           "remark": "本期產蛋率提升並透過併購及技術移轉增加牧場產蛋量，以及食品加工之新廠房加入運作。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 235380,
+          "previousHighRevenue": 238267,
           "publicIssueDate": "112/03/17",
           "businessDescription": "鮮蛋\n蛋加工品"
         },
@@ -39387,7 +40523,7 @@ window.twRevenueHistory = {
           "remark": "主要受高階薄布需求大幅增加。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1048853,
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -40059,7 +41195,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1108038,
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -40491,7 +41627,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 368630,
+          "previousHighRevenue": 451630,
           "publicIssueDate": "112/09/19",
           "businessDescription": "高科技廠房之設備及廠務系統相關配管設計規畫及工程管理\n特殊氣體供應系統之代理、製造及安裝\n半導體設備所需之相關儀器及其材料、零配件等進出口銷售業務"
         },
@@ -41709,7 +42845,7 @@ window.twRevenueHistory = {
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 300884,
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -41949,7 +43085,7 @@ window.twRevenueHistory = {
           "remark": "本期產蛋率提升並透過併購及技術移轉增加牧場產蛋量，以及食品加工之新廠房加入運作。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 235380,
+          "previousHighRevenue": 238267,
           "publicIssueDate": "112/03/17",
           "businessDescription": "鮮蛋\n蛋加工品"
         },
@@ -41965,7 +43101,7 @@ window.twRevenueHistory = {
           "remark": "主要受高階薄布需求大幅增加。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1048853,
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -42164,7 +43300,7 @@ window.twRevenueHistory = {
       ]
     },
     {
-      "generatedAt": "2026-12-08T21:58:53+08:00",
+      "generatedAt": "2026-12-09T21:35:10+08:00",
       "period": "115/3",
       "source": "MOPS 月營收彙總表",
       "filters": {
@@ -42185,10 +43321,10 @@ window.twRevenueHistory = {
         "publicIssueDateCutoff": "89/01/01"
       },
       "stats": {
-        "selected": 295,
-        "stories": 139,
-        "highs": 16,
-        "storyHighs": 14
+        "selected": 296,
+        "stories": 140,
+        "highs": 14,
+        "storyHighs": 12
       },
       "selected": [
         {
@@ -43643,7 +44779,7 @@ window.twRevenueHistory = {
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 300884,
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -43707,7 +44843,7 @@ window.twRevenueHistory = {
           "remark": "營收較去年同期增加主係半導體擴廠暢旺",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1992776,
+          "previousHighRevenue": 2411189,
           "publicIssueDate": "105/10/18",
           "businessDescription": "高科技產業製程系統、設備製造、安裝及銷售"
         },
@@ -43771,7 +44907,7 @@ window.twRevenueHistory = {
           "remark": "本期產蛋率提升並透過併購及技術移轉增加牧場產蛋量，以及食品加工之新廠房加入運作。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 235380,
+          "previousHighRevenue": 238267,
           "publicIssueDate": "112/03/17",
           "businessDescription": "鮮蛋\n蛋加工品"
         },
@@ -43913,9 +45049,9 @@ window.twRevenueHistory = {
           "yoyPct": 60.120419024158124,
           "ytdYoyPct": 35.61419832555382,
           "remark": "主要係因隨半導體需求增加，故客戶廠務與設備採購資本支出隨之增加，故使營收本期單月成長50%以上。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：5,192,188 千元",
-          "previousHighRevenue": 5108342,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 8725194,
           "publicIssueDate": "98/09/24",
           "businessDescription": "電子及生技醫藥等高科技產業無塵室機電.製程設施之設計與建造\n節能技術服務\n機電空調系統整合"
         },
@@ -43963,7 +45099,7 @@ window.twRevenueHistory = {
           "remark": "係因DRAM IC 報價上漲所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 413991,
+          "previousHighRevenue": 666555,
           "publicIssueDate": "91/07/02",
           "businessDescription": "記憶體模組 積體電路 快閃記憶體 代工"
         },
@@ -44030,6 +45166,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 496615,
           "publicIssueDate": "106/06/06",
           "businessDescription": "電解銅箔之製造及銷售"
+        },
+        {
+          "market": "上櫃",
+          "code": "8455",
+          "name": "大拓-KY",
+          "industry": "其他電子業",
+          "currentRevenue": 135043,
+          "momPct": 24.98889341379438,
+          "yoyPct": 52.934847849967724,
+          "ytdYoyPct": 13.984652139289075,
+          "remark": "本期營收較去年同期增加逾 50%，主要係商品及設備訂單成長，並受新增大客戶訂單挹注所致。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 301118,
+          "publicIssueDate": "104/12/01",
+          "businessDescription": "經營電機、電子零件代理經銷業務\n工廠自動化設備銷售組裝製品業務\n嵌入式電腦組裝製品業務"
         },
         {
           "market": "上櫃",
@@ -44235,7 +45387,7 @@ window.twRevenueHistory = {
           "remark": "註：本月(年)新台幣(累計)營業收入淨額=本月(年)功能性貨幣(累計)營業收入淨額x本月(年累計)換算匯率",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：489,834 千元",
-          "previousHighRevenue": 487964,
+          "previousHighRevenue": 488087,
           "publicIssueDate": "89/06/29",
           "businessDescription": "電腦及電腦週邊設備之製造及進出口\n電子零件、組件之製造及進出口\n電視機、錄影機、收錄音機等電器用品及其零組件之進出口"
         },
@@ -44459,7 +45611,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1108038,
+          "previousHighRevenue": 1109122,
           "publicIssueDate": "89/10/06",
           "businessDescription": "CC01080電子零組件製造業\nCA04010金屬表面處理業\nCA01110鍊銅業"
         },
@@ -44665,9 +45817,9 @@ window.twRevenueHistory = {
           "yoyPct": 39.972173682597784,
           "ytdYoyPct": 51.04085212502906,
           "remark": "延續去年走勢，自有光電元件產品的AI數據中心客戶需求持續成長，晶圓代工訂單需求亦持續穩健，致累積銷量較去年增加51%。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：338,030 千元",
-          "previousHighRevenue": 326169,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 391711,
           "publicIssueDate": "101/01/17",
           "businessDescription": "砷化鎵/磷化銦/氮化鎵及碳化矽高階射頻及光電元件化合物晶圓代工\n自有品牌光電元件產品之研究、開發、製造及銷售業務\n相關智慧財產權授權"
         },
@@ -44683,7 +45835,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 217890,
+          "previousHighRevenue": 255478,
           "publicIssueDate": "96/09/07",
           "businessDescription": "電子零組件製造\n機械設備製造業務\n電子零件材料批發及零售業務"
         },
@@ -45003,7 +46155,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1048853,
+          "previousHighRevenue": 1082779,
           "publicIssueDate": "92/01/21",
           "businessDescription": "電子級玻璃纖維\n電子級玻璃纖維\n電子級玻璃纖維"
         },
@@ -45611,7 +46763,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 857013,
+          "previousHighRevenue": 912825,
           "publicIssueDate": "103/08/06",
           "businessDescription": "汽機車零組件之製造、加工、買賣、五金零組件、機械零組件及裝配\n醫療器材之製造、加工、買賣、五金零組件、機械零組件及裝配\n休閒車輛零組件之製造、加工、買賣"
         },
@@ -46203,7 +47355,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 207862,
+          "previousHighRevenue": 224292,
           "publicIssueDate": "92/09/08",
           "businessDescription": "電源供應器、電源轉換器、電池充電器、各式變壓器\n塑膠射出成型加工及買賣業務\n各種無線通訊器材之買賣、裝設及進出口業務"
         },
@@ -46859,7 +48011,7 @@ window.twRevenueHistory = {
           "remark": "-",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 179133,
+          "previousHighRevenue": 179359,
           "publicIssueDate": "105/11/25",
           "businessDescription": "工業縫紉機配件"
         },
@@ -48365,7 +49517,7 @@ window.twRevenueHistory = {
           "remark": "本公司為設備業，每月營收高低起伏屬常態，主要係今年同期客戶驗收機台較多所致。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 300884,
+          "previousHighRevenue": 322838,
           "publicIssueDate": "113/06/04",
           "businessDescription": "半導體自動化生產及光學檢測設備\n治具、零件及維修收入"
         },
@@ -48429,7 +49581,7 @@ window.twRevenueHistory = {
           "remark": "營收較去年同期增加主係半導體擴廠暢旺",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 1992776,
+          "previousHighRevenue": 2411189,
           "publicIssueDate": "105/10/18",
           "businessDescription": "高科技產業製程系統、設備製造、安裝及銷售"
         },
@@ -48493,7 +49645,7 @@ window.twRevenueHistory = {
           "remark": "本期產蛋率提升並透過併購及技術移轉增加牧場產蛋量，以及食品加工之新廠房加入運作。",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 235380,
+          "previousHighRevenue": 238267,
           "publicIssueDate": "112/03/17",
           "businessDescription": "鮮蛋\n蛋加工品"
         },
@@ -48635,9 +49787,9 @@ window.twRevenueHistory = {
           "yoyPct": 60.120419024158124,
           "ytdYoyPct": 35.61419832555382,
           "remark": "主要係因隨半導體需求增加，故客戶廠務與設備採購資本支出隨之增加，故使營收本期單月成長50%以上。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：5,192,188 千元",
-          "previousHighRevenue": 5108342,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 8725194,
           "publicIssueDate": "98/09/24",
           "businessDescription": "電子及生技醫藥等高科技產業無塵室機電.製程設施之設計與建造\n節能技術服務\n機電空調系統整合"
         },
@@ -48685,7 +49837,7 @@ window.twRevenueHistory = {
           "remark": "係因DRAM IC 報價上漲所致",
           "allTimeHigh": false,
           "allTimeHighNote": "",
-          "previousHighRevenue": 413991,
+          "previousHighRevenue": 666555,
           "publicIssueDate": "91/07/02",
           "businessDescription": "記憶體模組 積體電路 快閃記憶體 代工"
         },
@@ -48752,6 +49904,22 @@ window.twRevenueHistory = {
           "previousHighRevenue": 496615,
           "publicIssueDate": "106/06/06",
           "businessDescription": "電解銅箔之製造及銷售"
+        },
+        {
+          "market": "上櫃",
+          "code": "8455",
+          "name": "大拓-KY",
+          "industry": "其他電子業",
+          "currentRevenue": 135043,
+          "momPct": 24.98889341379438,
+          "yoyPct": 52.934847849967724,
+          "ytdYoyPct": 13.984652139289075,
+          "remark": "本期營收較去年同期增加逾 50%，主要係商品及設備訂單成長，並受新增大客戶訂單挹注所致。",
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 301118,
+          "publicIssueDate": "104/12/01",
+          "businessDescription": "經營電機、電子零件代理經銷業務\n工廠自動化設備銷售組裝製品業務\n嵌入式電腦組裝製品業務"
         },
         {
           "market": "上櫃",
@@ -48893,7 +50061,7 @@ window.twRevenueHistory = {
           "remark": "註：本月(年)新台幣(累計)營業收入淨額=本月(年)功能性貨幣(累計)營業收入淨額x本月(年累計)換算匯率",
           "allTimeHigh": true,
           "allTimeHighNote": "創歷史新高：489,834 千元",
-          "previousHighRevenue": 487964,
+          "previousHighRevenue": 488087,
           "publicIssueDate": "89/06/29",
           "businessDescription": "電腦及電腦週邊設備之製造及進出口\n電子零件、組件之製造及進出口\n電視機、錄影機、收錄音機等電器用品及其零組件之進出口"
         },
@@ -48955,9 +50123,9 @@ window.twRevenueHistory = {
           "yoyPct": 39.972173682597784,
           "ytdYoyPct": 51.04085212502906,
           "remark": "延續去年走勢，自有光電元件產品的AI數據中心客戶需求持續成長，晶圓代工訂單需求亦持續穩健，致累積銷量較去年增加51%。",
-          "allTimeHigh": true,
-          "allTimeHighNote": "創歷史新高：338,030 千元",
-          "previousHighRevenue": 326169,
+          "allTimeHigh": false,
+          "allTimeHighNote": "",
+          "previousHighRevenue": 391711,
           "publicIssueDate": "101/01/17",
           "businessDescription": "砷化鎵/磷化銦/氮化鎵及碳化矽高階射頻及光電元件化合物晶圓代工\n自有品牌光電元件產品之研究、開發、製造及銷售業務\n相關智慧財產權授權"
         },
