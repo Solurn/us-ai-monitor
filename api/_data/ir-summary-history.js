@@ -1,10 +1,928 @@
 window.irSummaryHistory = {
-  "generatedAt": "2026-12-08T14:08:02.696Z",
+  "generatedAt": "2026-12-09T13:38:34.087Z",
   "sourceRoot": "C:\\Users\\user\\Desktop\\Codex專案\\法說整理",
   "retentionDays": 30,
   "maxMeetingDate": "",
-  "latestDate": "2026-12-08",
+  "latestDate": "2026-12-09",
   "items": [
+    {
+      "generatedAt": "2026-12-09T13:38:34.087Z",
+      "queryDate": "2026-12-09",
+      "displayDate": "2026-12-09",
+      "count": 23,
+      "rows": [
+        {
+          "date": "2026-12-09",
+          "code": "1539",
+          "name": "巨庭",
+          "eventType": "法人說明會",
+          "time": "14:00",
+          "location": "台中市太平區永豐路78號",
+          "topic": "說明本公司最近年度營收及淨利",
+          "companyWebsite": "http://www.geetech.com.tw",
+          "chinesePdf": "",
+          "englishPdf": "",
+          "mediaUrl": "",
+          "mediaStatus": "缺影音",
+          "transcriptStatus": "缺影音",
+          "outlookBullets": [
+            "未從簡報或轉錄稿擷取到明確展望段落。"
+          ],
+          "outlookTone": {
+            "label": "中性觀望",
+            "score": 50,
+            "basis": "正向訊號 0、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：說明本公司最近年度營收及淨利",
+            "缺少可摘要的簡報文字或轉錄稿。"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 1539 巨庭 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（50 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 0、保守訊號 0。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- MOPS 擇要訊息：說明本公司最近年度營收及淨利\n\n### 展望與成長利基\n- 未從簡報或轉錄稿擷取到明確展望段落。\n\n### 產品、客戶與市場位置\n- 尚未擷取到足夠的產品或市場資訊。\n\n### 風險與不確定性\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 扣分或保留：缺少可摘要的簡報文字或轉錄稿。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "1760",
+          "name": "寶齡富錦",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "台北市南京東路5段188號15樓",
+          "topic": "本公司受邀參加國票綜合證券舉辦法人說明會",
+          "companyWebsite": "https://www.pbf.com.tw/",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/176020261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/176020261209E001.pdf",
+          "mediaUrl": "https://vimeo.com/1253838181/d14de15f6b",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "2026 年第二次法人說明會 ｜ financial performance and the business outlook, have been compiled from both internal and external resources. • These forward looking statements involve known and unknown risks, uncertainties and other factors, including price variation,compet",
+            "目錄 Content 2026 年第二次法人說明會 2026/12/09 01 營運成果 Operation Highlights 王烽任副總 財務報告 ｜ 永續發展報告 02 各事業體的發展 Key Business Units and Outlook 成長架構 —— 江宗明總經理 四大核心：疾病診斷 ｜ 疾病預防 ｜ 無病抗老 ｜ 疾病治療 03 Q&A",
+            "2026 Second Investor Conference ｜ financial performance and the business outlook, have been compiled from both internal and external resources. • These forward looking statements involve known and unknown risks, uncertainties and other factors, including price",
+            "2026 年第二次法人說明會 ｜ 營運成果 財務報告 合併綜合損益表 2026年1-9月同期比 Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 8 單位：新台幣千元 2025年1-9月(A) 2026年1-9月(B) 1,517,253 830,948 220,453 141,550 1,522,764 748,470 166,830 116,196 營業收入淨額 營業毛利 稅前淨利 本期淨利 2025年1-9月(A) 2026年1-9月(B) 2026年1-9月 VS. 2",
+            "2026 年第二次法人說明會 ｜ 營運成果 財務報告 合併產品別營業收入 2026年1-9月同期比 註：其他-醫美醫材產品及其他營業收入(勞務)。 Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 9 單位：新台幣千元 2025年1-9月(A) 2026年1-9月(B) 543,630 263,100 147,582 332,858 104,247 110,609 15,227 589,891 282,745 126,584 244,362 107,342 154,445 17",
+            "12 Copyright© PANION & BF BIOTECH INC. ◆於2026年6月通過BSI 2025年度溫盤查證 註: 本公司經查證後，全年溫室氣體（含直接排放與用電之間接排放）總量未達環境部《氣候變遷因應法》 碳費徵收門檻之25,000公噸二氧化碳當量，故目前不屬於碳費徵收對象。 溫盤數據 2025年 vs 2024年 差異說明： ◆ 2025年總排放量較2024年下降11.7%，減少895.357公噸CO2e ◆正峰化學碳排放量較2024年減少21%，主因總用電量下降約193千 度，且類別2「外",
+            "02 各事業體的發展 PBF Key Business Units and Outlook 2026 年第二次法人說明會 2026/12/09",
+            "2026 年第二次法人說明會 ｜ 各事業體的發展 PBF 成長架構 PBF 成長架構：由既有基礎，發展三支劍 資料來源：公司資料；成長架構沿用 2026 年 6 月法人說明會之說明。照片為示意圖。 Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 18 以學名藥與感控事業為基礎，持續投入研發與資本，延伸至新藥與原料藥、檢驗、醫美三大成長引擎 既有基礎事業 學名藥 穩定供應・專業品質 感控 守護健康・感染防護 創新驅動 永續成長 01 新藥與原料藥 由既有藥品基礎延伸 02 檢驗"
+          ],
+          "outlookTone": {
+            "label": "中性觀望",
+            "score": 46,
+            "basis": "正向訊號 2、保守訊號 3"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加國票綜合證券舉辦法人說明會",
+            "Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 19 疾病診斷 創新診斷 疾病治療 創新醫療與原料藥 無病抗老 醫美抗衰老 疾病預防 感染控制 健康壽命 4 疾病治療 創新醫療與原料藥 莊瑞元協理 1 疾病診斷 創新診斷 江政儒協理 3 無病抗老 醫美抗衰老 江宗明總經理 2 疾病預防 感染控制 江宗明總經理 --- page 20 --- 四大核心 1／4 疾病診斷 創新診斷 報告人 江政儒協理",
+            "page 4 --- 目錄 Content 2026 年第二次法人說明會 2026/12/09 01 營運成果 Operation Highlights 王烽任副總 財務報告 ｜ 永續發展報告 02 各事業體的發展 Key Business Units and Outlook 成長架構 —— 江宗明總經理 四大核心：疾病診斷 ｜ 疾病預防 ｜ 無病抗老 ｜ 疾病治療 03 Q&A --- page 5 --- 01 營運成果 財務報告",
+            "2025年1-9月 差異金額(B)-(A) 成長率% 營業收入淨額 1,517,253 1,522,764 5,511 0.4 營業毛利 830,948 748,470 (82,478) (10) 稅前淨利 220,453 166,830 (53,623) (24) 本期淨利 141,550 116,196 (25,354) (18) 每股盈餘(元) 1.65 1.36 (0.29) (18) 研發費用 151,464 118,649",
+            "提升永續發展委員會層級 寶齡富錦永續發展委員會 組織架構圖 永續發展委員會 環境永續 小組 永續文化 永續成長 社會責任 小組 客戶關懷 小組 公司治理 小組 研發策略 組織策略 --- page 12 --- 12 Copyright© PANION & BF BIOTECH INC.",
+            "trachomatis) 性傳染病原 STD Pathogen P Pathogens of various kinds --- page 25 --- 全血細胞分析 Complete Blood Count  RBC  Hb  HCT  MCV  MCH  MCHC  WBC  Neut%  Lymph%  Mono%  Eos%  Baso%  PLT  MPV  PDW  PCT 心臟指標 Card"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 1760 寶齡富錦 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（46 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 2、保守訊號 3。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- page 4 --- 目錄 Content 2026 年第二次法人說明會 2026/12/09 01 營運成果 Operation Highlights 王烽任副總 財務報告 ｜ 永續發展報告 02 各事業體的發展 Key Business Units and Outlook 成長架構 —— 江宗明總經理 四大核心：疾病診斷 ｜ 疾病預防 ｜ 無病抗老 ｜ 疾病治療 03 Q&A --- page 5 --- 01 營運成果 財務報告\n- 2025年1-9月 差異金額(B)-(A) 成長率% 營業收入淨額 1,517,253 1,522,764 5,511 0.4 營業毛利 830,948 748,470 (82,478) (10) 稅前淨利 220,453 166,830 (53,623) (24) 本期淨利 141,550 116,196 (25,354) (18) 每股盈餘(元) 1.65 1.36 (0.29) (18) 研發費用 151,464 118,649\n- 提升永續發展委員會層級 寶齡富錦永續發展委員會 組織架構圖 永續發展委員會 環境永續 小組 永續文化 永續成長 社會責任 小組 客戶關懷 小組 公司治理 小組 研發策略 組織策略 --- page 12 --- 12 Copyright© PANION & BF BIOTECH INC.\n- 目錄 Content 2026 年第二次法人說明會 2026/12/09 01 營運成果 Operation Highlights 王烽任副總 財務報告 ｜ 永續發展報告 02 各事業體的發展 Key Business Units and Outlook 成長架構 —— 江宗明總經理 四大核心：疾病診斷 ｜ 疾病預防 ｜ 無病抗老 ｜ 疾病治療 03 Q&A\n- 2026 年第二次法人說明會 ｜ 營運成果 財務報告 合併綜合損益表 2026年1-9月同期比 Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 8 單位：新台幣千元 2025年1-9月(A) 2026年1-9月(B) 1,517,253 830,948 220,453 141,550 1,522,764 748,470 166,830 116,196 營業收入淨額 營業毛利 稅前淨利 本期淨利 2025年1-9月(A) 2026年1-9月(B) 2026年1-9月 VS. 2\n- 2026 年第二次法人說明會 ｜ 各事業體的發展 PBF 成長架構 PBF 成長架構：由既有基礎，發展三支劍 資料來源：公司資料；成長架構沿用 2026 年 6 月法人說明會之說明。照片為示意圖。 Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 18 以學名藥與感控事業為基礎，持續投入研發與資本，延伸至新藥與原料藥、檢驗、醫美三大成長引擎 既有基礎事業 學名藥 穩定供應・專業品質 感控 守護健康・感染防護 創新驅動 永續成長 01 新藥與原料藥 由既有藥品基礎延伸 02 檢驗\n\n### 展望與成長利基\n- 2026 年第二次法人說明會 ｜ financial performance and the business outlook, have been compiled from both internal and external resources. • These forward looking statements involve known and unknown risks, uncertainties and other factors, including price variation,compet\n- 目錄 Content 2026 年第二次法人說明會 2026/12/09 01 營運成果 Operation Highlights 王烽任副總 財務報告 ｜ 永續發展報告 02 各事業體的發展 Key Business Units and Outlook 成長架構 —— 江宗明總經理 四大核心：疾病診斷 ｜ 疾病預防 ｜ 無病抗老 ｜ 疾病治療 03 Q&A\n- 2026 Second Investor Conference ｜ financial performance and the business outlook, have been compiled from both internal and external resources. • These forward looking statements involve known and unknown risks, uncertainties and other factors, including price\n- 2026 年第二次法人說明會 ｜ 營運成果 財務報告 合併綜合損益表 2026年1-9月同期比 Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 8 單位：新台幣千元 2025年1-9月(A) 2026年1-9月(B) 1,517,253 830,948 220,453 141,550 1,522,764 748,470 166,830 116,196 營業收入淨額 營業毛利 稅前淨利 本期淨利 2025年1-9月(A) 2026年1-9月(B) 2026年1-9月 VS. 2\n- 2026 年第二次法人說明會 ｜ 營運成果 財務報告 合併產品別營業收入 2026年1-9月同期比 註：其他-醫美醫材產品及其他營業收入(勞務)。 Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 9 單位：新台幣千元 2025年1-9月(A) 2026年1-9月(B) 543,630 263,100 147,582 332,858 104,247 110,609 15,227 589,891 282,745 126,584 244,362 107,342 154,445 17\n- 12 Copyright© PANION & BF BIOTECH INC. ◆於2026年6月通過BSI 2025年度溫盤查證 註: 本公司經查證後，全年溫室氣體（含直接排放與用電之間接排放）總量未達環境部《氣候變遷因應法》 碳費徵收門檻之25,000公噸二氧化碳當量，故目前不屬於碳費徵收對象。 溫盤數據 2025年 vs 2024年 差異說明： ◆ 2025年總排放量較2024年下降11.7%，減少895.357公噸CO2e ◆正峰化學碳排放量較2024年減少21%，主因總用電量下降約193千 度，且類別2「外\n- 02 各事業體的發展 PBF Key Business Units and Outlook 2026 年第二次法人說明會 2026/12/09\n- 2026 年第二次法人說明會 ｜ 各事業體的發展 PBF 成長架構 PBF 成長架構：由既有基礎，發展三支劍 資料來源：公司資料；成長架構沿用 2026 年 6 月法人說明會之說明。照片為示意圖。 Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 18 以學名藥與感控事業為基礎，持續投入研發與資本，延伸至新藥與原料藥、檢驗、醫美三大成長引擎 既有基礎事業 學名藥 穩定供應・專業品質 感控 守護健康・感染防護 創新驅動 永續成長 01 新藥與原料藥 由既有藥品基礎延伸 02 檢驗\n\n### 產品、客戶與市場位置\n- Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 19 疾病診斷 創新診斷 疾病治療 創新醫療與原料藥 無病抗老 醫美抗衰老 疾病預防 感染控制 健康壽命 4 疾病治療 創新醫療與原料藥 莊瑞元協理 1 疾病診斷 創新診斷 江政儒協理 3 無病抗老 醫美抗衰老 江宗明總經理 2 疾病預防 感染控制 江宗明總經理 --- page 20 --- 四大核心 1／4 疾病診斷 創新診斷 報告人 江政儒協理\n- 提升永續發展委員會層級 寶齡富錦永續發展委員會 組織架構圖 永續發展委員會 環境永續 小組 永續文化 永續成長 社會責任 小組 客戶關懷 小組 公司治理 小組 研發策略 組織策略 --- page 12 --- 12 Copyright© PANION & BF BIOTECH INC.\n- 2026 年第二次法人說明會 ｜ financial performance and the business outlook, have been compiled from both internal and external resources. • These forward looking statements involve known and unknown risks, uncertainties and other factors, including price variation,compet\n- 2026 Second Investor Conference ｜ financial performance and the business outlook, have been compiled from both internal and external resources. • These forward looking statements involve known and unknown risks, uncertainties and other factors, including price\n- 2026 年第二次法人說明會 ｜ 營運成果 財務報告 合併產品別營業收入 2026年1-9月同期比 註：其他-醫美醫材產品及其他營業收入(勞務)。 Safe Harbor Statement Applies ｜ 寶齡富錦 1760 ｜ 9 單位：新台幣千元 2025年1-9月(A) 2026年1-9月(B) 543,630 263,100 147,582 332,858 104,247 110,609 15,227 589,891 282,745 126,584 244,362 107,342 154,445 17\n\n### 風險與不確定性\n- 2026 年第二次法人說明會 ｜ financial performance and the business outlook, have been compiled from both internal and external resources. • These forward looking statements involve known and unknown risks, uncertainties and other factors, including price variation,compet\n- 2026 Second Investor Conference ｜ financial performance and the business outlook, have been compiled from both internal and external resources. • These forward looking statements involve known and unknown risks, uncertainties and other factors, including price\n\n### Q&A 與管理層口氣\n- page 4 --- 目錄 Content 2026 年第二次法人說明會 2026/12/09 01 營運成果 Operation Highlights 王烽任副總 財務報告 ｜ 永續發展報告 02 各事業體的發展 Key Business Units and Outlook 成長架構 —— 江宗明總經理 四大核心：疾病診斷 ｜ 疾病預防 ｜ 無病抗老 ｜ 疾病治療 03 Q&A --- page 5 --- 01 營運成果 財務報告\n- 2025年1-9月 差異金額(B)-(A) 成長率% 營業收入淨額 1,517,253 1,522,764 5,511 0.4 營業毛利 830,948 748,470 (82,478) (10) 稅前淨利 220,453 166,830 (53,623) (24) 本期淨利 141,550 116,196 (25,354) (18) 每股盈餘(元) 1.65 1.36 (0.29) (18) 研發費用 151,464 118,649\n- 目錄 Content 2026 年第二次法人說明會 2026/12/09 01 營運成果 Operation Highlights 王烽任副總 財務報告 ｜ 永續發展報告 02 各事業體的發展 Key Business Units and Outlook 成長架構 —— 江宗明總經理 四大核心：疾病診斷 ｜ 疾病預防 ｜ 無病抗老 ｜ 疾病治療 03 Q&A\n\n### 評分利基點\n- 加分主因：page 4 --- 目錄 Content 2026 年第二次法人說明會 2026/12/09 01 營運成果 Operation Highlights 王烽任副總 財務報告 ｜ 永續發展報告 02 各事業體的發展 Key Business Units and Outlook 成長架構 —— 江宗明總經理 四大核心：疾病診斷 ｜ 疾病預防 ｜ 無病抗老 ｜ 疾病治療 03 Q&A --- page 5 --- 01 營運成果 財務報告；2025年1-9月 差異金額(B)-(A) 成長率% 營業收入淨額 1,517,253 1,522,764 5,511 0.4 營業毛利 830,948 748,470 (82,478) (10) 稅前淨利 220,453 166,830 (53,623) (24) 本期淨利 141,550 116,196 (25,354) (18) 每股盈餘(元) 1.65 1.36 (0.29) (18) 研發費用 151,464 118,649；提升永續發展委員會層級 寶齡富錦永續發展委員會 組織架構圖 永續發展委員會 環境永續 小組 永續文化 永續成長 社會責任 小組 客戶關懷 小組 公司治理 小組 研發策略 組織策略 --- page 12 --- 12 Copyright© PANION & BF BIOTECH INC.。\n- 扣分或保留：2026 年第二次法人說明會 ｜ financial performance and the business outlook, have been compiled from both internal and external resources. • These forward looking statements involve known and unknown risks, uncertainties and other factors, including price variation,compet；2026 Second Investor Conference ｜ financial performance and the business outlook, have been compiled from both internal and external resources. • These forward looking statements involve known and unknown risks, uncertainties and other factors, including price。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "1786",
+          "name": "科妍",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "線上法人說明會",
+          "topic": "本公司受邀參加統一綜合證券舉辦之線上法人說明會",
+          "companyWebsite": "https://www.scivision.com.tw/invest?id=174",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/178620261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/178620261209E001.pdf",
+          "mediaUrl": "https://www.youtube.com/watch?v=DQl8JFc5VPU",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "營運展望、 財務狀況以及業務預測等內容，乃是建立在本公司從內部與外部來源 所取得的資訊基礎。本公司未來實際所可能發生的營運結果、財務狀 況以及業務成果，可能與這些明示或暗示的預測性資訊有所差異。其 原因可能來自於各種因素，包括但不限於價格波動、競爭情勢、國際 經濟狀況、匯率波動、市場需求以及其他本公司無法掌控之風險等因 素。 本簡報中對未來的展望，反應本公司截至目前為止對於未來的看 法。對於這些看法，未來若有任何變更或調整時，本公司並不負責隨 時再度提醒或更新。"
+          ],
+          "outlookTone": {
+            "label": "中性觀望",
+            "score": 45,
+            "basis": "正向訊號 1、保守訊號 2"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加統一綜合證券舉辦之線上法人說明會",
+            "page 33 --- 泌尿系統未來研發方向 含藥複合型產品 療效快 效果持久 減少復發機會 --- page 34 --- 科妍 核心產品 老年照護整形美容 手術外科 泌尿系統 --- page 35 --- 大綱 1.公司與產品介紹 2.營運現況 --- page 36 --- 合併損益表 單位:新台幣仟元 (除每股盈餘外) 營業收入 619,019 100% 635,232 100% -2.6% 營業成本 (193,595) -3",
+            "115年度法人說明會 陳俊彰 博士 --- page 2 --- 營運展望、 財務狀況以及業務預測等內容，乃是建立在本公司從內部與外部來源 所取得的資訊基礎。本公司未來實際所可能發生的營運結果、財務狀 況以及業務成果，可能與這些明示或暗示的預測性資訊有所差異。其 原因可能來自於各種因素，包括但不限於價格波動、競爭情勢、國際 經濟狀況、匯率波動、市場需求以及其他本公司無法掌控之風險等因 素。",
+            "刺激膠原蛋白增生 + 立即填補 (聚左旋乳酸) + (交聯透明質酸) --- page 22 --- 整形美容 未來研發方向 多功能性的複合式產品 生髮 皮膚年輕化 痘疤處理 皮膚滋養 加速傷口復原 --- page 23 --- 科妍核心產品 II -老年照護 一針半年長效型關節腔注射劑 三針劑型關節腔注射劑 一針半年抗自由基保護型關節腔注射劑一針一年超長效型關節腔注射劑 --- page 24 --- 產品類型 療程說明 全球療程數",
+            "本簡報中對未來的展望，反應本公司截至目前為止對於未來的看 法。對於這些看法，未來若有任何變更或調整時，本公司並不負責隨 時再度提醒或更新。",
+            "含藥複合式醫材技術 --- page 10 --- 科妍 核心產品 老年照護整形美容 手術外科 泌尿系統 --- page 11 --- 應用領域 項目 2025年全球市值 年複合成長率 整形美容 皮下填補劑 75 億美元 15.5 % (膠原蛋白增生劑台灣及中國市 場年複合成長率:28%、33%) 老年照護 關節腔注射劑 51 億美元 9.0 % 手術外科 防沾黏凝膠 49 億美元 9.8 % 泌尿系統 膀胱灌注液 15 億美元 5."
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 1786 科妍 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（45 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 1、保守訊號 2。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- 含藥複合式醫材技術 --- page 10 --- 科妍 核心產品 老年照護整形美容 手術外科 泌尿系統 --- page 11 --- 應用領域 項目 2025年全球市值 年複合成長率 整形美容 皮下填補劑 75 億美元 15.5 % (膠原蛋白增生劑台灣及中國市 場年複合成長率:28%、33%) 老年照護 關節腔注射劑 51 億美元 9.0 % 手術外科 防沾黏凝膠 49 億美元 9.8 % 泌尿系統 膀胱灌注液 15 億美元 5.\n\n### 展望與成長利基\n- 營運展望、 財務狀況以及業務預測等內容，乃是建立在本公司從內部與外部來源 所取得的資訊基礎。本公司未來實際所可能發生的營運結果、財務狀 況以及業務成果，可能與這些明示或暗示的預測性資訊有所差異。其 原因可能來自於各種因素，包括但不限於價格波動、競爭情勢、國際 經濟狀況、匯率波動、市場需求以及其他本公司無法掌控之風險等因 素。 本簡報中對未來的展望，反應本公司截至目前為止對於未來的看 法。對於這些看法，未來若有任何變更或調整時，本公司並不負責隨 時再度提醒或更新。\n\n### 產品、客戶與市場位置\n- page 33 --- 泌尿系統未來研發方向 含藥複合型產品 療效快 效果持久 減少復發機會 --- page 34 --- 科妍 核心產品 老年照護整形美容 手術外科 泌尿系統 --- page 35 --- 大綱 1.公司與產品介紹 2.營運現況 --- page 36 --- 合併損益表 單位:新台幣仟元 (除每股盈餘外) 營業收入 619,019 100% 635,232 100% -2.6% 營業成本 (193,595) -3\n- 115年度法人說明會 陳俊彰 博士 --- page 2 --- 營運展望、 財務狀況以及業務預測等內容，乃是建立在本公司從內部與外部來源 所取得的資訊基礎。本公司未來實際所可能發生的營運結果、財務狀 況以及業務成果，可能與這些明示或暗示的預測性資訊有所差異。其 原因可能來自於各種因素，包括但不限於價格波動、競爭情勢、國際 經濟狀況、匯率波動、市場需求以及其他本公司無法掌控之風險等因 素。\n- 刺激膠原蛋白增生 + 立即填補 (聚左旋乳酸) + (交聯透明質酸) --- page 22 --- 整形美容 未來研發方向 多功能性的複合式產品 生髮 皮膚年輕化 痘疤處理 皮膚滋養 加速傷口復原 --- page 23 --- 科妍核心產品 II -老年照護 一針半年長效型關節腔注射劑 三針劑型關節腔注射劑 一針半年抗自由基保護型關節腔注射劑一針一年超長效型關節腔注射劑 --- page 24 --- 產品類型 療程說明 全球療程數\n- 含藥複合式醫材技術 --- page 10 --- 科妍 核心產品 老年照護整形美容 手術外科 泌尿系統 --- page 11 --- 應用領域 項目 2025年全球市值 年複合成長率 整形美容 皮下填補劑 75 億美元 15.5 % (膠原蛋白增生劑台灣及中國市 場年複合成長率:28%、33%) 老年照護 關節腔注射劑 51 億美元 9.0 % 手術外科 防沾黏凝膠 49 億美元 9.8 % 泌尿系統 膀胱灌注液 15 億美元 5.\n- 營運展望、 財務狀況以及業務預測等內容，乃是建立在本公司從內部與外部來源 所取得的資訊基礎。本公司未來實際所可能發生的營運結果、財務狀 況以及業務成果，可能與這些明示或暗示的預測性資訊有所差異。其 原因可能來自於各種因素，包括但不限於價格波動、競爭情勢、國際 經濟狀況、匯率波動、市場需求以及其他本公司無法掌控之風險等因 素。 本簡報中對未來的展望，反應本公司截至目前為止對於未來的看 法。對於這些看法，未來若有任何變更或調整時，本公司並不負責隨 時再度提醒或更新。\n\n### 風險與不確定性\n- page 33 --- 泌尿系統未來研發方向 含藥複合型產品 療效快 效果持久 減少復發機會 --- page 34 --- 科妍 核心產品 老年照護整形美容 手術外科 泌尿系統 --- page 35 --- 大綱 1.公司與產品介紹 2.營運現況 --- page 36 --- 合併損益表 單位:新台幣仟元 (除每股盈餘外) 營業收入 619,019 100% 635,232 100% -2.6% 營業成本 (193,595) -3\n- 115年度法人說明會 陳俊彰 博士 --- page 2 --- 營運展望、 財務狀況以及業務預測等內容，乃是建立在本公司從內部與外部來源 所取得的資訊基礎。本公司未來實際所可能發生的營運結果、財務狀 況以及業務成果，可能與這些明示或暗示的預測性資訊有所差異。其 原因可能來自於各種因素，包括但不限於價格波動、競爭情勢、國際 經濟狀況、匯率波動、市場需求以及其他本公司無法掌控之風險等因 素。\n- 本簡報中對未來的展望，反應本公司截至目前為止對於未來的看 法。對於這些看法，未來若有任何變更或調整時，本公司並不負責隨 時再度提醒或更新。\n- 營運展望、 財務狀況以及業務預測等內容，乃是建立在本公司從內部與外部來源 所取得的資訊基礎。本公司未來實際所可能發生的營運結果、財務狀 況以及業務成果，可能與這些明示或暗示的預測性資訊有所差異。其 原因可能來自於各種因素，包括但不限於價格波動、競爭情勢、國際 經濟狀況、匯率波動、市場需求以及其他本公司無法掌控之風險等因 素。 本簡報中對未來的展望，反應本公司截至目前為止對於未來的看 法。對於這些看法，未來若有任何變更或調整時，本公司並不負責隨 時再度提醒或更新。\n\n### Q&A 與管理層口氣\n- page 33 --- 泌尿系統未來研發方向 含藥複合型產品 療效快 效果持久 減少復發機會 --- page 34 --- 科妍 核心產品 老年照護整形美容 手術外科 泌尿系統 --- page 35 --- 大綱 1.公司與產品介紹 2.營運現況 --- page 36 --- 合併損益表 單位:新台幣仟元 (除每股盈餘外) 營業收入 619,019 100% 635,232 100% -2.6% 營業成本 (193,595) -3\n\n### 評分利基點\n- 加分主因：115年度法人說明會 陳俊彰 博士 --- page 2 --- 營運展望、 財務狀況以及業務預測等內容，乃是建立在本公司從內部與外部來源 所取得的資訊基礎。本公司未來實際所可能發生的營運結果、財務狀 況以及業務成果，可能與這些明示或暗示的預測性資訊有所差異。其 原因可能來自於各種因素，包括但不限於價格波動、競爭情勢、國際 經濟狀況、匯率波動、市場需求以及其他本公司無法掌控之風險等因 素。；含藥複合式醫材技術 --- page 10 --- 科妍 核心產品 老年照護整形美容 手術外科 泌尿系統 --- page 11 --- 應用領域 項目 2025年全球市值 年複合成長率 整形美容 皮下填補劑 75 億美元 15.5 % (膠原蛋白增生劑台灣及中國市 場年複合成長率:28%、33%) 老年照護 關節腔注射劑 51 億美元 9.0 % 手術外科 防沾黏凝膠 49 億美元 9.8 % 泌尿系統 膀胱灌注液 15 億美元 5.；營運展望、 財務狀況以及業務預測等內容，乃是建立在本公司從內部與外部來源 所取得的資訊基礎。本公司未來實際所可能發生的營運結果、財務狀 況以及業務成果，可能與這些明示或暗示的預測性資訊有所差異。其 原因可能來自於各種因素，包括但不限於價格波動、競爭情勢、國際 經濟狀況、匯率波動、市場需求以及其他本公司無法掌控之風險等因 素。 本簡報中對未來的展望，反應本公司截至目前為止對於未來的看 法。對於這些看法，未來若有任何變更或調整時，本公司並不負責隨 時再度提醒或更新。。\n- 扣分或保留：page 33 --- 泌尿系統未來研發方向 含藥複合型產品 療效快 效果持久 減少復發機會 --- page 34 --- 科妍 核心產品 老年照護整形美容 手術外科 泌尿系統 --- page 35 --- 大綱 1.公司與產品介紹 2.營運現況 --- page 36 --- 合併損益表 單位:新台幣仟元 (除每股盈餘外) 營業收入 619,019 100% 635,232 100% -2.6% 營業成本 (193,595) -3；115年度法人說明會 陳俊彰 博士 --- page 2 --- 營運展望、 財務狀況以及業務預測等內容，乃是建立在本公司從內部與外部來源 所取得的資訊基礎。本公司未來實際所可能發生的營運結果、財務狀 況以及業務成果，可能與這些明示或暗示的預測性資訊有所差異。其 原因可能來自於各種因素，包括但不限於價格波動、競爭情勢、國際 經濟狀況、匯率波動、市場需求以及其他本公司無法掌控之風險等因 素。；本簡報中對未來的展望，反應本公司截至目前為止對於未來的看 法。對於這些看法，未來若有任何變更或調整時，本公司並不負責隨 時再度提醒或更新。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "2536",
+          "name": "宏普",
+          "eventType": "法人說明會",
+          "time": "14:00",
+          "location": "線上法說會",
+          "topic": "本公司受邀參加元大證券舉辦之線上法說會,報告本公司營運狀況。",
+          "companyWebsite": "https://www.hong-pu.com.tw/tw/shareholder/conference",
+          "chinesePdf": "",
+          "englishPdf": "",
+          "mediaUrl": "http://irconference.twse.com.tw/2536_21_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "未從簡報或轉錄稿擷取到明確展望段落。"
+          ],
+          "outlookTone": {
+            "label": "中性觀望",
+            "score": 50,
+            "basis": "正向訊號 0、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加元大證券舉辦之線上法說會,報告本公司營運狀況。",
+            "缺少可摘要的簡報文字或轉錄稿。"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 2536 宏普 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（50 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 0、保守訊號 0。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- 未使用 LLM 摘要，以下為程式抽取的初步重點。\n- MOPS 擇要訊息：本公司受邀參加元大證券舉辦之線上法說會,報告本公司營運狀況。\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### 展望與成長利基\n- 未從簡報或轉錄稿擷取到明確展望段落。\n\n### 產品、客戶與市場位置\n- 尚未擷取到足夠的產品或市場資訊。\n\n### 風險與不確定性\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 扣分或保留：缺少可摘要的簡報文字或轉錄稿。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "2608",
+          "name": "嘉里大榮",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "台北市信義區信義路五段7號1樓(台灣證券交易所資訊展示中心)",
+          "topic": "115年前三季業績發表會",
+          "companyWebsite": "https://www.kerrytj.com",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/260820261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/260820261209E001.pdf",
+          "mediaUrl": "https://webpro.twse.com.tw",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "未來展望 深耕核心業務 同期 減少 透過綿密網絡 導入AI路線優 化，提升運送 效益。 整合多溫層倉 儲與低溫車 隊，提供全程 溫控服務，確 保貨物品質。 聚焦科學園區 高科技產業， 建構一站式物 流解決方案。 優化最後一哩 路配送效率， 積極推進跨境 電商業務。 整合海空運及 跨境物流資 源，打造全方 位國際運輸服 務。 倉配一體化， 符合GDP標準 的高品質醫藥 物流服務。 綠色運輸與低碳轉型 數位營運升級 完整供應鏈解決方案",
+            "Operational Overview Financial Performance Corporate Sustainability Future Outlook A G E N D A DEDICATE to TAIWAN with ASIA GLOBAL VISION"
+          ],
+          "outlookTone": {
+            "label": "中性偏正面",
+            "score": 65,
+            "basis": "正向訊號 3、保守訊號 1"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：115年前三季業績發表會",
+            "page 11 --- 企業 永續 --- page 12 --- 企業永續 2026 年前三季永續績效 同期 減少 低碳車隊 138輛 採購六期環保車 低碳運輸 44,929公里 路順優化及區域整併 減少里程 綠能設備 413,325 度/年(預估) 營業站所LED燈具 節電效益 綠色採購 80% 選購環保標章產品 達成率 公益活動 302袋 捐血成果 綠色金融 取得永續指數連結 貸款優惠利率 資通安全 推動供應商資安 評估與分級 客",
+            "page 4 --- 營運 概況 --- page 5 --- 嘉里物流台灣 基本資料 1954.06 創立日期 90/11 營業站所/物流中心 13/19 158 常溫倉儲/低溫倉儲、低配站 營業據點 16/4 集貨、集配站/轉運中心 5,100+ 員工 3,400+ 營業車輛 3/2 醫藥倉/空調倉 金門 澎湖 小琉球 綠島 蘭嶼 總部 轉運中心 物流中心 營業站所 --- page 6 --- 嘉里物流台灣 營運設施 零擔物流設備",
+            "The information contained in this presentation comprises extracts of operational data and financial information of the Company.",
+            "The information is included solely for this presentation and certain information has not been independently verified.",
+            "No representation or warranty, expressed or implied, is made with respect to, and no reliance should be placed on, any discussion, materials and information provided in and during the presentation (collectively, the “Inf"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 2608 嘉里大榮 深度法說分析\n\n### 一頁結論\n- 展望評價：中性偏正面（65 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 3、保守訊號 1。\n- 判讀：方向偏正面，但管理層仍保留部分彈性，較適合追蹤接單、毛利率與下一季財測是否延續。 \n\n### 營運與財務重點\n- 未使用 LLM 摘要，以下為程式抽取的初步重點。\n- MOPS 擇要訊息：115年前三季業績發表會\n- page 11 --- 企業 永續 --- page 12 --- 企業永續 2026 年前三季永續績效 同期 減少 低碳車隊 138輛 採購六期環保車 低碳運輸 44,929公里 路順優化及區域整併 減少里程 綠能設備 413,325 度/年(預估) 營業站所LED燈具 節電效益 綠色採購 80% 選購環保標章產品 達成率 公益活動 302袋 捐血成果 綠色金融 取得永續指數連結 貸款優惠利率 資通安全 推動供應商資安 評估與分級 客\n- page 4 --- 營運 概況 --- page 5 --- 嘉里物流台灣 基本資料 1954.06 創立日期 90/11 營業站所/物流中心 13/19 158 常溫倉儲/低溫倉儲、低配站 營業據點 16/4 集貨、集配站/轉運中心 5,100+ 員工 3,400+ 營業車輛 3/2 醫藥倉/空調倉 金門 澎湖 小琉球 綠島 蘭嶼 總部 轉運中心 物流中心 營業站所 --- page 6 --- 嘉里物流台灣 營運設施 零擔物流設備\n- The information contained in this presentation comprises extracts of operational data and financial information of the Company.\n- The information is included solely for this presentation and certain information has not been independently verified.\n\n### 展望與成長利基\n- 未來展望 深耕核心業務 同期 減少 透過綿密網絡 導入AI路線優 化，提升運送 效益。 整合多溫層倉 儲與低溫車 隊，提供全程 溫控服務，確 保貨物品質。 聚焦科學園區 高科技產業， 建構一站式物 流解決方案。 優化最後一哩 路配送效率， 積極推進跨境 電商業務。 整合海空運及 跨境物流資 源，打造全方 位國際運輸服 務。 倉配一體化， 符合GDP標準 的高品質醫藥 物流服務。 綠色運輸與低碳轉型 數位營運升級 完整供應鏈解決方案\n- Operational Overview Financial Performance Corporate Sustainability Future Outlook A G E N D A DEDICATE to TAIWAN with ASIA GLOBAL VISION\n\n### 產品、客戶與市場位置\n- page 11 --- 企業 永續 --- page 12 --- 企業永續 2026 年前三季永續績效 同期 減少 低碳車隊 138輛 採購六期環保車 低碳運輸 44,929公里 路順優化及區域整併 減少里程 綠能設備 413,325 度/年(預估) 營業站所LED燈具 節電效益 綠色採購 80% 選購環保標章產品 達成率 公益活動 302袋 捐血成果 綠色金融 取得永續指數連結 貸款優惠利率 資通安全 推動供應商資安 評估與分級 客\n- The information contained in this presentation comprises extracts of operational data and financial information of the Company.\n- The information is included solely for this presentation and certain information has not been independently verified.\n- 未來展望 深耕核心業務 同期 減少 透過綿密網絡 導入AI路線優 化，提升運送 效益。 整合多溫層倉 儲與低溫車 隊，提供全程 溫控服務，確 保貨物品質。 聚焦科學園區 高科技產業， 建構一站式物 流解決方案。 優化最後一哩 路配送效率， 積極推進跨境 電商業務。 整合海空運及 跨境物流資 源，打造全方 位國際運輸服 務。 倉配一體化， 符合GDP標準 的高品質醫藥 物流服務。 綠色運輸與低碳轉型 數位營運升級 完整供應鏈解決方案\n- Operational Overview Financial Performance Corporate Sustainability Future Outlook A G E N D A DEDICATE to TAIWAN with ASIA GLOBAL VISION\n\n### 風險與不確定性\n- 本次摘要未擷取到明確風險或保守訊號。\n\n### Q&A 與管理層口氣\n- 未來展望 深耕核心業務 同期 減少 透過綿密網絡 導入AI路線優 化，提升運送 效益。 整合多溫層倉 儲與低溫車 隊，提供全程 溫控服務，確 保貨物品質。 聚焦科學園區 高科技產業， 建構一站式物 流解決方案。 優化最後一哩 路配送效率， 積極推進跨境 電商業務。 整合海空運及 跨境物流資 源，打造全方 位國際運輸服 務。 倉配一體化， 符合GDP標準 的高品質醫藥 物流服務。 綠色運輸與低碳轉型 數位營運升級 完整供應鏈解決方案\n\n### 評分利基點\n- 加分主因：未來展望 深耕核心業務 同期 減少 透過綿密網絡 導入AI路線優 化，提升運送 效益。 整合多溫層倉 儲與低溫車 隊，提供全程 溫控服務，確 保貨物品質。 聚焦科學園區 高科技產業， 建構一站式物 流解決方案。 優化最後一哩 路配送效率， 積極推進跨境 電商業務。 整合海空運及 跨境物流資 源，打造全方 位國際運輸服 務。 倉配一體化， 符合GDP標準 的高品質醫藥 物流服務。 綠色運輸與低碳轉型 數位營運升級 完整供應鏈解決方案。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "2634",
+          "name": "漢翔",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "台北國際會議中心102會議室(台北市信義區信義路五段1號)",
+          "topic": "漢翔公司自辦法說會,由公司經營團隊說明115年第三季經營實績市場概況、經營實績與財務狀況。",
+          "companyWebsite": "http://www.aidc.com.tw/tw/investor/conference",
+          "chinesePdf": "",
+          "englishPdf": "",
+          "mediaUrl": "http://irconference.twse.com.tw/2634_40_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "未從簡報或轉錄稿擷取到明確展望段落。"
+          ],
+          "outlookTone": {
+            "label": "中性觀望",
+            "score": 50,
+            "basis": "正向訊號 0、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：漢翔公司自辦法說會,由公司經營團隊說明115年第三季經營實績市場概況、經營實績與財務狀況。",
+            "缺少可摘要的簡報文字或轉錄稿。"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 2634 漢翔 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（50 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 0、保守訊號 0。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- 未使用 LLM 摘要，以下為程式抽取的初步重點。\n- MOPS 擇要訊息：漢翔公司自辦法說會,由公司經營團隊說明115年第三季經營實績市場概況、經營實績與財務狀況。\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### 展望與成長利基\n- 未從簡報或轉錄稿擷取到明確展望段落。\n\n### 產品、客戶與市場位置\n- MOPS 擇要訊息：漢翔公司自辦法說會,由公司經營團隊說明115年第三季經營實績市場概況、經營實績與財務狀況。\n\n### 風險與不確定性\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 扣分或保留：缺少可摘要的簡報文字或轉錄稿。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "2949",
+          "name": "欣新網",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "【台證大樓 13F 台北廳】台北市中山區建國北路一段 96 號 13 樓",
+          "topic": "(1)本公司受邀參加台新證券舉辦之法人說明會,說明本公司營運成果及未來展望等。 (2)欲參加者請利用以下連結報名:https://reurl.cc/De1n0O",
+          "companyWebsite": "https://www.hhgalaxy.com/ir/investor/",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/294920261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/294920261209E001.pdf",
+          "mediaUrl": "https://drive.google.com/file/d/1oYI0cbZoTT9Mt728DTKrhzSJhTNd6X1z/view?usp=sharing",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "strictly confidential for internal use only Revenue Growth Track Record｜穩定持續成⾧ 2021–2025 營收規模超過 2 倍，2026 9M 再成⾧ 27.67% LONG-TERM GROWTH｜年度營收（NT$ bn） 2021–2025 CAGR 21.5% 2.63 2021 4.05 2022 4.34 2023 4.73 2024 5.73 2025 2021 → 2025 2.18× Revenue Scale Expansio",
+            "strictly confidential for internal use only AI Productivity｜從 AI 導入走向可量化的生產力提升 真正重要的不是做了多少 AI Projects，而是 AI 是否轉化為更高產值、更低成本與更高營運效率 2026 9M PROOF POINT Revenue / Employee +20%↑ 員工人數未增加，營收成⾧超過兩成 AI PRODUCTIVITY SCORECARD｜未來持續量化追蹤 01 REVENUE/ EMPLOYEE 營收 / 人 ↑ 已開",
+            "strictly confidential for internal use only AI → Margin Expansion｜AI 與⾧期獲利能力 AI 的價值不只在效率提升，而是讓營收規模擴張逐步轉化為 Operating Leverage、Margin Expansion 與 EPS Growth AI ECONOMICS｜未來 2–3 年的獲利成⾧飛輪 01 AI INVESTMENT AI 投資 Tools × Data × Workflow 建立 AI 能力與 基礎建設 → 02 PRODUCTIV",
+            "strictly confidential for internal use only Three Growth Engines｜HHG 未來成⾧的三大引擎 從台灣本業、AI 生產力到亞洲擴張，三條成⾧曲線共同驅動 Revenue、Margin 與 EPS 的⾧期成⾧ INVESTMENT FRAMEWORK｜未來評價 HHG 的三個核心維度 01 TAIWAN CORE BUSINESS Defend & Expand MARKET SHARE ↑ 深化既有品牌、擴大客戶與 品類 SERVICE EXPANSIO",
+            "Chapter 7｜Outlook H.H. GALAXY CO., LTD.Your BEST eCom Solution Partner TPEX: 2949"
+          ],
+          "outlookTone": {
+            "label": "正面看好",
+            "score": 92,
+            "basis": "正向訊號 6、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：(1)本公司受邀參加台新證券舉辦之法人說明會,說明本公司營運成果及未來展望等。 (2)欲參加者請利用以下連結報名:https://reurl.cc/De1n0O",
+            "GALAXY CO., LTD.Your BEST eCom Solution Partner TPEX: 2949 --- page 18 --- strictly confidential for internal use only AI IN HHG｜用 AI 全面重塑工作流程 從前台成⾧到後台營運，AI 已導入 HHG 各核心職能，逐步轉化為更高人均產值與營運槓桿 AI × ALL｜八大核心職能全面導入 01 SALES 商機分",
+            "GALAXY CO., LTD.Your BEST eCom Solution Partner TPEX: 2949 --- page 18 --- strictly confidential for internal use only AI IN HHG｜用 AI 全面重塑工作流程 從前台成⾧到後台營運，AI 已導入 HHG 各核心職能，逐步轉化為更高人均產值與營運槓桿 AI × ALL｜八大核心職能全面導入 01 SALES 商機分",
+            "GALAXY CO., LTD.Your BEST eCom Solution Partner TPEX: 2949 --- page 7 --- strictly confidential for internal use only 9M Financial Highlights｜營收高速成⾧，毛利率提升 2026 9M 營收持續高速成⾧；毛利率與稅後淨利同步提升 2026 9M｜NT$ 億元；EPS 為 NT$ / share RE",
+            "11.69% +0.74 ppt 營收高速成⾧下毛利率提升 HIGH GROWTH + HIGHER GROSS MARGIN → BETTER QUALITY OF GROWTH 營收、毛利與合併稅後淨利同步成⾧；EPS 採基本每股盈餘 --- page 8 --- strictly confidential for internal use only Q3 Financial Highlights｜營收高速成⾧，毛利率提升 2026",
+            "10.73% +2.17 ppt 營收高速成⾧下毛利率提升 HIGH GROWTH + HIGHER GROSS MARGIN → BETTER QUALITY OF GROWTH 營收、毛利與合併稅後淨利同步成⾧；EPS 採基本每股盈餘 --- page 9 --- strictly confidential for internal use only 2026 Revenue Momentum｜1–10月營收再創同期新高 2026"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 2949 欣新網 深度法說分析\n\n### 一頁結論\n- 展望評價：正面看好（92 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 6、保守訊號 0。\n- 判讀：正向訊號較集中，通常代表公司對需求、訂單或產品組合的能見度較高。仍要確認這些動能是否能轉成營收與毛利。 \n\n### 營運與財務重點\n- 11.69% +0.74 ppt 營收高速成⾧下毛利率提升 HIGH GROWTH + HIGHER GROSS MARGIN → BETTER QUALITY OF GROWTH 營收、毛利與合併稅後淨利同步成⾧；EPS 採基本每股盈餘 --- page 8 --- strictly confidential for internal use only Q3 Financial Highlights｜營收高速成⾧，毛利率提升 2026\n- 10.73% +2.17 ppt 營收高速成⾧下毛利率提升 HIGH GROWTH + HIGHER GROSS MARGIN → BETTER QUALITY OF GROWTH 營收、毛利與合併稅後淨利同步成⾧；EPS 採基本每股盈餘 --- page 9 --- strictly confidential for internal use only 2026 Revenue Momentum｜1–10月營收再創同期新高 2026\n- strictly confidential for internal use only Revenue Growth Track Record｜穩定持續成⾧ 2021–2025 營收規模超過 2 倍，2026 9M 再成⾧ 27.67% LONG-TERM GROWTH｜年度營收（NT$ bn） 2021–2025 CAGR 21.5% 2.63 2021 4.05 2022 4.34 2023 4.73 2024 5.73 2025 2021 → 2025 2.18× Revenue Scale Expansio\n- strictly confidential for internal use only AI Productivity｜從 AI 導入走向可量化的生產力提升 真正重要的不是做了多少 AI Projects，而是 AI 是否轉化為更高產值、更低成本與更高營運效率 2026 9M PROOF POINT Revenue / Employee +20%↑ 員工人數未增加，營收成⾧超過兩成 AI PRODUCTIVITY SCORECARD｜未來持續量化追蹤 01 REVENUE/ EMPLOYEE 營收 / 人 ↑ 已開\n- strictly confidential for internal use only AI → Margin Expansion｜AI 與⾧期獲利能力 AI 的價值不只在效率提升，而是讓營收規模擴張逐步轉化為 Operating Leverage、Margin Expansion 與 EPS Growth AI ECONOMICS｜未來 2–3 年的獲利成⾧飛輪 01 AI INVESTMENT AI 投資 Tools × Data × Workflow 建立 AI 能力與 基礎建設 → 02 PRODUCTIV\n- strictly confidential for internal use only Three Growth Engines｜HHG 未來成⾧的三大引擎 從台灣本業、AI 生產力到亞洲擴張，三條成⾧曲線共同驅動 Revenue、Margin 與 EPS 的⾧期成⾧ INVESTMENT FRAMEWORK｜未來評價 HHG 的三個核心維度 01 TAIWAN CORE BUSINESS Defend & Expand MARKET SHARE ↑ 深化既有品牌、擴大客戶與 品類 SERVICE EXPANSIO\n\n### 展望與成長利基\n- strictly confidential for internal use only Revenue Growth Track Record｜穩定持續成⾧ 2021–2025 營收規模超過 2 倍，2026 9M 再成⾧ 27.67% LONG-TERM GROWTH｜年度營收（NT$ bn） 2021–2025 CAGR 21.5% 2.63 2021 4.05 2022 4.34 2023 4.73 2024 5.73 2025 2021 → 2025 2.18× Revenue Scale Expansio\n- strictly confidential for internal use only AI Productivity｜從 AI 導入走向可量化的生產力提升 真正重要的不是做了多少 AI Projects，而是 AI 是否轉化為更高產值、更低成本與更高營運效率 2026 9M PROOF POINT Revenue / Employee +20%↑ 員工人數未增加，營收成⾧超過兩成 AI PRODUCTIVITY SCORECARD｜未來持續量化追蹤 01 REVENUE/ EMPLOYEE 營收 / 人 ↑ 已開\n- strictly confidential for internal use only AI → Margin Expansion｜AI 與⾧期獲利能力 AI 的價值不只在效率提升，而是讓營收規模擴張逐步轉化為 Operating Leverage、Margin Expansion 與 EPS Growth AI ECONOMICS｜未來 2–3 年的獲利成⾧飛輪 01 AI INVESTMENT AI 投資 Tools × Data × Workflow 建立 AI 能力與 基礎建設 → 02 PRODUCTIV\n- strictly confidential for internal use only Three Growth Engines｜HHG 未來成⾧的三大引擎 從台灣本業、AI 生產力到亞洲擴張，三條成⾧曲線共同驅動 Revenue、Margin 與 EPS 的⾧期成⾧ INVESTMENT FRAMEWORK｜未來評價 HHG 的三個核心維度 01 TAIWAN CORE BUSINESS Defend & Expand MARKET SHARE ↑ 深化既有品牌、擴大客戶與 品類 SERVICE EXPANSIO\n- Chapter 7｜Outlook H.H. GALAXY CO., LTD.Your BEST eCom Solution Partner TPEX: 2949\n\n### 產品、客戶與市場位置\n- GALAXY CO., LTD.Your BEST eCom Solution Partner TPEX: 2949 --- page 18 --- strictly confidential for internal use only AI IN HHG｜用 AI 全面重塑工作流程 從前台成⾧到後台營運，AI 已導入 HHG 各核心職能，逐步轉化為更高人均產值與營運槓桿 AI × ALL｜八大核心職能全面導入 01 SALES 商機分\n- strictly confidential for internal use only AI Productivity｜從 AI 導入走向可量化的生產力提升 真正重要的不是做了多少 AI Projects，而是 AI 是否轉化為更高產值、更低成本與更高營運效率 2026 9M PROOF POINT Revenue / Employee +20%↑ 員工人數未增加，營收成⾧超過兩成 AI PRODUCTIVITY SCORECARD｜未來持續量化追蹤 01 REVENUE/ EMPLOYEE 營收 / 人 ↑ 已開\n- strictly confidential for internal use only AI → Margin Expansion｜AI 與⾧期獲利能力 AI 的價值不只在效率提升，而是讓營收規模擴張逐步轉化為 Operating Leverage、Margin Expansion 與 EPS Growth AI ECONOMICS｜未來 2–3 年的獲利成⾧飛輪 01 AI INVESTMENT AI 投資 Tools × Data × Workflow 建立 AI 能力與 基礎建設 → 02 PRODUCTIV\n- strictly confidential for internal use only Three Growth Engines｜HHG 未來成⾧的三大引擎 從台灣本業、AI 生產力到亞洲擴張，三條成⾧曲線共同驅動 Revenue、Margin 與 EPS 的⾧期成⾧ INVESTMENT FRAMEWORK｜未來評價 HHG 的三個核心維度 01 TAIWAN CORE BUSINESS Defend & Expand MARKET SHARE ↑ 深化既有品牌、擴大客戶與 品類 SERVICE EXPANSIO\n\n### 風險與不確定性\n- strictly confidential for internal use only AI Productivity｜從 AI 導入走向可量化的生產力提升 真正重要的不是做了多少 AI Projects，而是 AI 是否轉化為更高產值、更低成本與更高營運效率 2026 9M PROOF POINT Revenue / Employee +20%↑ 員工人數未增加，營收成⾧超過兩成 AI PRODUCTIVITY SCORECARD｜未來持續量化追蹤 01 REVENUE/ EMPLOYEE 營收 / 人 ↑ 已開\n\n### Q&A 與管理層口氣\n- 11.69% +0.74 ppt 營收高速成⾧下毛利率提升 HIGH GROWTH + HIGHER GROSS MARGIN → BETTER QUALITY OF GROWTH 營收、毛利與合併稅後淨利同步成⾧；EPS 採基本每股盈餘 --- page 8 --- strictly confidential for internal use only Q3 Financial Highlights｜營收高速成⾧，毛利率提升 2026\n- 10.73% +2.17 ppt 營收高速成⾧下毛利率提升 HIGH GROWTH + HIGHER GROSS MARGIN → BETTER QUALITY OF GROWTH 營收、毛利與合併稅後淨利同步成⾧；EPS 採基本每股盈餘 --- page 9 --- strictly confidential for internal use only 2026 Revenue Momentum｜1–10月營收再創同期新高 2026\n- strictly confidential for internal use only AI Productivity｜從 AI 導入走向可量化的生產力提升 真正重要的不是做了多少 AI Projects，而是 AI 是否轉化為更高產值、更低成本與更高營運效率 2026 9M PROOF POINT Revenue / Employee +20%↑ 員工人數未增加，營收成⾧超過兩成 AI PRODUCTIVITY SCORECARD｜未來持續量化追蹤 01 REVENUE/ EMPLOYEE 營收 / 人 ↑ 已開\n\n### 評分利基點\n- 加分主因：GALAXY CO., LTD.Your BEST eCom Solution Partner TPEX: 2949 --- page 18 --- strictly confidential for internal use only AI IN HHG｜用 AI 全面重塑工作流程 從前台成⾧到後台營運，AI 已導入 HHG 各核心職能，逐步轉化為更高人均產值與營運槓桿 AI × ALL｜八大核心職能全面導入 01 SALES 商機分；11.69% +0.74 ppt 營收高速成⾧下毛利率提升 HIGH GROWTH + HIGHER GROSS MARGIN → BETTER QUALITY OF GROWTH 營收、毛利與合併稅後淨利同步成⾧；EPS 採基本每股盈餘 --- page 8 --- strictly confidential for internal use only Q3 Financial Highlights｜營收高速成⾧，毛利率提升 2026；10.73% +2.17 ppt 營收高速成⾧下毛利率提升 HIGH GROWTH + HIGHER GROSS MARGIN → BETTER QUALITY OF GROWTH 營收、毛利與合併稅後淨利同步成⾧；EPS 採基本每股盈餘 --- page 9 --- strictly confidential for internal use only 2026 Revenue Momentum｜1–10月營收再創同期新高 2026。\n- 扣分或保留：strictly confidential for internal use only AI Productivity｜從 AI 導入走向可量化的生產力提升 真正重要的不是做了多少 AI Projects，而是 AI 是否轉化為更高產值、更低成本與更高營運效率 2026 9M PROOF POINT Revenue / Employee +20%↑ 員工人數未增加，營收成⾧超過兩成 AI PRODUCTIVITY SCORECARD｜未來持續量化追蹤 01 REVENUE/ EMPLOYEE 營收 / 人 ↑ 已開。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "3023",
+          "name": "信邦",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "富邦國際會議中心B2(台北市松山區敦化南路一段108號)",
+          "topic": "對外說明本公司營運狀況",
+          "companyWebsite": "https://www.sinbon.com/tw/business-overview",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/302320261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/302320261209E001.pdf",
+          "mediaUrl": "http://irconference.twse.com.tw/3023_75_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "變局中加速 匯聚成長動能 地緣政治 重塑經貿格局 關稅與政策變動 在地與區域製造 成為布局關鍵 高效能運算 帶動基建升級 算力需求提升 推升半導體設備 資料中心與電力 AI新興應用 需求加速落地 AI應用場域明確 新興應用從驗證 走向量產落地",
+            "年營收 2019 - 2026 17,886 21,798 25,531 30,574 32,762 33,087 31,023 34,023 0 5,000 10,000 15,000 20,000 25,000 30,000 35,000 40,000 2019 2020 2021 2022 2023 2024 2025 2026 至Nov 8.19 % 年複合成長率 NTD Million (至Nov)",
+            "持續擴充 高階製造的產能 歐洲 匈牙利 墨西哥 聖路易士波托西 美國 代頓 中國 北京 江陰 桐城 中山 台灣 苗栗國華 苗栗中華 苗栗中興 2027 Q2投產 取得約5,000坪無塵室，以支援半導體客戶需求 苗栗銅鑼 2029投產 承接半導體設備機櫃與線束產品 台中梧棲 2027 Q3投產 承接半導體設備機櫃與線束產品 苗栗國華 苗栗中華 苗栗中興 2027 Q2投產 支援半導體客戶強勁訂單需求 苗栗銅科 2029投產 承接半導體設備機櫃與線束產品 台中梧棲 2027 Q3投產 承接工業控制相關產品製造 興建自有",
+            "AI前瞻應用 驅動成長 • 半導體設備 • 人形機器人 成長引擎 AI與自動化加速落地 • 精準醫療 • 空中無人載具 高階利基 高齡化與智慧交通 需求成長 • 能源基礎設施 • 充換電基礎設施 規模布建 低碳轉型與城市移動 電動化",
+            "AI人形機器人 進入量產階段 因應訂單需求 增購台中廠 多家歐美客戶 逐步進入量產 高速訊號線束 電源充電管理線束 輕量化零組件設計 因訂單需求強勁 擴增生產空間 預計'27投產 客戶量產機種 逐漸導入 量產規模中 強化機器人 線材壽命",
+            "精準智慧醫療 需求強勁 智慧醫療 穩健成長 精密線纜 技術升級 心臟超音波轉接線 心臟消融電源線 手術機器人線束 因應AI手術機器人 趨勢擴大 精密線束需求增加 因應設備微型化 及高精密度需求 提升線纜技術 關鍵零件 逐步布局"
+          ],
+          "outlookTone": {
+            "label": "正面看好",
+            "score": 100,
+            "basis": "正向訊號 10、保守訊號 1"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：對外說明本公司營運狀況",
+            "[zh PDF] --- page 2 --- Dynamic Convergence 聚流成勢 CHAIRMAN & GROUP CEO 王紹新 Joseph Wang --- page 3 --- 信邦匯聚跨產業深耕的技術實力 在產業匯流中攜手夥伴 共創成長新動能 聚流成勢 Dynamic Convergence 算力與實體世界深度融合 技術與產業邊界持續重組 新的應用場景與價值鏈正在成形 --- page 4 --- 2026的財",
+            "page 4 --- 2026 Financial Performance STEADY PROGRESS CFO Matthew Chang --- page 5 --- REVENUE 2019 – 2026 17,886 21,798 25,531 30,574 32,762 33,087 31,023 34,023 0 5,000 10,000 15,000 20,000 25,000 30,000 35,000 40,000",
+            "永續不只是議題 更是長期成長的基礎 永續 治理 人才 價值鏈 韌性 --- page 29 --- 將營運風險 變成轉型機會 地緣政治衝突 供應鏈斷鏈 極端氣候衝擊 能源危機 勞動力高齡化 科技變革 --- page 30 --- 將營運風險 變成轉型機會 供應鏈議合 供應商永續評級 盡職調查 低碳營運 規劃參與SBTi 擴大再生能源 使用 AI賦能 數據管理結合AI 人才賦能與培育 --- page 31 --- 從承諾 走向管理制度",
+            "Collaborating with industry partners to create new opportunities and drive sustainable growth.",
+            "New application scenarios and value chains are emerging."
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 3023 信邦 深度法說分析\n\n### 一頁結論\n- 展望評價：正面看好（100 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 10、保守訊號 1。\n- 判讀：正向訊號較集中，通常代表公司對需求、訂單或產品組合的能見度較高。仍要確認這些動能是否能轉成營收與毛利。 \n\n### 營運與財務重點\n- [zh PDF] --- page 2 --- Dynamic Convergence 聚流成勢 CHAIRMAN & GROUP CEO 王紹新 Joseph Wang --- page 3 --- 信邦匯聚跨產業深耕的技術實力 在產業匯流中攜手夥伴 共創成長新動能 聚流成勢 Dynamic Convergence 算力與實體世界深度融合 技術與產業邊界持續重組 新的應用場景與價值鏈正在成形 --- page 4 --- 2026的財\n- 永續不只是議題 更是長期成長的基礎 永續 治理 人才 價值鏈 韌性 --- page 29 --- 將營運風險 變成轉型機會 地緣政治衝突 供應鏈斷鏈 極端氣候衝擊 能源危機 勞動力高齡化 科技變革 --- page 30 --- 將營運風險 變成轉型機會 供應鏈議合 供應商永續評級 盡職調查 低碳營運 規劃參與SBTi 擴大再生能源 使用 AI賦能 數據管理結合AI 人才賦能與培育 --- page 31 --- 從承諾 走向管理制度\n- 變局中加速 匯聚成長動能 地緣政治 重塑經貿格局 關稅與政策變動 在地與區域製造 成為布局關鍵 高效能運算 帶動基建升級 算力需求提升 推升半導體設備 資料中心與電力 AI新興應用 需求加速落地 AI應用場域明確 新興應用從驗證 走向量產落地\n- 年營收 2019 - 2026 17,886 21,798 25,531 30,574 32,762 33,087 31,023 34,023 0 5,000 10,000 15,000 20,000 25,000 30,000 35,000 40,000 2019 2020 2021 2022 2023 2024 2025 2026 至Nov 8.19 % 年複合成長率 NTD Million (至Nov)\n- AI前瞻應用 驅動成長 • 半導體設備 • 人形機器人 成長引擎 AI與自動化加速落地 • 精準醫療 • 空中無人載具 高階利基 高齡化與智慧交通 需求成長 • 能源基礎設施 • 充換電基礎設施 規模布建 低碳轉型與城市移動 電動化\n- 精準智慧醫療 需求強勁 智慧醫療 穩健成長 精密線纜 技術升級 心臟超音波轉接線 心臟消融電源線 手術機器人線束 因應AI手術機器人 趨勢擴大 精密線束需求增加 因應設備微型化 及高精密度需求 提升線纜技術 關鍵零件 逐步布局\n\n### 展望與成長利基\n- 變局中加速 匯聚成長動能 地緣政治 重塑經貿格局 關稅與政策變動 在地與區域製造 成為布局關鍵 高效能運算 帶動基建升級 算力需求提升 推升半導體設備 資料中心與電力 AI新興應用 需求加速落地 AI應用場域明確 新興應用從驗證 走向量產落地\n- 年營收 2019 - 2026 17,886 21,798 25,531 30,574 32,762 33,087 31,023 34,023 0 5,000 10,000 15,000 20,000 25,000 30,000 35,000 40,000 2019 2020 2021 2022 2023 2024 2025 2026 至Nov 8.19 % 年複合成長率 NTD Million (至Nov)\n- 持續擴充 高階製造的產能 歐洲 匈牙利 墨西哥 聖路易士波托西 美國 代頓 中國 北京 江陰 桐城 中山 台灣 苗栗國華 苗栗中華 苗栗中興 2027 Q2投產 取得約5,000坪無塵室，以支援半導體客戶需求 苗栗銅鑼 2029投產 承接半導體設備機櫃與線束產品 台中梧棲 2027 Q3投產 承接半導體設備機櫃與線束產品 苗栗國華 苗栗中華 苗栗中興 2027 Q2投產 支援半導體客戶強勁訂單需求 苗栗銅科 2029投產 承接半導體設備機櫃與線束產品 台中梧棲 2027 Q3投產 承接工業控制相關產品製造 興建自有\n- AI前瞻應用 驅動成長 • 半導體設備 • 人形機器人 成長引擎 AI與自動化加速落地 • 精準醫療 • 空中無人載具 高階利基 高齡化與智慧交通 需求成長 • 能源基礎設施 • 充換電基礎設施 規模布建 低碳轉型與城市移動 電動化\n- AI人形機器人 進入量產階段 因應訂單需求 增購台中廠 多家歐美客戶 逐步進入量產 高速訊號線束 電源充電管理線束 輕量化零組件設計 因訂單需求強勁 擴增生產空間 預計'27投產 客戶量產機種 逐漸導入 量產規模中 強化機器人 線材壽命\n- 精準智慧醫療 需求強勁 智慧醫療 穩健成長 精密線纜 技術升級 心臟超音波轉接線 心臟消融電源線 手術機器人線束 因應AI手術機器人 趨勢擴大 精密線束需求增加 因應設備微型化 及高精密度需求 提升線纜技術 關鍵零件 逐步布局\n\n### 產品、客戶與市場位置\n- [zh PDF] --- page 2 --- Dynamic Convergence 聚流成勢 CHAIRMAN & GROUP CEO 王紹新 Joseph Wang --- page 3 --- 信邦匯聚跨產業深耕的技術實力 在產業匯流中攜手夥伴 共創成長新動能 聚流成勢 Dynamic Convergence 算力與實體世界深度融合 技術與產業邊界持續重組 新的應用場景與價值鏈正在成形 --- page 4 --- 2026的財\n- 永續不只是議題 更是長期成長的基礎 永續 治理 人才 價值鏈 韌性 --- page 29 --- 將營運風險 變成轉型機會 地緣政治衝突 供應鏈斷鏈 極端氣候衝擊 能源危機 勞動力高齡化 科技變革 --- page 30 --- 將營運風險 變成轉型機會 供應鏈議合 供應商永續評級 盡職調查 低碳營運 規劃參與SBTi 擴大再生能源 使用 AI賦能 數據管理結合AI 人才賦能與培育 --- page 31 --- 從承諾 走向管理制度\n- Collaborating with industry partners to create new opportunities and drive sustainable growth.\n- New application scenarios and value chains are emerging.\n- 變局中加速 匯聚成長動能 地緣政治 重塑經貿格局 關稅與政策變動 在地與區域製造 成為布局關鍵 高效能運算 帶動基建升級 算力需求提升 推升半導體設備 資料中心與電力 AI新興應用 需求加速落地 AI應用場域明確 新興應用從驗證 走向量產落地\n- 持續擴充 高階製造的產能 歐洲 匈牙利 墨西哥 聖路易士波托西 美國 代頓 中國 北京 江陰 桐城 中山 台灣 苗栗國華 苗栗中華 苗栗中興 2027 Q2投產 取得約5,000坪無塵室，以支援半導體客戶需求 苗栗銅鑼 2029投產 承接半導體設備機櫃與線束產品 台中梧棲 2027 Q3投產 承接半導體設備機櫃與線束產品 苗栗國華 苗栗中華 苗栗中興 2027 Q2投產 支援半導體客戶強勁訂單需求 苗栗銅科 2029投產 承接半導體設備機櫃與線束產品 台中梧棲 2027 Q3投產 承接工業控制相關產品製造 興建自有\n\n### 風險與不確定性\n- 永續不只是議題 更是長期成長的基礎 永續 治理 人才 價值鏈 韌性 --- page 29 --- 將營運風險 變成轉型機會 地緣政治衝突 供應鏈斷鏈 極端氣候衝擊 能源危機 勞動力高齡化 科技變革 --- page 30 --- 將營運風險 變成轉型機會 供應鏈議合 供應商永續評級 盡職調查 低碳營運 規劃參與SBTi 擴大再生能源 使用 AI賦能 數據管理結合AI 人才賦能與培育 --- page 31 --- 從承諾 走向管理制度\n\n### Q&A 與管理層口氣\n- 永續不只是議題 更是長期成長的基礎 永續 治理 人才 價值鏈 韌性 --- page 29 --- 將營運風險 變成轉型機會 地緣政治衝突 供應鏈斷鏈 極端氣候衝擊 能源危機 勞動力高齡化 科技變革 --- page 30 --- 將營運風險 變成轉型機會 供應鏈議合 供應商永續評級 盡職調查 低碳營運 規劃參與SBTi 擴大再生能源 使用 AI賦能 數據管理結合AI 人才賦能與培育 --- page 31 --- 從承諾 走向管理制度\n- 變局中加速 匯聚成長動能 地緣政治 重塑經貿格局 關稅與政策變動 在地與區域製造 成為布局關鍵 高效能運算 帶動基建升級 算力需求提升 推升半導體設備 資料中心與電力 AI新興應用 需求加速落地 AI應用場域明確 新興應用從驗證 走向量產落地\n- 持續擴充 高階製造的產能 歐洲 匈牙利 墨西哥 聖路易士波托西 美國 代頓 中國 北京 江陰 桐城 中山 台灣 苗栗國華 苗栗中華 苗栗中興 2027 Q2投產 取得約5,000坪無塵室，以支援半導體客戶需求 苗栗銅鑼 2029投產 承接半導體設備機櫃與線束產品 台中梧棲 2027 Q3投產 承接半導體設備機櫃與線束產品 苗栗國華 苗栗中華 苗栗中興 2027 Q2投產 支援半導體客戶強勁訂單需求 苗栗銅科 2029投產 承接半導體設備機櫃與線束產品 台中梧棲 2027 Q3投產 承接工業控制相關產品製造 興建自有\n- AI人形機器人 進入量產階段 因應訂單需求 增購台中廠 多家歐美客戶 逐步進入量產 高速訊號線束 電源充電管理線束 輕量化零組件設計 因訂單需求強勁 擴增生產空間 預計'27投產 客戶量產機種 逐漸導入 量產規模中 強化機器人 線材壽命\n\n### 評分利基點\n- 加分主因：[zh PDF] --- page 2 --- Dynamic Convergence 聚流成勢 CHAIRMAN & GROUP CEO 王紹新 Joseph Wang --- page 3 --- 信邦匯聚跨產業深耕的技術實力 在產業匯流中攜手夥伴 共創成長新動能 聚流成勢 Dynamic Convergence 算力與實體世界深度融合 技術與產業邊界持續重組 新的應用場景與價值鏈正在成形 --- page 4 --- 2026的財；永續不只是議題 更是長期成長的基礎 永續 治理 人才 價值鏈 韌性 --- page 29 --- 將營運風險 變成轉型機會 地緣政治衝突 供應鏈斷鏈 極端氣候衝擊 能源危機 勞動力高齡化 科技變革 --- page 30 --- 將營運風險 變成轉型機會 供應鏈議合 供應商永續評級 盡職調查 低碳營運 規劃參與SBTi 擴大再生能源 使用 AI賦能 數據管理結合AI 人才賦能與培育 --- page 31 --- 從承諾 走向管理制度；Collaborating with industry partners to create new opportunities and drive sustainable growth.。\n- 扣分或保留：永續不只是議題 更是長期成長的基礎 永續 治理 人才 價值鏈 韌性 --- page 29 --- 將營運風險 變成轉型機會 地緣政治衝突 供應鏈斷鏈 極端氣候衝擊 能源危機 勞動力高齡化 科技變革 --- page 30 --- 將營運風險 變成轉型機會 供應鏈議合 供應商永續評級 盡職調查 低碳營運 規劃參與SBTi 擴大再生能源 使用 AI賦能 數據管理結合AI 人才賦能與培育 --- page 31 --- 從承諾 走向管理制度。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "3228",
+          "name": "金麗科",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "線上法說會",
+          "topic": "本公司受邀參加永豐金證券所舉辦之線上法說會",
+          "companyWebsite": "https://www.rdc.com.tw/tw/investor/information?investor-tab=investorConference",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/322820261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/322820261209E001.pdf",
+          "mediaUrl": "http://irconference.twse.com.tw/3228_5_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "X86 公司比較 (單位：USD Bn) 公司名稱 過往 平均 年營收 過往 平均 毛利率 2025 年營收 2025 毛利率 2026 年營收 2026 毛利率 過往 市値 2025年 12月 市値 2026年 07月 市値 Intel $70-80 ~60% $53 35% $58 40% $87 $193 $600 AMD $10-20 ~40% $35 50% $48 55~ 56% $200 $380 $900 海光訊息 $2.1 58% $3.3 60~ 62% $48 $77 $122 金麗科 62%"
+          ],
+          "outlookTone": {
+            "label": "中性觀望",
+            "score": 50,
+            "basis": "正向訊號 0、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加永豐金證券所舉辦之線上法說會",
+            "page 5 --- 目前應用生態 x86+Windows ARM+IOS/And roid MIPS RISC-V CPU PC/NB+周邊 - AI PC/NB Mobile+周邊 - AI Mobile - From $60-80 to $150-200 AI 一體機 - 公司、工廠、 醫療、金融、汽 車、公共運輸、 人型機器人…等 CLIENT 基地台+周邊 - PCIE Switch 介面 Server - Data Cent",
+            "起步與爬坡期(2025-2026)： 估算目前出貨 量約 200萬–500萬顆(高附加價值工業與電 信客戶為主)。Grand Ridge (次世代高密度網通核心) 備註： (1) Intel 官方從不單獨揭露 Atom 單一產品線的精確出貨量（多數與低階 Celeron、Pentium 或 Client Computing / NEX 部門合併營收），上述出貨數據是基於 IoT 邊緣市場、PC/Chromebook 市場佔有率以及主要工",
+            "3 --- page 4 --- X86 CPU 市場 【從USD1,000EUSD1,200E(2027)】 AI 訓練 (算力中心Training) CPU：GPU = 1 ： 8 AI 推理 (TrainingInference) CPU：GPU = 1 or 4： 1 Edge 端應用 CPU：GPU = 1 ： 1 *註：1 ： 0 PC,NB,電競 Qty(per year) 2.8E ~ 3E(台) ASP約 U",
+            "Eembedded MKT, administrative PC 2 8/16 cores x86 CPU 12/6nm i3 基本運算4P+0E 120-200 Ryzen3, 4核 60-110 Education laptop, PC, NB, Edge server, 高階工業自動化 i5 主流運算6P+4/8E 200-350 Ryzen5, 6核 170-265 i7 進階運算8P+12E 350-550 Ryzen7, 8",
+            "Jasper Lake (Celeron/Pentium) Snow Ridge (Atom P5900) 7 nm (Intel 4 / 3) Amston Lake (Atom x7000RE 系列) 機器視覺、邊緣 AI 推理、軟體定 義網路（SDN）與 5G 核心網加速 器。"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 3228 金麗科 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（50 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 0、保守訊號 0。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- 起步與爬坡期(2025-2026)： 估算目前出貨 量約 200萬–500萬顆(高附加價值工業與電 信客戶為主)。Grand Ridge (次世代高密度網通核心) 備註： (1) Intel 官方從不單獨揭露 Atom 單一產品線的精確出貨量（多數與低階 Celeron、Pentium 或 Client Computing / NEX 部門合併營收），上述出貨數據是基於 IoT 邊緣市場、PC/Chromebook 市場佔有率以及主要工\n- X86 公司比較 (單位：USD Bn) 公司名稱 過往 平均 年營收 過往 平均 毛利率 2025 年營收 2025 毛利率 2026 年營收 2026 毛利率 過往 市値 2025年 12月 市値 2026年 07月 市値 Intel $70-80 ~60% $53 35% $58 40% $87 $193 $600 AMD $10-20 ~40% $35 50% $48 55~ 56% $200 $380 $900 海光訊息 $2.1 58% $3.3 60~ 62% $48 $77 $122 金麗科 62%\n\n### 展望與成長利基\n- X86 公司比較 (單位：USD Bn) 公司名稱 過往 平均 年營收 過往 平均 毛利率 2025 年營收 2025 毛利率 2026 年營收 2026 毛利率 過往 市値 2025年 12月 市値 2026年 07月 市値 Intel $70-80 ~60% $53 35% $58 40% $87 $193 $600 AMD $10-20 ~40% $35 50% $48 55~ 56% $200 $380 $900 海光訊息 $2.1 58% $3.3 60~ 62% $48 $77 $122 金麗科 62%\n\n### 產品、客戶與市場位置\n- page 5 --- 目前應用生態 x86+Windows ARM+IOS/And roid MIPS RISC-V CPU PC/NB+周邊 - AI PC/NB Mobile+周邊 - AI Mobile - From $60-80 to $150-200 AI 一體機 - 公司、工廠、 醫療、金融、汽 車、公共運輸、 人型機器人…等 CLIENT 基地台+周邊 - PCIE Switch 介面 Server - Data Cent\n- 起步與爬坡期(2025-2026)： 估算目前出貨 量約 200萬–500萬顆(高附加價值工業與電 信客戶為主)。Grand Ridge (次世代高密度網通核心) 備註： (1) Intel 官方從不單獨揭露 Atom 單一產品線的精確出貨量（多數與低階 Celeron、Pentium 或 Client Computing / NEX 部門合併營收），上述出貨數據是基於 IoT 邊緣市場、PC/Chromebook 市場佔有率以及主要工\n- 3 --- page 4 --- X86 CPU 市場 【從USD1,000EUSD1,200E(2027)】 AI 訓練 (算力中心Training) CPU：GPU = 1 ： 8 AI 推理 (TrainingInference) CPU：GPU = 1 or 4： 1 Edge 端應用 CPU：GPU = 1 ： 1 *註：1 ： 0 PC,NB,電競 Qty(per year) 2.8E ~ 3E(台) ASP約 U\n- Eembedded MKT, administrative PC 2 8/16 cores x86 CPU 12/6nm i3 基本運算4P+0E 120-200 Ryzen3, 4核 60-110 Education laptop, PC, NB, Edge server, 高階工業自動化 i5 主流運算6P+4/8E 200-350 Ryzen5, 6核 170-265 i7 進階運算8P+12E 350-550 Ryzen7, 8\n- Jasper Lake (Celeron/Pentium) Snow Ridge (Atom P5900) 7 nm (Intel 4 / 3) Amston Lake (Atom x7000RE 系列) 機器視覺、邊緣 AI 推理、軟體定 義網路（SDN）與 5G 核心網加速 器。\n\n### 風險與不確定性\n- 本次摘要未擷取到明確風險或保守訊號。\n\n### Q&A 與管理層口氣\n- X86 公司比較 (單位：USD Bn) 公司名稱 過往 平均 年營收 過往 平均 毛利率 2025 年營收 2025 毛利率 2026 年營收 2026 毛利率 過往 市値 2025年 12月 市値 2026年 07月 市値 Intel $70-80 ~60% $53 35% $58 40% $87 $193 $600 AMD $10-20 ~40% $35 50% $48 55~ 56% $200 $380 $900 海光訊息 $2.1 58% $3.3 60~ 62% $48 $77 $122 金麗科 62%\n\n### 評分利基點\n- 加分主因：起步與爬坡期(2025-2026)： 估算目前出貨 量約 200萬–500萬顆(高附加價值工業與電 信客戶為主)。Grand Ridge (次世代高密度網通核心) 備註： (1) Intel 官方從不單獨揭露 Atom 單一產品線的精確出貨量（多數與低階 Celeron、Pentium 或 Client Computing / NEX 部門合併營收），上述出貨數據是基於 IoT 邊緣市場、PC/Chromebook 市場佔有率以及主要工；Eembedded MKT, administrative PC 2 8/16 cores x86 CPU 12/6nm i3 基本運算4P+0E 120-200 Ryzen3, 4核 60-110 Education laptop, PC, NB, Edge server, 高階工業自動化 i5 主流運算6P+4/8E 200-350 Ryzen5, 6核 170-265 i7 進階運算8P+12E 350-550 Ryzen7, 8。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "3521",
+          "name": "台鋼建設",
+          "eventType": "法人說明會",
+          "time": "16:00",
+          "location": "台北市內湖區新湖三路291號2樓",
+          "topic": "說明本公司營運概況、財務及業務相關資訊。",
+          "companyWebsite": "",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/352120261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/352120261209E001.pdf",
+          "mediaUrl": "http://irconference.twse.com.tw/3521_4_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "TSG Development Co.,Ltd 公司已於115年5月正式布局北台灣房地產市場，取得新北市土城區永福段70、73、74 地號「朗沐」及55、55-1地號「森格」兩項建案，並積極推展銷售業務。兩案以首購及首次 換屋族群的自住需求為核心，透過與知名品牌建商合作，結合雙方開發及產品規劃經驗，打 造符合年輕族群生活型態、兼顧品質與實用性的住宅產品。 面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌",
+            "TSG Development Co.,Ltd Agenda 1. Company Profile 2. Business Philosophy 3. Income Statements 2024-2026 4. Balance Sheets 2024-2026 5. Development Projects 6. Future Outlook 7. Q&A",
+            "TSG Development Co.,Ltd Future Outlook In May 2026, the Company formally entered the northern Taiwan property market by acquiring two projects in Tucheng, New Taipei City: Langmu, on Lots 70, 73 and 74 of Yongfu Section, and Senge, on Lots 55 and 55-1. Sales a",
+            "TSG Development Co.,Ltd 1. 公司概要 2. 經營理念 3. 最近三年度損益表 4. 最近三年度資產負債表 5. 建案項目 6. 未來展望 7. Q&A 簡介大綱"
+          ],
+          "outlookTone": {
+            "label": "中性偏正面",
+            "score": 65,
+            "basis": "正向訊號 3、保守訊號 1"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：說明本公司營運概況、財務及業務相關資訊。",
+            "展望未來，公司將以具自住需求及區位發展潛力的優質房地產為主要開發方向，著重產 品規劃、工程品質及居住機能，回應市場實際購屋需求。同時，公司將完善交屋及售後服務， 逐步建立自有品牌與客戶信任，並透過資產活化及資源配置，提升資產使用效益。公司將持 續以創新、品質與服務為核心，建立穩健且可持續發展的營運基礎，為員工、股東及社會創 造長期價值。",
+            "page 6 --- TSG Development Co.,Ltd 最近三年度損益表 單位：新台幣仟元 項目 \\ 年度 113年度 114年度 114年 Q1~Q3 115年 Q1~Q3 營業收入 155,897 246,806 235,627 11,560 營業毛利(損) (18,507) 47,090 51,588 (5,393) 毛利率 -12% 19% 22% -47% 營業(損)益 (155,413) (31,344) (1",
+            "面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌握開發與銷售節奏，兼顧營運成長及財務穩健，逐步改善獲利結構與財務體質。",
+            "近期推出 --- page 11 --- TSG Development Co.,Ltd 公司已於115年5月正式布局北台灣房地產市場，取得新北市土城區永福段70、73、74 地號「朗沐」及55、55-1地號「森格」兩項建案，並積極推展銷售業務。兩案以首購及首次 換屋族群的自住需求為核心，透過與知名品牌建商合作，結合雙方開發及產品規劃經驗，打 造符合年輕族群生活型態、兼顧品質與實用性的住宅產品。",
+            "未來展望 --- page 12 --- 感謝各位的聆聽與支持！"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 3521 台鋼建設 深度法說分析\n\n### 一頁結論\n- 展望評價：中性偏正面（65 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 3、保守訊號 1。\n- 判讀：方向偏正面，但管理層仍保留部分彈性，較適合追蹤接單、毛利率與下一季財測是否延續。 \n\n### 營運與財務重點\n- page 6 --- TSG Development Co.,Ltd 最近三年度損益表 單位：新台幣仟元 項目 \\ 年度 113年度 114年度 114年 Q1~Q3 115年 Q1~Q3 營業收入 155,897 246,806 235,627 11,560 營業毛利(損) (18,507) 47,090 51,588 (5,393) 毛利率 -12% 19% 22% -47% 營業(損)益 (155,413) (31,344) (1\n- 面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌握開發與銷售節奏，兼顧營運成長及財務穩健，逐步改善獲利結構與財務體質。\n- TSG Development Co.,Ltd 1. 公司概要 2. 經營理念 3. 最近三年度損益表 4. 最近三年度資產負債表 5. 建案項目 6. 未來展望 7. Q&A 簡介大綱\n\n### 展望與成長利基\n- TSG Development Co.,Ltd 公司已於115年5月正式布局北台灣房地產市場，取得新北市土城區永福段70、73、74 地號「朗沐」及55、55-1地號「森格」兩項建案，並積極推展銷售業務。兩案以首購及首次 換屋族群的自住需求為核心，透過與知名品牌建商合作，結合雙方開發及產品規劃經驗，打 造符合年輕族群生活型態、兼顧品質與實用性的住宅產品。 面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌\n- TSG Development Co.,Ltd Agenda 1. Company Profile 2. Business Philosophy 3. Income Statements 2024-2026 4. Balance Sheets 2024-2026 5. Development Projects 6. Future Outlook 7. Q&A\n- TSG Development Co.,Ltd Future Outlook In May 2026, the Company formally entered the northern Taiwan property market by acquiring two projects in Tucheng, New Taipei City: Langmu, on Lots 70, 73 and 74 of Yongfu Section, and Senge, on Lots 55 and 55-1. Sales a\n- TSG Development Co.,Ltd 1. 公司概要 2. 經營理念 3. 最近三年度損益表 4. 最近三年度資產負債表 5. 建案項目 6. 未來展望 7. Q&A 簡介大綱\n\n### 產品、客戶與市場位置\n- 展望未來，公司將以具自住需求及區位發展潛力的優質房地產為主要開發方向，著重產 品規劃、工程品質及居住機能，回應市場實際購屋需求。同時，公司將完善交屋及售後服務， 逐步建立自有品牌與客戶信任，並透過資產活化及資源配置，提升資產使用效益。公司將持 續以創新、品質與服務為核心，建立穩健且可持續發展的營運基礎，為員工、股東及社會創 造長期價值。\n- 面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌握開發與銷售節奏，兼顧營運成長及財務穩健，逐步改善獲利結構與財務體質。\n- 近期推出 --- page 11 --- TSG Development Co.,Ltd 公司已於115年5月正式布局北台灣房地產市場，取得新北市土城區永福段70、73、74 地號「朗沐」及55、55-1地號「森格」兩項建案，並積極推展銷售業務。兩案以首購及首次 換屋族群的自住需求為核心，透過與知名品牌建商合作，結合雙方開發及產品規劃經驗，打 造符合年輕族群生活型態、兼顧品質與實用性的住宅產品。\n- TSG Development Co.,Ltd 公司已於115年5月正式布局北台灣房地產市場，取得新北市土城區永福段70、73、74 地號「朗沐」及55、55-1地號「森格」兩項建案，並積極推展銷售業務。兩案以首購及首次 換屋族群的自住需求為核心，透過與知名品牌建商合作，結合雙方開發及產品規劃經驗，打 造符合年輕族群生活型態、兼顧品質與實用性的住宅產品。 面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌\n- TSG Development Co.,Ltd Future Outlook In May 2026, the Company formally entered the northern Taiwan property market by acquiring two projects in Tucheng, New Taipei City: Langmu, on Lots 70, 73 and 74 of Yongfu Section, and Senge, on Lots 55 and 55-1. Sales a\n\n### 風險與不確定性\n- 面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌握開發與銷售節奏，兼顧營運成長及財務穩健，逐步改善獲利結構與財務體質。\n- TSG Development Co.,Ltd 公司已於115年5月正式布局北台灣房地產市場，取得新北市土城區永福段70、73、74 地號「朗沐」及55、55-1地號「森格」兩項建案，並積極推展銷售業務。兩案以首購及首次 換屋族群的自住需求為核心，透過與知名品牌建商合作，結合雙方開發及產品規劃經驗，打 造符合年輕族群生活型態、兼顧品質與實用性的住宅產品。 面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌\n\n### Q&A 與管理層口氣\n- page 6 --- TSG Development Co.,Ltd 最近三年度損益表 單位：新台幣仟元 項目 \\ 年度 113年度 114年度 114年 Q1~Q3 115年 Q1~Q3 營業收入 155,897 246,806 235,627 11,560 營業毛利(損) (18,507) 47,090 51,588 (5,393) 毛利率 -12% 19% 22% -47% 營業(損)益 (155,413) (31,344) (1\n- 面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌握開發與銷售節奏，兼顧營運成長及財務穩健，逐步改善獲利結構與財務體質。\n- TSG Development Co.,Ltd 公司已於115年5月正式布局北台灣房地產市場，取得新北市土城區永福段70、73、74 地號「朗沐」及55、55-1地號「森格」兩項建案，並積極推展銷售業務。兩案以首購及首次 換屋族群的自住需求為核心，透過與知名品牌建商合作，結合雙方開發及產品規劃經驗，打 造符合年輕族群生活型態、兼顧品質與實用性的住宅產品。 面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌\n- TSG Development Co.,Ltd Agenda 1. Company Profile 2. Business Philosophy 3. Income Statements 2024-2026 4. Balance Sheets 2024-2026 5. Development Projects 6. Future Outlook 7. Q&A\n- TSG Development Co.,Ltd 1. 公司概要 2. 經營理念 3. 最近三年度損益表 4. 最近三年度資產負債表 5. 建案項目 6. 未來展望 7. Q&A 簡介大綱\n\n### 評分利基點\n- 加分主因：展望未來，公司將以具自住需求及區位發展潛力的優質房地產為主要開發方向，著重產 品規劃、工程品質及居住機能，回應市場實際購屋需求。同時，公司將完善交屋及售後服務， 逐步建立自有品牌與客戶信任，並透過資產活化及資源配置，提升資產使用效益。公司將持 續以創新、品質與服務為核心，建立穩健且可持續發展的營運基礎，為員工、股東及社會創 造長期價值。；面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌握開發與銷售節奏，兼顧營運成長及財務穩健，逐步改善獲利結構與財務體質。；近期推出 --- page 11 --- TSG Development Co.,Ltd 公司已於115年5月正式布局北台灣房地產市場，取得新北市土城區永福段70、73、74 地號「朗沐」及55、55-1地號「森格」兩項建案，並積極推展銷售業務。兩案以首購及首次 換屋族群的自住需求為核心，透過與知名品牌建商合作，結合雙方開發及產品規劃經驗，打 造符合年輕族群生活型態、兼顧品質與實用性的住宅產品。。\n- 扣分或保留：面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌握開發與銷售節奏，兼顧營運成長及財務穩健，逐步改善獲利結構與財務體質。；TSG Development Co.,Ltd 公司已於115年5月正式布局北台灣房地產市場，取得新北市土城區永福段70、73、74 地號「朗沐」及55、55-1地號「森格」兩項建案，並積極推展銷售業務。兩案以首購及首次 換屋族群的自住需求為核心，透過與知名品牌建商合作，結合雙方開發及產品規劃經驗，打 造符合年輕族群生活型態、兼顧品質與實用性的住宅產品。 面對產業環境變化與市場挑戰，公司將持續落實轉型策略，以房地產開發為營運主軸， 強化專案管理、成本控管及資金調度，提升營運效率。隨著各建案依計畫推進，公司將審慎 掌。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "3632",
+          "name": "研勤",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "線上法人說明會",
+          "topic": "本公司受邀參加富邦證券舉辦之線上法人說明會,說明本公司營運概況",
+          "companyWebsite": "",
+          "chinesePdf": "",
+          "englishPdf": "",
+          "mediaUrl": "http://irconference.twse.com.tw/3632_4_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "未從簡報或轉錄稿擷取到明確展望段落。"
+          ],
+          "outlookTone": {
+            "label": "中性觀望",
+            "score": 50,
+            "basis": "正向訊號 0、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加富邦證券舉辦之線上法人說明會,說明本公司營運概況",
+            "缺少可摘要的簡報文字或轉錄稿。"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 3632 研勤 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（50 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 0、保守訊號 0。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- 未使用 LLM 摘要，以下為程式抽取的初步重點。\n- MOPS 擇要訊息：本公司受邀參加富邦證券舉辦之線上法人說明會,說明本公司營運概況\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### 展望與成長利基\n- 未從簡報或轉錄稿擷取到明確展望段落。\n\n### 產品、客戶與市場位置\n- 尚未擷取到足夠的產品或市場資訊。\n\n### 風險與不確定性\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 扣分或保留：缺少可摘要的簡報文字或轉錄稿。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "4153",
+          "name": "鈺緯",
+          "eventType": "法人說明會",
+          "time": "15:00",
+          "location": "線上會議",
+          "topic": "本公司受邀參加福邦證券舉辦之線上法人說明會,說明公司之營 運概況。",
+          "companyWebsite": "https://www.diva.com.tw/zh-tw/investor/earnings-call/earnings-call/",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/415320261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/415320261209E001.pdf",
+          "mediaUrl": "https://www.diva.com.tw/zh-tw/investor/earnings-call/earnings-call/",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "2026 EXECUTION REVIEW 8月法說會提出之展望，逐項對照12月最新進度 項目 8月法說會提出 12月執行成果 狀態 新品量產 27吋 OLED 超音波顯示器量產出貨 已量產出貨，2027年進入出貨放量階段 達成 大尺寸成⾧ 大尺寸顯示器出貨量較去年成⾧ 100% 2026年出貨量成⾧ 100%；搭載本公司55/65吋手術顯 示器之客戶系統取得美國FDA核准 達成 次世代超音波 客戶下一代超音波顯示器密切合作，爭取 接案 外型已定案，規劃2027年1月開模、5月試產 進入開模 全年營收 全年營收預計",
+            "專注於提供高品質的精密顯示器，滿足全球OEM及ODM客戶嚴格的產品需求 成立年份 台灣上櫃年份（代號4153） 資本額（新台幣） 員工人數 2026年前三季營收 YoY +12% USD 22.6M 2025年全年營收 NT$ 8.69 億（USD 27.9M） 全球佈局 製造基地 台灣 銷售服務 全球 3個據點 研發據點 台灣 地區別營收分布（2026年為1-9月） 38% 36% 46% 46% 45% 34% 12% 16% 16% 4% 3% 4% 2024 2025 2026 歐洲 美洲 其他 台灣",
+            "第三季營收年增26%，毛利率回升至31%，營業淨利季增18% 單位：新台幣百萬元 QoQ 2026年第二季 YoY 2025年第三季 2026年第三季 項目 g% 金額 % 金額 g% 金額 % 金額 % 金額 1% 3 100% 245 26% 51 100% 197 100% 248 銷貨淨額 3 (173) (25) (145) (170) 營業成本 8% 6 29% 72 51% 26 26% 52 31% 78 營業毛利 (0) -16% (41) 3 -22% (43) -16% (41) 營業費用 1",
+            "2026 EXECUTION REVIEW Outlook items presented at the August conference, tracked against December progress Item August Outlook December Progress Status New Product Ramp Mass production and shipment of the 27\" OLED ultrasound display In mass production and shipp"
+          ],
+          "outlookTone": {
+            "label": "正面看好",
+            "score": 71,
+            "basis": "正向訊號 3、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加福邦證券舉辦之線上法人說明會,說明公司之營 運概況。",
+            "[zh PDF] --- page 5 --- Michael Mai --- page 6 --- 專注於提供高品質的精密顯示器，滿足全球OEM及ODM客戶嚴格的產品需求 成立年份 台灣上櫃年份（代號4153） 資本額（新台幣） 員工人數 2026年前三季營收 YoY +12% USD 22.6M 2025年全年營收 NT$ 8.69 億（USD 27.9M） 全球佈局 製造基地 台灣 銷售服務 全球 3個據點 研發據點 台灣 地區別",
+            "page 10 --- 前三季營收年增12%、營業淨利年增38%，EPS 1.45元（去年同期1.04元） 單位：新台幣百萬元 YoY 2025年 前三季 2026年 前三季 項目 g% 金額 % 金額 % 金額 12% 77 100% 639 100% 716 銷貨淨額 (56) (448) (504) 營業成本 11% 21 30% 191 30% 212 營業毛利 6 -19% (122) -16% (116) 營業費用 38%",
+            "page 13 --- 手術用產品營收占比由3%提升至21%，產品組合持續優化 3% 13% 21% 78% 75% 66% 17% 10% 11% 2024 2025 2026（1-9月） 手術用 診斷用 工業用 其他 手術用占比（2026年1-9月） 較2025年 +8個百分點 2024‒2026：3% → 13% → 21% · 醫療用合計占比 87% · 大尺寸出貨量年增100% --- page 14 --- 一線大廠客戶營收",
+            "page 11 --- 前三季營收7.16億元、年增12%；營業淨利0.96億元、年增38% 單位：新台幣百萬元 639 639 716 2024 2025 2026 營業收入（前三季） 81 70 96 2024 2025 2026 營業淨利（前三季） YoY +12% 2026前三季較2025同期 YoY +38% 營業利益率 12.7% → 10.9% → 13.4% --- page 12 --- 權益比73%、負債比27%，財",
+            "04 深化 AI 策略聯盟 27吋 4K AI-Ready 邊緣運算 顯示器與夥伴共同開發，已於 台灣醫療科技展公開展出；現 金部位穩健，持續尋找適合投 資夥伴。"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 4153 鈺緯 深度法說分析\n\n### 一頁結論\n- 展望評價：正面看好（71 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 3、保守訊號 0。\n- 判讀：正向訊號較集中，通常代表公司對需求、訂單或產品組合的能見度較高。仍要確認這些動能是否能轉成營收與毛利。 \n\n### 營運與財務重點\n- [zh PDF] --- page 5 --- Michael Mai --- page 6 --- 專注於提供高品質的精密顯示器，滿足全球OEM及ODM客戶嚴格的產品需求 成立年份 台灣上櫃年份（代號4153） 資本額（新台幣） 員工人數 2026年前三季營收 YoY +12% USD 22.6M 2025年全年營收 NT$ 8.69 億（USD 27.9M） 全球佈局 製造基地 台灣 銷售服務 全球 3個據點 研發據點 台灣 地區別\n- page 10 --- 前三季營收年增12%、營業淨利年增38%，EPS 1.45元（去年同期1.04元） 單位：新台幣百萬元 YoY 2025年 前三季 2026年 前三季 項目 g% 金額 % 金額 % 金額 12% 77 100% 639 100% 716 銷貨淨額 (56) (448) (504) 營業成本 11% 21 30% 191 30% 212 營業毛利 6 -19% (122) -16% (116) 營業費用 38%\n- page 13 --- 手術用產品營收占比由3%提升至21%，產品組合持續優化 3% 13% 21% 78% 75% 66% 17% 10% 11% 2024 2025 2026（1-9月） 手術用 診斷用 工業用 其他 手術用占比（2026年1-9月） 較2025年 +8個百分點 2024‒2026：3% → 13% → 21% · 醫療用合計占比 87% · 大尺寸出貨量年增100% --- page 14 --- 一線大廠客戶營收\n- page 11 --- 前三季營收7.16億元、年增12%；營業淨利0.96億元、年增38% 單位：新台幣百萬元 639 639 716 2024 2025 2026 營業收入（前三季） 81 70 96 2024 2025 2026 營業淨利（前三季） YoY +12% 2026前三季較2025同期 YoY +38% 營業利益率 12.7% → 10.9% → 13.4% --- page 12 --- 權益比73%、負債比27%，財\n- 2026 EXECUTION REVIEW 8月法說會提出之展望，逐項對照12月最新進度 項目 8月法說會提出 12月執行成果 狀態 新品量產 27吋 OLED 超音波顯示器量產出貨 已量產出貨，2027年進入出貨放量階段 達成 大尺寸成⾧ 大尺寸顯示器出貨量較去年成⾧ 100% 2026年出貨量成⾧ 100%；搭載本公司55/65吋手術顯 示器之客戶系統取得美國FDA核准 達成 次世代超音波 客戶下一代超音波顯示器密切合作，爭取 接案 外型已定案，規劃2027年1月開模、5月試產 進入開模 全年營收 全年營收預計\n- 專注於提供高品質的精密顯示器，滿足全球OEM及ODM客戶嚴格的產品需求 成立年份 台灣上櫃年份（代號4153） 資本額（新台幣） 員工人數 2026年前三季營收 YoY +12% USD 22.6M 2025年全年營收 NT$ 8.69 億（USD 27.9M） 全球佈局 製造基地 台灣 銷售服務 全球 3個據點 研發據點 台灣 地區別營收分布（2026年為1-9月） 38% 36% 46% 46% 45% 34% 12% 16% 16% 4% 3% 4% 2024 2025 2026 歐洲 美洲 其他 台灣\n\n### 展望與成長利基\n- 2026 EXECUTION REVIEW 8月法說會提出之展望，逐項對照12月最新進度 項目 8月法說會提出 12月執行成果 狀態 新品量產 27吋 OLED 超音波顯示器量產出貨 已量產出貨，2027年進入出貨放量階段 達成 大尺寸成⾧ 大尺寸顯示器出貨量較去年成⾧ 100% 2026年出貨量成⾧ 100%；搭載本公司55/65吋手術顯 示器之客戶系統取得美國FDA核准 達成 次世代超音波 客戶下一代超音波顯示器密切合作，爭取 接案 外型已定案，規劃2027年1月開模、5月試產 進入開模 全年營收 全年營收預計\n- 專注於提供高品質的精密顯示器，滿足全球OEM及ODM客戶嚴格的產品需求 成立年份 台灣上櫃年份（代號4153） 資本額（新台幣） 員工人數 2026年前三季營收 YoY +12% USD 22.6M 2025年全年營收 NT$ 8.69 億（USD 27.9M） 全球佈局 製造基地 台灣 銷售服務 全球 3個據點 研發據點 台灣 地區別營收分布（2026年為1-9月） 38% 36% 46% 46% 45% 34% 12% 16% 16% 4% 3% 4% 2024 2025 2026 歐洲 美洲 其他 台灣\n- 第三季營收年增26%，毛利率回升至31%，營業淨利季增18% 單位：新台幣百萬元 QoQ 2026年第二季 YoY 2025年第三季 2026年第三季 項目 g% 金額 % 金額 g% 金額 % 金額 % 金額 1% 3 100% 245 26% 51 100% 197 100% 248 銷貨淨額 3 (173) (25) (145) (170) 營業成本 8% 6 29% 72 51% 26 26% 52 31% 78 營業毛利 (0) -16% (41) 3 -22% (43) -16% (41) 營業費用 1\n- 2026 EXECUTION REVIEW Outlook items presented at the August conference, tracked against December progress Item August Outlook December Progress Status New Product Ramp Mass production and shipment of the 27\" OLED ultrasound display In mass production and shipp\n\n### 產品、客戶與市場位置\n- [zh PDF] --- page 5 --- Michael Mai --- page 6 --- 專注於提供高品質的精密顯示器，滿足全球OEM及ODM客戶嚴格的產品需求 成立年份 台灣上櫃年份（代號4153） 資本額（新台幣） 員工人數 2026年前三季營收 YoY +12% USD 22.6M 2025年全年營收 NT$ 8.69 億（USD 27.9M） 全球佈局 製造基地 台灣 銷售服務 全球 3個據點 研發據點 台灣 地區別\n- page 13 --- 手術用產品營收占比由3%提升至21%，產品組合持續優化 3% 13% 21% 78% 75% 66% 17% 10% 11% 2024 2025 2026（1-9月） 手術用 診斷用 工業用 其他 手術用占比（2026年1-9月） 較2025年 +8個百分點 2024‒2026：3% → 13% → 21% · 醫療用合計占比 87% · 大尺寸出貨量年增100% --- page 14 --- 一線大廠客戶營收\n- 04 深化 AI 策略聯盟 27吋 4K AI-Ready 邊緣運算 顯示器與夥伴共同開發，已於 台灣醫療科技展公開展出；現 金部位穩健，持續尋找適合投 資夥伴。\n- 2026 EXECUTION REVIEW 8月法說會提出之展望，逐項對照12月最新進度 項目 8月法說會提出 12月執行成果 狀態 新品量產 27吋 OLED 超音波顯示器量產出貨 已量產出貨，2027年進入出貨放量階段 達成 大尺寸成⾧ 大尺寸顯示器出貨量較去年成⾧ 100% 2026年出貨量成⾧ 100%；搭載本公司55/65吋手術顯 示器之客戶系統取得美國FDA核准 達成 次世代超音波 客戶下一代超音波顯示器密切合作，爭取 接案 外型已定案，規劃2027年1月開模、5月試產 進入開模 全年營收 全年營收預計\n- 專注於提供高品質的精密顯示器，滿足全球OEM及ODM客戶嚴格的產品需求 成立年份 台灣上櫃年份（代號4153） 資本額（新台幣） 員工人數 2026年前三季營收 YoY +12% USD 22.6M 2025年全年營收 NT$ 8.69 億（USD 27.9M） 全球佈局 製造基地 台灣 銷售服務 全球 3個據點 研發據點 台灣 地區別營收分布（2026年為1-9月） 38% 36% 46% 46% 45% 34% 12% 16% 16% 4% 3% 4% 2024 2025 2026 歐洲 美洲 其他 台灣\n- 2026 EXECUTION REVIEW Outlook items presented at the August conference, tracked against December progress Item August Outlook December Progress Status New Product Ramp Mass production and shipment of the 27\" OLED ultrasound display In mass production and shipp\n\n### 風險與不確定性\n- page 10 --- 前三季營收年增12%、營業淨利年增38%，EPS 1.45元（去年同期1.04元） 單位：新台幣百萬元 YoY 2025年 前三季 2026年 前三季 項目 g% 金額 % 金額 % 金額 12% 77 100% 639 100% 716 銷貨淨額 (56) (448) (504) 營業成本 11% 21 30% 191 30% 212 營業毛利 6 -19% (122) -16% (116) 營業費用 38%\n- 第三季營收年增26%，毛利率回升至31%，營業淨利季增18% 單位：新台幣百萬元 QoQ 2026年第二季 YoY 2025年第三季 2026年第三季 項目 g% 金額 % 金額 g% 金額 % 金額 % 金額 1% 3 100% 245 26% 51 100% 197 100% 248 銷貨淨額 3 (173) (25) (145) (170) 營業成本 8% 6 29% 72 51% 26 26% 52 31% 78 營業毛利 (0) -16% (41) 3 -22% (43) -16% (41) 營業費用 1\n\n### Q&A 與管理層口氣\n- page 10 --- 前三季營收年增12%、營業淨利年增38%，EPS 1.45元（去年同期1.04元） 單位：新台幣百萬元 YoY 2025年 前三季 2026年 前三季 項目 g% 金額 % 金額 % 金額 12% 77 100% 639 100% 716 銷貨淨額 (56) (448) (504) 營業成本 11% 21 30% 191 30% 212 營業毛利 6 -19% (122) -16% (116) 營業費用 38%\n- 第三季營收年增26%，毛利率回升至31%，營業淨利季增18% 單位：新台幣百萬元 QoQ 2026年第二季 YoY 2025年第三季 2026年第三季 項目 g% 金額 % 金額 g% 金額 % 金額 % 金額 1% 3 100% 245 26% 51 100% 197 100% 248 銷貨淨額 3 (173) (25) (145) (170) 營業成本 8% 6 29% 72 51% 26 26% 52 31% 78 營業毛利 (0) -16% (41) 3 -22% (43) -16% (41) 營業費用 1\n\n### 評分利基點\n- 加分主因：[zh PDF] --- page 5 --- Michael Mai --- page 6 --- 專注於提供高品質的精密顯示器，滿足全球OEM及ODM客戶嚴格的產品需求 成立年份 台灣上櫃年份（代號4153） 資本額（新台幣） 員工人數 2026年前三季營收 YoY +12% USD 22.6M 2025年全年營收 NT$ 8.69 億（USD 27.9M） 全球佈局 製造基地 台灣 銷售服務 全球 3個據點 研發據點 台灣 地區別；page 13 --- 手術用產品營收占比由3%提升至21%，產品組合持續優化 3% 13% 21% 78% 75% 66% 17% 10% 11% 2024 2025 2026（1-9月） 手術用 診斷用 工業用 其他 手術用占比（2026年1-9月） 較2025年 +8個百分點 2024‒2026：3% → 13% → 21% · 醫療用合計占比 87% · 大尺寸出貨量年增100% --- page 14 --- 一線大廠客戶營收；2026 EXECUTION REVIEW 8月法說會提出之展望，逐項對照12月最新進度 項目 8月法說會提出 12月執行成果 狀態 新品量產 27吋 OLED 超音波顯示器量產出貨 已量產出貨，2027年進入出貨放量階段 達成 大尺寸成⾧ 大尺寸顯示器出貨量較去年成⾧ 100% 2026年出貨量成⾧ 100%；搭載本公司55/65吋手術顯 示器之客戶系統取得美國FDA核准 達成 次世代超音波 客戶下一代超音波顯示器密切合作，爭取 接案 外型已定案，規劃2027年1月開模、5月試產 進入開模 全年營收 全年營收預計。\n- 扣分或保留：page 10 --- 前三季營收年增12%、營業淨利年增38%，EPS 1.45元（去年同期1.04元） 單位：新台幣百萬元 YoY 2025年 前三季 2026年 前三季 項目 g% 金額 % 金額 % 金額 12% 77 100% 639 100% 716 銷貨淨額 (56) (448) (504) 營業成本 11% 21 30% 191 30% 212 營業毛利 6 -19% (122) -16% (116) 營業費用 38%；第三季營收年增26%，毛利率回升至31%，營業淨利季增18% 單位：新台幣百萬元 QoQ 2026年第二季 YoY 2025年第三季 2026年第三季 項目 g% 金額 % 金額 g% 金額 % 金額 % 金額 1% 3 100% 245 26% 51 100% 197 100% 248 銷貨淨額 3 (173) (25) (145) (170) 營業成本 8% 6 29% 72 51% 26 26% 52 31% 78 營業毛利 (0) -16% (41) 3 -22% (43) -16% (41) 營業費用 1。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "4433",
+          "name": "興采",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "線上法人說明會",
+          "topic": "本公司受邀參加凱基證券舉辦之線上法人說明會,說明公司營運狀況及未來展望。",
+          "companyWebsite": "https://www.singtex.com/zh/shareholder-service/",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/443320261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/443320261209E001.pdf",
+          "mediaUrl": "http://irconference.twse.com.tw/4433_12_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "營運 成果、財務狀況與業務發展等內容。 • 本公司並未發佈財務預測，但本簡報所作有關本公司財務上、業務上、Q&A之說 明，若涉及本公司對未來公司經營與產業發展上之見解，可能與未來實際結果存 有差異。造成此差異之原因可能包括市場需求變化、價格波動、競爭行為、國 際經濟狀況、匯率波動、上下游供應鏈等其他各種本公司所不能掌握之風險因 素。 • 本簡報中對未來的展望，反應本公司截至目前對未來的看法。對於這些看法未來若有 任何改變或調整時，本公司並不負責隨時提醒或更新。 P1",
+            "‹#› 營運發展 智慧製造與產能配置優化 集團於桃園觀音投資建置高端精密染整廠，導入MES系統、AI配 方建模及自動化搬運系統，強化機能性布料的自主開發及垂直整 合能力。 因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。  製造效益提升： 強化生產品質、製程效率及成本管理。  多元訂單拓展： 以自主開發為核心，拓展代工業務，提升產能 利用率。 P07",
+            "多功能雷射裁切 營運發展 1. 智慧製造與快反效率 導入多功能雷射切割及少人化流程，提升樣衣及成衣交付效率。 2. 多元應用與產能整合 整合既有產線及快反中心資源，支援企業團服、專業工裝、戰鬥 背心及防護個裝等多元產品需求。 3. 核心材料與夥伴協作 運用自主研發的核心機能布料，結合合作夥伴專業技術，支援特 殊防護產品開發及標案需求。 智慧製造 X 防護產品X 核心材料 快速反應製造與多元防護產品應用 跨界防護 技術變現 從戶外高機能材料延伸至企業團服與專業防護市場 從戶外機能 → 多元防護與團服領域 技術升級 建",
+            "營運績效-合併損益表 P18 單位：新台幣仟元 2026年第三季 2025年第三季 增減 2026年1-9月 2025年1-9月 增減 營業收入 627,826 873,189 -28% 1,739,442 2,338,287 -26% 營業毛利 56,200 199,443 -72% 194,191 479,483 -59% 營業費用 (145,327) (153,050) -5% (420,752) (438,400) -4% 營業利益(損失) (89,127) 46,393 -292% (226,561) 4",
+            "因應市場需求及營運規模變化，集團持續推動營運精實與資源整合，改善成本結 構及營運效益。  組織與人力精實 優化組織架構、整合資源及合理配置人力，提升組織運作效率。  核心業務與訂單拓展 深化機能性布料自主開發及差異化產品，拓展多元訂單來源，優化訂單結構。  產能配置與製造效率 依訂單需求調整設備及產能配置，強化品質、良率及製造成本管理。  成本費用與資金控管 強化存貨管理、降低營業費用、審慎控管資本支出及營運資金需求。 營運精實・成本優化・改善本業獲利能力 P25 營運調整"
+          ],
+          "outlookTone": {
+            "label": "正面看好",
+            "score": 72,
+            "basis": "正向訊號 4、保守訊號 1"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加凱基證券舉辦之線上法人說明會,說明公司營運狀況及未來展望。",
+            "推薦應用：輕量戶外防水外套、登山夾克、機能長褲 P15 --- page 17 --- ‹#› 專利與永續產品專利與永續產品 SINGTEX® RePUra™ 紡織循環機能防水透濕布料 S3W-2456C0 榮獲2027台灣精品獎 推薦應用：高階戶外防水外套、永續機能服飾 產品型號: RePUra™ S3W-2456C0 TRANZEND 全境溫控風雨衣3.0 榮獲2026德國紅點設計概念獎 與 2027年台灣精品獎 推薦應用： 極地與",
+            "P05 --- page 7 --- MISSION 二.營運發展 P06 --- page 8 --- ‹#› 營運發展 智慧製造與產能配置優化 集團於桃園觀音投資建置高端精密染整廠，導入MES系統、AI配 方建模及自動化搬運系統，強化機能性布料的自主開發及垂直整 合能力。",
+            "因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。",
+            "多元應用與產能整合 整合既有產線及快反中心資源，支援企業團服、專業工裝、戰鬥 背心及防護個裝等多元產品需求。",
+            "智慧製造 X 防護產品X 核心材料 快速反應製造與多元防護產品應用 跨界防護 技術變現 從戶外高機能材料延伸至企業團服與專業防護市場 從戶外機能 → 多元防護與團服領域 技術升級 建置 一站式快反創新中心 整合設計、打樣、測試與少量快速生產能力， 快速支援企業團服與公共安全緊急需求 快反 中心 需求評估 測試驗證 快速生產 交付支援 設計打樣 P10 --- page 12 --- MISSION 三.專利與永續產品 P11 --- p"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 4433 興采 深度法說分析\n\n### 一頁結論\n- 展望評價：正面看好（72 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 4、保守訊號 1。\n- 判讀：正向訊號較集中，通常代表公司對需求、訂單或產品組合的能見度較高。仍要確認這些動能是否能轉成營收與毛利。 \n\n### 營運與財務重點\n- 營運績效-合併損益表 P18 單位：新台幣仟元 2026年第三季 2025年第三季 增減 2026年1-9月 2025年1-9月 增減 營業收入 627,826 873,189 -28% 1,739,442 2,338,287 -26% 營業毛利 56,200 199,443 -72% 194,191 479,483 -59% 營業費用 (145,327) (153,050) -5% (420,752) (438,400) -4% 營業利益(損失) (89,127) 46,393 -292% (226,561) 4\n- 因應市場需求及營運規模變化，集團持續推動營運精實與資源整合，改善成本結 構及營運效益。  組織與人力精實 優化組織架構、整合資源及合理配置人力，提升組織運作效率。  核心業務與訂單拓展 深化機能性布料自主開發及差異化產品，拓展多元訂單來源，優化訂單結構。  產能配置與製造效率 依訂單需求調整設備及產能配置，強化品質、良率及製造成本管理。  成本費用與資金控管 強化存貨管理、降低營業費用、審慎控管資本支出及營運資金需求。 營運精實・成本優化・改善本業獲利能力 P25 營運調整\n\n### 展望與成長利基\n- 營運 成果、財務狀況與業務發展等內容。 • 本公司並未發佈財務預測，但本簡報所作有關本公司財務上、業務上、Q&A之說 明，若涉及本公司對未來公司經營與產業發展上之見解，可能與未來實際結果存 有差異。造成此差異之原因可能包括市場需求變化、價格波動、競爭行為、國 際經濟狀況、匯率波動、上下游供應鏈等其他各種本公司所不能掌握之風險因 素。 • 本簡報中對未來的展望，反應本公司截至目前對未來的看法。對於這些看法未來若有 任何改變或調整時，本公司並不負責隨時提醒或更新。 P1\n- ‹#› 營運發展 智慧製造與產能配置優化 集團於桃園觀音投資建置高端精密染整廠，導入MES系統、AI配 方建模及自動化搬運系統，強化機能性布料的自主開發及垂直整 合能力。 因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。  製造效益提升： 強化生產品質、製程效率及成本管理。  多元訂單拓展： 以自主開發為核心，拓展代工業務，提升產能 利用率。 P07\n- 多功能雷射裁切 營運發展 1. 智慧製造與快反效率 導入多功能雷射切割及少人化流程，提升樣衣及成衣交付效率。 2. 多元應用與產能整合 整合既有產線及快反中心資源，支援企業團服、專業工裝、戰鬥 背心及防護個裝等多元產品需求。 3. 核心材料與夥伴協作 運用自主研發的核心機能布料，結合合作夥伴專業技術，支援特 殊防護產品開發及標案需求。 智慧製造 X 防護產品X 核心材料 快速反應製造與多元防護產品應用 跨界防護 技術變現 從戶外高機能材料延伸至企業團服與專業防護市場 從戶外機能 → 多元防護與團服領域 技術升級 建\n- 營運績效-合併損益表 P18 單位：新台幣仟元 2026年第三季 2025年第三季 增減 2026年1-9月 2025年1-9月 增減 營業收入 627,826 873,189 -28% 1,739,442 2,338,287 -26% 營業毛利 56,200 199,443 -72% 194,191 479,483 -59% 營業費用 (145,327) (153,050) -5% (420,752) (438,400) -4% 營業利益(損失) (89,127) 46,393 -292% (226,561) 4\n- 因應市場需求及營運規模變化，集團持續推動營運精實與資源整合，改善成本結 構及營運效益。  組織與人力精實 優化組織架構、整合資源及合理配置人力，提升組織運作效率。  核心業務與訂單拓展 深化機能性布料自主開發及差異化產品，拓展多元訂單來源，優化訂單結構。  產能配置與製造效率 依訂單需求調整設備及產能配置，強化品質、良率及製造成本管理。  成本費用與資金控管 強化存貨管理、降低營業費用、審慎控管資本支出及營運資金需求。 營運精實・成本優化・改善本業獲利能力 P25 營運調整\n\n### 產品、客戶與市場位置\n- 推薦應用：輕量戶外防水外套、登山夾克、機能長褲 P15 --- page 17 --- ‹#› 專利與永續產品專利與永續產品 SINGTEX® RePUra™ 紡織循環機能防水透濕布料 S3W-2456C0 榮獲2027台灣精品獎 推薦應用：高階戶外防水外套、永續機能服飾 產品型號: RePUra™ S3W-2456C0 TRANZEND 全境溫控風雨衣3.0 榮獲2026德國紅點設計概念獎 與 2027年台灣精品獎 推薦應用： 極地與\n- P05 --- page 7 --- MISSION 二.營運發展 P06 --- page 8 --- ‹#› 營運發展 智慧製造與產能配置優化 集團於桃園觀音投資建置高端精密染整廠，導入MES系統、AI配 方建模及自動化搬運系統，強化機能性布料的自主開發及垂直整 合能力。\n- 因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。\n- 多元應用與產能整合 整合既有產線及快反中心資源，支援企業團服、專業工裝、戰鬥 背心及防護個裝等多元產品需求。\n- 智慧製造 X 防護產品X 核心材料 快速反應製造與多元防護產品應用 跨界防護 技術變現 從戶外高機能材料延伸至企業團服與專業防護市場 從戶外機能 → 多元防護與團服領域 技術升級 建置 一站式快反創新中心 整合設計、打樣、測試與少量快速生產能力， 快速支援企業團服與公共安全緊急需求 快反 中心 需求評估 測試驗證 快速生產 交付支援 設計打樣 P10 --- page 12 --- MISSION 三.專利與永續產品 P11 --- p\n- 營運 成果、財務狀況與業務發展等內容。 • 本公司並未發佈財務預測，但本簡報所作有關本公司財務上、業務上、Q&A之說 明，若涉及本公司對未來公司經營與產業發展上之見解，可能與未來實際結果存 有差異。造成此差異之原因可能包括市場需求變化、價格波動、競爭行為、國 際經濟狀況、匯率波動、上下游供應鏈等其他各種本公司所不能掌握之風險因 素。 • 本簡報中對未來的展望，反應本公司截至目前對未來的看法。對於這些看法未來若有 任何改變或調整時，本公司並不負責隨時提醒或更新。 P1\n\n### 風險與不確定性\n- 因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。\n- 營運 成果、財務狀況與業務發展等內容。 • 本公司並未發佈財務預測，但本簡報所作有關本公司財務上、業務上、Q&A之說 明，若涉及本公司對未來公司經營與產業發展上之見解，可能與未來實際結果存 有差異。造成此差異之原因可能包括市場需求變化、價格波動、競爭行為、國 際經濟狀況、匯率波動、上下游供應鏈等其他各種本公司所不能掌握之風險因 素。 • 本簡報中對未來的展望，反應本公司截至目前對未來的看法。對於這些看法未來若有 任何改變或調整時，本公司並不負責隨時提醒或更新。 P1\n- ‹#› 營運發展 智慧製造與產能配置優化 集團於桃園觀音投資建置高端精密染整廠，導入MES系統、AI配 方建模及自動化搬運系統，強化機能性布料的自主開發及垂直整 合能力。 因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。  製造效益提升： 強化生產品質、製程效率及成本管理。  多元訂單拓展： 以自主開發為核心，拓展代工業務，提升產能 利用率。 P07\n- 因應市場需求及營運規模變化，集團持續推動營運精實與資源整合，改善成本結 構及營運效益。  組織與人力精實 優化組織架構、整合資源及合理配置人力，提升組織運作效率。  核心業務與訂單拓展 深化機能性布料自主開發及差異化產品，拓展多元訂單來源，優化訂單結構。  產能配置與製造效率 依訂單需求調整設備及產能配置，強化品質、良率及製造成本管理。  成本費用與資金控管 強化存貨管理、降低營業費用、審慎控管資本支出及營運資金需求。 營運精實・成本優化・改善本業獲利能力 P25 營運調整\n\n### Q&A 與管理層口氣\n- P05 --- page 7 --- MISSION 二.營運發展 P06 --- page 8 --- ‹#› 營運發展 智慧製造與產能配置優化 集團於桃園觀音投資建置高端精密染整廠，導入MES系統、AI配 方建模及自動化搬運系統，強化機能性布料的自主開發及垂直整 合能力。\n- 因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。\n- 多元應用與產能整合 整合既有產線及快反中心資源，支援企業團服、專業工裝、戰鬥 背心及防護個裝等多元產品需求。\n- 智慧製造 X 防護產品X 核心材料 快速反應製造與多元防護產品應用 跨界防護 技術變現 從戶外高機能材料延伸至企業團服與專業防護市場 從戶外機能 → 多元防護與團服領域 技術升級 建置 一站式快反創新中心 整合設計、打樣、測試與少量快速生產能力， 快速支援企業團服與公共安全緊急需求 快反 中心 需求評估 測試驗證 快速生產 交付支援 設計打樣 P10 --- page 12 --- MISSION 三.專利與永續產品 P11 --- p\n- 營運 成果、財務狀況與業務發展等內容。 • 本公司並未發佈財務預測，但本簡報所作有關本公司財務上、業務上、Q&A之說 明，若涉及本公司對未來公司經營與產業發展上之見解，可能與未來實際結果存 有差異。造成此差異之原因可能包括市場需求變化、價格波動、競爭行為、國 際經濟狀況、匯率波動、上下游供應鏈等其他各種本公司所不能掌握之風險因 素。 • 本簡報中對未來的展望，反應本公司截至目前對未來的看法。對於這些看法未來若有 任何改變或調整時，本公司並不負責隨時提醒或更新。 P1\n- ‹#› 營運發展 智慧製造與產能配置優化 集團於桃園觀音投資建置高端精密染整廠，導入MES系統、AI配 方建模及自動化搬運系統，強化機能性布料的自主開發及垂直整 合能力。 因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。  製造效益提升： 強化生產品質、製程效率及成本管理。  多元訂單拓展： 以自主開發為核心，拓展代工業務，提升產能 利用率。 P07\n\n### 評分利基點\n- 加分主因：推薦應用：輕量戶外防水外套、登山夾克、機能長褲 P15 --- page 17 --- ‹#› 專利與永續產品專利與永續產品 SINGTEX® RePUra™ 紡織循環機能防水透濕布料 S3W-2456C0 榮獲2027台灣精品獎 推薦應用：高階戶外防水外套、永續機能服飾 產品型號: RePUra™ S3W-2456C0 TRANZEND 全境溫控風雨衣3.0 榮獲2026德國紅點設計概念獎 與 2027年台灣精品獎 推薦應用： 極地與；P05 --- page 7 --- MISSION 二.營運發展 P06 --- page 8 --- ‹#› 營運發展 智慧製造與產能配置優化 集團於桃園觀音投資建置高端精密染整廠，導入MES系統、AI配 方建模及自動化搬運系統，強化機能性布料的自主開發及垂直整 合能力。；因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。。\n- 扣分或保留：因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。；營運 成果、財務狀況與業務發展等內容。 • 本公司並未發佈財務預測，但本簡報所作有關本公司財務上、業務上、Q&A之說 明，若涉及本公司對未來公司經營與產業發展上之見解，可能與未來實際結果存 有差異。造成此差異之原因可能包括市場需求變化、價格波動、競爭行為、國 際經濟狀況、匯率波動、上下游供應鏈等其他各種本公司所不能掌握之風險因 素。 • 本簡報中對未來的展望，反應本公司截至目前對未來的看法。對於這些看法未來若有 任何改變或調整時，本公司並不負責隨時提醒或更新。 P1；‹#› 營運發展 智慧製造與產能配置優化 集團於桃園觀音投資建置高端精密染整廠，導入MES系統、AI配 方建模及自動化搬運系統，強化機能性布料的自主開發及垂直整 合能力。 因應市場需求變化及產能利用率未達預期，現階段著重於：  產能配置優化： 依訂單需求彈性調整設備、人力及生產資源。  製造效益提升： 強化生產品質、製程效率及成本管理。  多元訂單拓展： 以自主開發為核心，拓展代工業務，提升產能 利用率。 P07。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "5272",
+          "name": "笙科",
+          "eventType": "法人說明會",
+          "time": "14:00",
+          "location": "線上法說會。",
+          "topic": "本公司受邀參加台新證券主辦之線上法說會,說明本公司之營運概況。",
+          "companyWebsite": "http://www.amiccom.com.tw",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/527220261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/527220261209E001.pdf",
+          "mediaUrl": "https://www.youtube.com/watch?v=At3EOoLWIrg",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "2 展望，反應本公司截至目前為止對於未來的看法。這些 前瞻性看法及展望可能因各種無法掌控的風險、不確定與不同假設等狀況而超出本公司 的判斷，導致實際結果將可能有所出入或是不依預期發生；讀者不應完全依賴此簡報資 訊做其投資決策。 對於簡報中的內容，未來若有任何變更或調整，本公司不負責隨時提醒、更新或更正。 本公司及其任何關係企業、顧問或代表人對於本資料中所呈現或包含之任何資訊造成的 任何損失概不負責。 本資料中呈現或包含之資訊可不經通知加以變更，且不保證其正確性。本資料不構成證 券發行邀約。 The followin",
+            "3 大綱/Contents 公司簡介 Company Profile 營運概況 Operation Overview 產品應用 Product Applications 未來展望 Future Prospects Q & A",
+            "11 季度營收與成長率 NTD’K 2024Q3 2024Q4 2025Q1 2025Q2 2025Q3 2025Q4 2026Q1 2026Q2 2026Q3 Revenue 87,793 80,281 85,318 104,021 75,336 76,612 69,310 91,381 90,574 Quarterly Growth Rate(%) 7% -9% 6% 22% -28% 2% -10% 32% -1% -30% -20% -10% 0% 10% 20% 30% 40% - 20,000 40,"
+          ],
+          "outlookTone": {
+            "label": "保守偏負面",
+            "score": 40,
+            "basis": "正向訊號 2、保守訊號 4"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加台新證券主辦之線上法說會,說明本公司之營運概況。",
+            "page 3 --- 3 大綱/Contents 公司簡介 Company Profile 營運概況 Operation Overview 產品應用 Product Applications 未來展望 Future Prospects Q & A --- page 4 --- 4 公司簡介 Company Profile --- page 5 --- 5 成立日期：2005年9月23日 公司總部：新竹縣竹北市台元街18號10樓 資本額：",
+            "Locations: Zhubei, Taipei, Shenzhen, Japan Main products: RF IC (radio frequency integrated circuit), RF SoC Company Profile --- page 7 --- 7 Operation Overview --- page 8 --- 8  Balance Sheets Unit：NT$ thousands Item",
+            "Lin December 9, 2026 --- page 2 --- 2 展望，反應本公司截至目前為止對於未來的看法。這些 前瞻性看法及展望可能因各種無法掌控的風險、不確定與不同假設等狀況而超出本公司 的判斷，導致實際結果將可能有所出入或是不依預期發生；讀者不應完全依賴此簡報資 訊做其投資決策。",
+            "The following presentation contains projections and statements related to future business performance developments involving AMICCOM Electronics Corp.",
+            "Actual events and results may differ materially from what is projected in the forward-looking statements and are subject to several risks and uncertainties what are beyond AMICCOM's control."
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 5272 笙科 深度法說分析\n\n### 一頁結論\n- 展望評價：保守偏負面（40 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 2、保守訊號 4。\n- 判讀：保守訊號較多，短期需要先確認需求、成本或產業變數是否落底。 \n\n### 營運與財務重點\n- 11 季度營收與成長率 NTD’K 2024Q3 2024Q4 2025Q1 2025Q2 2025Q3 2025Q4 2026Q1 2026Q2 2026Q3 Revenue 87,793 80,281 85,318 104,021 75,336 76,612 69,310 91,381 90,574 Quarterly Growth Rate(%) 7% -9% 6% 22% -28% 2% -10% 32% -1% -30% -20% -10% 0% 10% 20% 30% 40% - 20,000 40,\n\n### 展望與成長利基\n- 2 展望，反應本公司截至目前為止對於未來的看法。這些 前瞻性看法及展望可能因各種無法掌控的風險、不確定與不同假設等狀況而超出本公司 的判斷，導致實際結果將可能有所出入或是不依預期發生；讀者不應完全依賴此簡報資 訊做其投資決策。 對於簡報中的內容，未來若有任何變更或調整，本公司不負責隨時提醒、更新或更正。 本公司及其任何關係企業、顧問或代表人對於本資料中所呈現或包含之任何資訊造成的 任何損失概不負責。 本資料中呈現或包含之資訊可不經通知加以變更，且不保證其正確性。本資料不構成證 券發行邀約。 The followin\n- 3 大綱/Contents 公司簡介 Company Profile 營運概況 Operation Overview 產品應用 Product Applications 未來展望 Future Prospects Q & A\n- 11 季度營收與成長率 NTD’K 2024Q3 2024Q4 2025Q1 2025Q2 2025Q3 2025Q4 2026Q1 2026Q2 2026Q3 Revenue 87,793 80,281 85,318 104,021 75,336 76,612 69,310 91,381 90,574 Quarterly Growth Rate(%) 7% -9% 6% 22% -28% 2% -10% 32% -1% -30% -20% -10% 0% 10% 20% 30% 40% - 20,000 40,\n\n### 產品、客戶與市場位置\n- page 3 --- 3 大綱/Contents 公司簡介 Company Profile 營運概況 Operation Overview 產品應用 Product Applications 未來展望 Future Prospects Q & A --- page 4 --- 4 公司簡介 Company Profile --- page 5 --- 5 成立日期：2005年9月23日 公司總部：新竹縣竹北市台元街18號10樓 資本額：\n- Locations: Zhubei, Taipei, Shenzhen, Japan Main products: RF IC (radio frequency integrated circuit), RF SoC Company Profile --- page 7 --- 7 Operation Overview --- page 8 --- 8  Balance Sheets Unit：NT$ thousands Item\n- The following presentation contains projections and statements related to future business performance developments involving AMICCOM Electronics Corp.\n- Actual events and results may differ materially from what is projected in the forward-looking statements and are subject to several risks and uncertainties what are beyond AMICCOM's control.\n- 3 大綱/Contents 公司簡介 Company Profile 營運概況 Operation Overview 產品應用 Product Applications 未來展望 Future Prospects Q & A\n\n### 風險與不確定性\n- Lin December 9, 2026 --- page 2 --- 2 展望，反應本公司截至目前為止對於未來的看法。這些 前瞻性看法及展望可能因各種無法掌控的風險、不確定與不同假設等狀況而超出本公司 的判斷，導致實際結果將可能有所出入或是不依預期發生；讀者不應完全依賴此簡報資 訊做其投資決策。\n- Actual events and results may differ materially from what is projected in the forward-looking statements and are subject to several risks and uncertainties what are beyond AMICCOM's control.\n- 2 展望，反應本公司截至目前為止對於未來的看法。這些 前瞻性看法及展望可能因各種無法掌控的風險、不確定與不同假設等狀況而超出本公司 的判斷，導致實際結果將可能有所出入或是不依預期發生；讀者不應完全依賴此簡報資 訊做其投資決策。 對於簡報中的內容，未來若有任何變更或調整，本公司不負責隨時提醒、更新或更正。 本公司及其任何關係企業、顧問或代表人對於本資料中所呈現或包含之任何資訊造成的 任何損失概不負責。 本資料中呈現或包含之資訊可不經通知加以變更，且不保證其正確性。本資料不構成證 券發行邀約。 The followin\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 加分主因：11 季度營收與成長率 NTD’K 2024Q3 2024Q4 2025Q1 2025Q2 2025Q3 2025Q4 2026Q1 2026Q2 2026Q3 Revenue 87,793 80,281 85,318 104,021 75,336 76,612 69,310 91,381 90,574 Quarterly Growth Rate(%) 7% -9% 6% 22% -28% 2% -10% 32% -1% -30% -20% -10% 0% 10% 20% 30% 40% - 20,000 40,。\n- 扣分或保留：Lin December 9, 2026 --- page 2 --- 2 展望，反應本公司截至目前為止對於未來的看法。這些 前瞻性看法及展望可能因各種無法掌控的風險、不確定與不同假設等狀況而超出本公司 的判斷，導致實際結果將可能有所出入或是不依預期發生；讀者不應完全依賴此簡報資 訊做其投資決策。；Actual events and results may differ materially from what is projected in the forward-looking statements and are subject to several risks and uncertainties what are beyond AMICCOM's control.；2 展望，反應本公司截至目前為止對於未來的看法。這些 前瞻性看法及展望可能因各種無法掌控的風險、不確定與不同假設等狀況而超出本公司 的判斷，導致實際結果將可能有所出入或是不依預期發生；讀者不應完全依賴此簡報資 訊做其投資決策。 對於簡報中的內容，未來若有任何變更或調整，本公司不負責隨時提醒、更新或更正。 本公司及其任何關係企業、顧問或代表人對於本資料中所呈現或包含之任何資訊造成的 任何損失概不負責。 本資料中呈現或包含之資訊可不經通知加以變更，且不保證其正確性。本資料不構成證 券發行邀約。 The followin。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "5906",
+          "name": "台南-KY",
+          "eventType": "法人說明會",
+          "time": "16:00",
+          "location": "台北市信義路五段7號1樓(台灣證券交易所1F資訊展示中心)",
+          "topic": "公司簡介、所屬產業概況,營運成果及未來展望說明",
+          "companyWebsite": "https://pse.is/5exzy2",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/590620261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/590620261209E001.pdf",
+          "mediaUrl": "https://webpro.twse.com.tw/WebPortal/vod/101/8DD25F0F1A3E-99E1996C-F3A8-11F1-A4A8/?categoryId=101",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "營業比重分析 YEAR BRANDYEAR BRAND BRAND BRAND YEAR 單位：新台幣仟元 三、營運績效 年度 2026年Q3 2025全年度 2024全年度 銷貨收入 金額 % 金額 % 金額 % 運動事業 1,095,895 92.43% 1,636,134 97.29% 1,768,437 97.75% 商場事業 89,809 7.57% 45,591 2.71% 40,731 2.25% 合計 1,185,704 100.00% 1,681,725 100.00% 1,809,168 100",
+            "單位：新台幣仟元 年度 最近三年度財務資料 項目 2026年Q3 2025全年度 2024全年度 資產總額 1,790,919 1,919,230 1,979,911 負債總額 1,210,242 1,249,197 1,177,582 歸屬於本公司業主權益 508,654 593,141 719,617 非控制權益 72,023 76,892 82,712 營業收入 1,185,704 1,681,725 1,809,168 營業毛利 651,897 925,832 1,003,885 毛利率(%) 54.98%",
+            "六、各子公司簡介--鴻延簡介 鴻延股份有限公司，主要營業項目為FILA鞋類 與服飾總經銷。 鴻延展望未來將持續代理世界知名與優秀的品 牌，以提供廣大的消費族群能擁有更多、更美 好的優質商品。 22",
+            "八、結論 持續成長 利潤共享 擴大營收穩健投資 穩定獲利 台南生活(開曼)致力成為 品牌及通路之生活平台 與經營團隊、股東共創美好的未來 40 [en PDF]"
+          ],
+          "outlookTone": {
+            "label": "中性偏正面",
+            "score": 64,
+            "basis": "正向訊號 2、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：公司簡介、所屬產業概況,營運成果及未來展望說明",
+            "[zh PDF] --- page 1 --- 日期： 2026 年 12 月 9 日 --- page 2 --- 簡報大綱 一、公司簡介 二、營運策略 三、營運績效 四、業務發展計畫 五、企業社會責任 六、各子公司介紹 七、經營理念 八、結論 2 --- page 3 --- ◼設立日期：1999年2月 ◼董事長：楊青峯 先生 ◼實收資本額：新台幣375,285仟元 ◼地址：台南市東區東門路二段297號1樓 ◼主要業務：品牌代理、服",
+            "經營理念 公司願景 打造涵蓋 食、衣、住、行 娛樂的生活產業平台： 提供優質商品與服務 傳遞文化內涵與美學 為生活注入更多美好 七、經營理念 39 --- page 40 --- 八、結論 持續成長 利潤共享 擴大營收穩健投資 穩定獲利 台南生活(開曼)致力成為 品牌及通路之生活平台 與經營團隊、股東共創美好的未來 40 [en PDF] --- page 1 --- Investor Conference 9 th Dec.",
+            "page 9 --- Financial Results 9 Unit : NT $ thousands Year Financial Results for the Last 3 Years Item 2026.Q3 2025 2024 TotalAssets 1,790,919 1,919,230 1,979,911 Total Liabilities 1,210,242 1,249,197 1,177,582 Equity Att",
+            "13 --- page 14 --- 品牌定位 義式經典運動美學 秉持義式經典、結合行趨勢，傳達優雅的風格與生活態 度，詮釋獨有的運動美學 商品定位 SPORT+STYLE=FILA 優雅的運動品牌，成為熱愛工作，享受休閒生活之 時尚專業人士的第一選擇 目標族群 40~55歲以上 白領經理階層及公司經營者;具穩定經濟基礎之家庭主婦 重視品質生活，偏好精細品質及具有設計細節的商品 25~40歲 講究質感與品牌的小資族，重視品牌，追求流行",
+            "創立於1920年，位於華盛頓州的西雅圖，致力於生產高品質功能性的戶外休閒產品。全球零售銷售總值 - 19億美元以 上、 POS總數 - 1,461個（90%位於北美） 、全球256間店鋪、亞太地區零售銷售總額 - 2500百萬美元以上(日/韓) 消費者輪廓 •60%以下為44歲消費者 •高學歷/中高收入/育有2小孩以上家庭 •生活於郊區/接近大自然的客群 •從事活動性高的工作/家庭事務 系列/品項 • 以男/女/童 目標客戶拓展之戶外運"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 5906 台南-KY 深度法說分析\n\n### 一頁結論\n- 展望評價：中性偏正面（64 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 2、保守訊號 0。\n- 判讀：方向偏正面，但管理層仍保留部分彈性，較適合追蹤接單、毛利率與下一季財測是否延續。 \n\n### 營運與財務重點\n- 經營理念 公司願景 打造涵蓋 食、衣、住、行 娛樂的生活產業平台： 提供優質商品與服務 傳遞文化內涵與美學 為生活注入更多美好 七、經營理念 39 --- page 40 --- 八、結論 持續成長 利潤共享 擴大營收穩健投資 穩定獲利 台南生活(開曼)致力成為 品牌及通路之生活平台 與經營團隊、股東共創美好的未來 40 [en PDF] --- page 1 --- Investor Conference 9 th Dec.\n- 單位：新台幣仟元 年度 最近三年度財務資料 項目 2026年Q3 2025全年度 2024全年度 資產總額 1,790,919 1,919,230 1,979,911 負債總額 1,210,242 1,249,197 1,177,582 歸屬於本公司業主權益 508,654 593,141 719,617 非控制權益 72,023 76,892 82,712 營業收入 1,185,704 1,681,725 1,809,168 營業毛利 651,897 925,832 1,003,885 毛利率(%) 54.98%\n- 八、結論 持續成長 利潤共享 擴大營收穩健投資 穩定獲利 台南生活(開曼)致力成為 品牌及通路之生活平台 與經營團隊、股東共創美好的未來 40 [en PDF]\n\n### 展望與成長利基\n- 營業比重分析 YEAR BRANDYEAR BRAND BRAND BRAND YEAR 單位：新台幣仟元 三、營運績效 年度 2026年Q3 2025全年度 2024全年度 銷貨收入 金額 % 金額 % 金額 % 運動事業 1,095,895 92.43% 1,636,134 97.29% 1,768,437 97.75% 商場事業 89,809 7.57% 45,591 2.71% 40,731 2.25% 合計 1,185,704 100.00% 1,681,725 100.00% 1,809,168 100\n- 單位：新台幣仟元 年度 最近三年度財務資料 項目 2026年Q3 2025全年度 2024全年度 資產總額 1,790,919 1,919,230 1,979,911 負債總額 1,210,242 1,249,197 1,177,582 歸屬於本公司業主權益 508,654 593,141 719,617 非控制權益 72,023 76,892 82,712 營業收入 1,185,704 1,681,725 1,809,168 營業毛利 651,897 925,832 1,003,885 毛利率(%) 54.98%\n- 六、各子公司簡介--鴻延簡介 鴻延股份有限公司，主要營業項目為FILA鞋類 與服飾總經銷。 鴻延展望未來將持續代理世界知名與優秀的品 牌，以提供廣大的消費族群能擁有更多、更美 好的優質商品。 22\n- 八、結論 持續成長 利潤共享 擴大營收穩健投資 穩定獲利 台南生活(開曼)致力成為 品牌及通路之生活平台 與經營團隊、股東共創美好的未來 40 [en PDF]\n\n### 產品、客戶與市場位置\n- 創立於1920年，位於華盛頓州的西雅圖，致力於生產高品質功能性的戶外休閒產品。全球零售銷售總值 - 19億美元以 上、 POS總數 - 1,461個（90%位於北美） 、全球256間店鋪、亞太地區零售銷售總額 - 2500百萬美元以上(日/韓) 消費者輪廓 •60%以下為44歲消費者 •高學歷/中高收入/育有2小孩以上家庭 •生活於郊區/接近大自然的客群 •從事活動性高的工作/家庭事務 系列/品項 • 以男/女/童 目標客戶拓展之戶外運\n\n### 風險與不確定性\n- 本次摘要未擷取到明確風險或保守訊號。\n\n### Q&A 與管理層口氣\n- 單位：新台幣仟元 年度 最近三年度財務資料 項目 2026年Q3 2025全年度 2024全年度 資產總額 1,790,919 1,919,230 1,979,911 負債總額 1,210,242 1,249,197 1,177,582 歸屬於本公司業主權益 508,654 593,141 719,617 非控制權益 72,023 76,892 82,712 營業收入 1,185,704 1,681,725 1,809,168 營業毛利 651,897 925,832 1,003,885 毛利率(%) 54.98%\n\n### 評分利基點\n- 加分主因：經營理念 公司願景 打造涵蓋 食、衣、住、行 娛樂的生活產業平台： 提供優質商品與服務 傳遞文化內涵與美學 為生活注入更多美好 七、經營理念 39 --- page 40 --- 八、結論 持續成長 利潤共享 擴大營收穩健投資 穩定獲利 台南生活(開曼)致力成為 品牌及通路之生活平台 與經營團隊、股東共創美好的未來 40 [en PDF] --- page 1 --- Investor Conference 9 th Dec.；創立於1920年，位於華盛頓州的西雅圖，致力於生產高品質功能性的戶外休閒產品。全球零售銷售總值 - 19億美元以 上、 POS總數 - 1,461個（90%位於北美） 、全球256間店鋪、亞太地區零售銷售總額 - 2500百萬美元以上(日/韓) 消費者輪廓 •60%以下為44歲消費者 •高學歷/中高收入/育有2小孩以上家庭 •生活於郊區/接近大自然的客群 •從事活動性高的工作/家庭事務 系列/品項 • 以男/女/童 目標客戶拓展之戶外運；八、結論 持續成長 利潤共享 擴大營收穩健投資 穩定獲利 台南生活(開曼)致力成為 品牌及通路之生活平台 與經營團隊、股東共創美好的未來 40 [en PDF]。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "6170",
+          "name": "統振",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "webex線上會議",
+          "topic": "福邦證券舉辦線上法人說明會,就本公司已公開之財務業務資訊作說明。",
+          "companyWebsite": "",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/617020261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/617020261209E001.pdf",
+          "mediaUrl": "http://irconference.twse.com.tw/6170_8_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "移工小額匯兌業務 QPAY 衍生性商機 合作/投資/併購 QGO機票平台 ✓ 掌握航空公司移工機票資源 ✓ 採多國語言介面, APP訂票+超商繳款+ 外語客服, 採B2C直售, 嘉惠移工 ✓ 已進入獲利階段, 預期持續成長 QPAY娛樂2026年首發越南電影-驚天劫機, 2027年將繼續擇優發行, 回饋移工 QBUY線上購買電信儲值卡, 銷售穩定 資安 洗防 打詐 法遵 ✓ 預計2027年取得ISO27001資安認證 ✓ 落實執行資訊系統標準及安控作業基準 ✓ 洗防與詐騙樣態分析, 納入系統監控 ✓ 與聯徵中心配合",
+            "經營績效逐年提升 單位：千元/新台幣；% Amount % Amount % Amount % Amount % Amount % Amount % Amount % 營業收入 2,261,387 100 2,905,937 100 3,186,452 100 823,238 100 765,382 100 837,291 100 2,425,911 100 營業成本 1,561,098 69 2,040,545 70 2,188,905 69 567,044 69 507,033 66 550,875 66 1,",
+            "集團整體營收穩健成長 單位：千元/新台幣 本公司 2026 年 10 至 11 月自結合併營收達 535,575仟元；累計 1 至 11 月為 2,961,486仟元，達成去年（2025）全年營收的 93%。",
+            "contents 公司簡介 1 經營績效 2 營運分析 3 未來展望 4",
+            "一月 二月 三月 四月 五月 六月 七月 八月 九月 十月 十一 月 十二 月 QPAY各年度匯款筆數趨勢圖 2022年 2023年 2024年 2025年 2026年 2022年 2023年 2024年 2025年 2026年(F) QPAY各年度匯款筆數統計圖 QPAY匯款筆數穩定成長",
+            "移工人數增長 • 降低外籍看護工申請門檻 • 台灣出口高速成長下的產 業移工需求增加。 • 配套增加廠商移工配額 • 朝開放更多產業聘僱移工 • 2028年在台移工將破百萬 薪資水平提升 • 移工薪資隨基本工資調升 • 移工可支配所得增加, 促 進匯款及在地消費發展 • 加強台灣在國際人力市場 的競爭力 合法管道 滲透率提高 • 移工透過專業匯兌公司 匯款比例顯著成長 • 合法、便捷的金融科技 服務正逐步取代傳統地 下匯兌 友善的 政策支持 • 政府鼓勵移工使用有保障、 合法的匯款渠道匯款 • 推動移工中階人才留用"
+          ],
+          "outlookTone": {
+            "label": "正面看好",
+            "score": 71,
+            "basis": "正向訊號 3、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：福邦證券舉辦線上法人說明會,就本公司已公開之財務業務資訊作說明。",
+            "• 配套增加廠商移工配額 • 朝開放更多產業聘僱移工 • 2028年在台移工將破百萬 薪資水平提升 • 移工薪資隨基本工資調升 • 移工可支配所得增加, 促 進匯款及在地消費發展 • 加強台灣在國際人力市場 的競爭力 合法管道 滲透率提高 • 移工透過專業匯兌公司 匯款比例顯著成長 • 合法、便捷的金融科技 服務正逐步取代傳統地 下匯兌 友善的 政策支持 • 政府鼓勵移工使用有保障、 合法的匯款渠道匯款 • 推動移工中階人才留用及永 久",
+            "• 配套增加廠商移工配額 • 朝開放更多產業聘僱移工 • 2028年在台移工將破百萬 薪資水平提升 • 移工薪資隨基本工資調升 • 移工可支配所得增加, 促 進匯款及在地消費發展 • 加強台灣在國際人力市場 的競爭力 合法管道 滲透率提高 • 移工透過專業匯兌公司 匯款比例顯著成長 • 合法、便捷的金融科技 服務正逐步取代傳統地 下匯兌 友善的 政策支持 • 政府鼓勵移工使用有保障、 合法的匯款渠道匯款 • 推動移工中階人才留用及永 久",
+            "[zh PDF] --- page 1 --- C ompany Presentation (股票代號：6170) 科技驅動 · 數位轉型 · 智慧金融 --- page 2 --- contents 公司簡介 1 經營績效 2 營運分析 3 未來展望 4 --- page 3 --- 公司簡介 --- page 4 --- 基本資料 成立日期：1977/08/19 (成立49年) 上市日期： 2002/04/16 (上櫃24年) 資本",
+            "2039年65歲以上老年人口占比將超過30% 2026年 2320萬人 --- page 13 --- 外籍移工人數快速增長 115年10月四國受聘移工人數 國籍 總人數:831,184 印尼 318,554 菲律賓 193,313 泰國 71,978 越南 247,339 勞動部統計, 2026/10 在台移工總數 計926,202人, 扣除逃逸及失聯移工 95,018人, 實際可申請Qpay服務之 合法聘僱移工共831,184人。2",
+            "2039年65歲以上老年人口占比將超過30% 2026年 2320萬人 --- page 13 --- 外籍移工人數快速增長 115年10月四國受聘移工人數 國籍 總人數:831,184 印尼 318,554 菲律賓 193,313 泰國 71,978 越南 247,339 勞動部統計, 2026/10 在台移工總數 計926,202人, 扣除逃逸及失聯移工 95,018人, 實際可申請Qpay服務之 合法聘僱移工共831,184人。2"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 6170 統振 深度法說分析\n\n### 一頁結論\n- 展望評價：正面看好（71 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 3、保守訊號 0。\n- 判讀：正向訊號較集中，通常代表公司對需求、訂單或產品組合的能見度較高。仍要確認這些動能是否能轉成營收與毛利。 \n\n### 營運與財務重點\n- • 配套增加廠商移工配額 • 朝開放更多產業聘僱移工 • 2028年在台移工將破百萬 薪資水平提升 • 移工薪資隨基本工資調升 • 移工可支配所得增加, 促 進匯款及在地消費發展 • 加強台灣在國際人力市場 的競爭力 合法管道 滲透率提高 • 移工透過專業匯兌公司 匯款比例顯著成長 • 合法、便捷的金融科技 服務正逐步取代傳統地 下匯兌 友善的 政策支持 • 政府鼓勵移工使用有保障、 合法的匯款渠道匯款 • 推動移工中階人才留用及永 久\n- 移工小額匯兌業務 QPAY 衍生性商機 合作/投資/併購 QGO機票平台 ✓ 掌握航空公司移工機票資源 ✓ 採多國語言介面, APP訂票+超商繳款+ 外語客服, 採B2C直售, 嘉惠移工 ✓ 已進入獲利階段, 預期持續成長 QPAY娛樂2026年首發越南電影-驚天劫機, 2027年將繼續擇優發行, 回饋移工 QBUY線上購買電信儲值卡, 銷售穩定 資安 洗防 打詐 法遵 ✓ 預計2027年取得ISO27001資安認證 ✓ 落實執行資訊系統標準及安控作業基準 ✓ 洗防與詐騙樣態分析, 納入系統監控 ✓ 與聯徵中心配合\n- 集團整體營收穩健成長 單位：千元/新台幣 本公司 2026 年 10 至 11 月自結合併營收達 535,575仟元；累計 1 至 11 月為 2,961,486仟元，達成去年（2025）全年營收的 93%。\n- 一月 二月 三月 四月 五月 六月 七月 八月 九月 十月 十一 月 十二 月 QPAY各年度匯款筆數趨勢圖 2022年 2023年 2024年 2025年 2026年 2022年 2023年 2024年 2025年 2026年(F) QPAY各年度匯款筆數統計圖 QPAY匯款筆數穩定成長\n- 移工人數增長 • 降低外籍看護工申請門檻 • 台灣出口高速成長下的產 業移工需求增加。 • 配套增加廠商移工配額 • 朝開放更多產業聘僱移工 • 2028年在台移工將破百萬 薪資水平提升 • 移工薪資隨基本工資調升 • 移工可支配所得增加, 促 進匯款及在地消費發展 • 加強台灣在國際人力市場 的競爭力 合法管道 滲透率提高 • 移工透過專業匯兌公司 匯款比例顯著成長 • 合法、便捷的金融科技 服務正逐步取代傳統地 下匯兌 友善的 政策支持 • 政府鼓勵移工使用有保障、 合法的匯款渠道匯款 • 推動移工中階人才留用\n\n### 展望與成長利基\n- 移工小額匯兌業務 QPAY 衍生性商機 合作/投資/併購 QGO機票平台 ✓ 掌握航空公司移工機票資源 ✓ 採多國語言介面, APP訂票+超商繳款+ 外語客服, 採B2C直售, 嘉惠移工 ✓ 已進入獲利階段, 預期持續成長 QPAY娛樂2026年首發越南電影-驚天劫機, 2027年將繼續擇優發行, 回饋移工 QBUY線上購買電信儲值卡, 銷售穩定 資安 洗防 打詐 法遵 ✓ 預計2027年取得ISO27001資安認證 ✓ 落實執行資訊系統標準及安控作業基準 ✓ 洗防與詐騙樣態分析, 納入系統監控 ✓ 與聯徵中心配合\n- 經營績效逐年提升 單位：千元/新台幣；% Amount % Amount % Amount % Amount % Amount % Amount % Amount % 營業收入 2,261,387 100 2,905,937 100 3,186,452 100 823,238 100 765,382 100 837,291 100 2,425,911 100 營業成本 1,561,098 69 2,040,545 70 2,188,905 69 567,044 69 507,033 66 550,875 66 1,\n- 集團整體營收穩健成長 單位：千元/新台幣 本公司 2026 年 10 至 11 月自結合併營收達 535,575仟元；累計 1 至 11 月為 2,961,486仟元，達成去年（2025）全年營收的 93%。\n- contents 公司簡介 1 經營績效 2 營運分析 3 未來展望 4\n- 一月 二月 三月 四月 五月 六月 七月 八月 九月 十月 十一 月 十二 月 QPAY各年度匯款筆數趨勢圖 2022年 2023年 2024年 2025年 2026年 2022年 2023年 2024年 2025年 2026年(F) QPAY各年度匯款筆數統計圖 QPAY匯款筆數穩定成長\n- 移工人數增長 • 降低外籍看護工申請門檻 • 台灣出口高速成長下的產 業移工需求增加。 • 配套增加廠商移工配額 • 朝開放更多產業聘僱移工 • 2028年在台移工將破百萬 薪資水平提升 • 移工薪資隨基本工資調升 • 移工可支配所得增加, 促 進匯款及在地消費發展 • 加強台灣在國際人力市場 的競爭力 合法管道 滲透率提高 • 移工透過專業匯兌公司 匯款比例顯著成長 • 合法、便捷的金融科技 服務正逐步取代傳統地 下匯兌 友善的 政策支持 • 政府鼓勵移工使用有保障、 合法的匯款渠道匯款 • 推動移工中階人才留用\n\n### 產品、客戶與市場位置\n- • 配套增加廠商移工配額 • 朝開放更多產業聘僱移工 • 2028年在台移工將破百萬 薪資水平提升 • 移工薪資隨基本工資調升 • 移工可支配所得增加, 促 進匯款及在地消費發展 • 加強台灣在國際人力市場 的競爭力 合法管道 滲透率提高 • 移工透過專業匯兌公司 匯款比例顯著成長 • 合法、便捷的金融科技 服務正逐步取代傳統地 下匯兌 友善的 政策支持 • 政府鼓勵移工使用有保障、 合法的匯款渠道匯款 • 推動移工中階人才留用及永 久\n- 移工人數增長 • 降低外籍看護工申請門檻 • 台灣出口高速成長下的產 業移工需求增加。 • 配套增加廠商移工配額 • 朝開放更多產業聘僱移工 • 2028年在台移工將破百萬 薪資水平提升 • 移工薪資隨基本工資調升 • 移工可支配所得增加, 促 進匯款及在地消費發展 • 加強台灣在國際人力市場 的競爭力 合法管道 滲透率提高 • 移工透過專業匯兌公司 匯款比例顯著成長 • 合法、便捷的金融科技 服務正逐步取代傳統地 下匯兌 友善的 政策支持 • 政府鼓勵移工使用有保障、 合法的匯款渠道匯款 • 推動移工中階人才留用\n\n### 風險與不確定性\n- 經營績效逐年提升 單位：千元/新台幣；% Amount % Amount % Amount % Amount % Amount % Amount % Amount % 營業收入 2,261,387 100 2,905,937 100 3,186,452 100 823,238 100 765,382 100 837,291 100 2,425,911 100 營業成本 1,561,098 69 2,040,545 70 2,188,905 69 567,044 69 507,033 66 550,875 66 1,\n\n### Q&A 與管理層口氣\n- 經營績效逐年提升 單位：千元/新台幣；% Amount % Amount % Amount % Amount % Amount % Amount % Amount % 營業收入 2,261,387 100 2,905,937 100 3,186,452 100 823,238 100 765,382 100 837,291 100 2,425,911 100 營業成本 1,561,098 69 2,040,545 70 2,188,905 69 567,044 69 507,033 66 550,875 66 1,\n\n### 評分利基點\n- 加分主因：• 配套增加廠商移工配額 • 朝開放更多產業聘僱移工 • 2028年在台移工將破百萬 薪資水平提升 • 移工薪資隨基本工資調升 • 移工可支配所得增加, 促 進匯款及在地消費發展 • 加強台灣在國際人力市場 的競爭力 合法管道 滲透率提高 • 移工透過專業匯兌公司 匯款比例顯著成長 • 合法、便捷的金融科技 服務正逐步取代傳統地 下匯兌 友善的 政策支持 • 政府鼓勵移工使用有保障、 合法的匯款渠道匯款 • 推動移工中階人才留用及永 久；移工小額匯兌業務 QPAY 衍生性商機 合作/投資/併購 QGO機票平台 ✓ 掌握航空公司移工機票資源 ✓ 採多國語言介面, APP訂票+超商繳款+ 外語客服, 採B2C直售, 嘉惠移工 ✓ 已進入獲利階段, 預期持續成長 QPAY娛樂2026年首發越南電影-驚天劫機, 2027年將繼續擇優發行, 回饋移工 QBUY線上購買電信儲值卡, 銷售穩定 資安 洗防 打詐 法遵 ✓ 預計2027年取得ISO27001資安認證 ✓ 落實執行資訊系統標準及安控作業基準 ✓ 洗防與詐騙樣態分析, 納入系統監控 ✓ 與聯徵中心配合；經營績效逐年提升 單位：千元/新台幣；% Amount % Amount % Amount % Amount % Amount % Amount % Amount % 營業收入 2,261,387 100 2,905,937 100 3,186,452 100 823,238 100 765,382 100 837,291 100 2,425,911 100 營業成本 1,561,098 69 2,040,545 70 2,188,905 69 567,044 69 507,033 66 550,875 66 1,。\n- 扣分或保留：經營績效逐年提升 單位：千元/新台幣；% Amount % Amount % Amount % Amount % Amount % Amount % Amount % 營業收入 2,261,387 100 2,905,937 100 3,186,452 100 823,238 100 765,382 100 837,291 100 2,425,911 100 營業成本 1,561,098 69 2,040,545 70 2,188,905 69 567,044 69 507,033 66 550,875 66 1,。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "6240",
+          "name": "松崗",
+          "eventType": "法人說明會",
+          "time": "14:00",
+          "location": "線上法說會",
+          "topic": "本公司受邀參加統一證券舉辦之線上法說會",
+          "companyWebsite": "",
+          "chinesePdf": "",
+          "englishPdf": "",
+          "mediaUrl": "http://irconference.twse.com.tw/6240_3_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "未從簡報或轉錄稿擷取到明確展望段落。"
+          ],
+          "outlookTone": {
+            "label": "中性觀望",
+            "score": 50,
+            "basis": "正向訊號 0、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加統一證券舉辦之線上法說會",
+            "缺少可摘要的簡報文字或轉錄稿。"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 6240 松崗 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（50 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 0、保守訊號 0。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- 未使用 LLM 摘要，以下為程式抽取的初步重點。\n- MOPS 擇要訊息：本公司受邀參加統一證券舉辦之線上法說會\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### 展望與成長利基\n- 未從簡報或轉錄稿擷取到明確展望段落。\n\n### 產品、客戶與市場位置\n- 尚未擷取到足夠的產品或市場資訊。\n\n### 風險與不確定性\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 扣分或保留：缺少可摘要的簡報文字或轉錄稿。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "6629",
+          "name": "泰金-KY",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "(1)實體法說會:仁愛路三段157號5樓501會議室。 (2)線上法說會:Webex線上法說會。",
+          "topic": "1)本公司受邀參加元大證券舉辦之實體暨線上法人說明會,期望藉此活動讓投資人了解本公司之營運近況、競爭利基及未來發展策略。 (2)本次會議採線上報名: 法說會報名連結:https://www.yuanta.com.tw/prod/icevent/icevent?id=df5ba352-0979-4885-923e-d281e985e351",
+          "companyWebsite": "https://www.thai-kin.com/investors/news/",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/662920261204M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/662920261204E001.pdf",
+          "mediaUrl": "http://irconference.twse.com.tw/6629_16_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "現金股利與股東回饋 2021–2026年持續配發現金股利 每股盈餘／現金股利（元） 股利配發率 現金流改善，為持續配息提供支持 2026上半年每股4.80元已決議，配發率74.3% 配發率＝每股現金股利÷同期基本EPS；2026H1 EPS為6.46元。全年與半年期間不同。 2026H1預定2026/12/28除息、2027/2/1發放。未來配息仍依獲利、資金需求及董事會決議。 12",
+            "2026年前三季營運績效 19.38 億元 營收年增68.3%，超越歷年全年高點 3.47 億元 歸屬母公司淨利年增111.3% 4.8 元 上半年每股現金股利 逾30% 水五金量產首年營收占比 負債比 23.8% 流動比 334.7% 2 9.03 元 前三季每股盈餘（EPS）",
+            "美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶 成屋銷售，季調年率 5.1 個月 成屋待售庫存月數 2026年10月年增率 -8.8% -8.7% -3.2% -12% -8% -4% 0% 成屋銷售 住宅建照 獨棟開工 裝修需求仍具規模，成⾧偏緩 5,250 億美元 2027年前3季支出預測 年增約1.5%（Harvard JCHS） 對泰金的意涵 房貸成本高、交易降溫 新屋與換屋相關需求承壓 維修汰換仍是需求來源 須以新品與",
+            "多樣化表面處理與色彩管理 滿足居家五金設計需求 鍍層、耐蝕與色差檢測 支持量產品質㇐致性 6",
+            "營收變化 19.38 億元 2026年前三季營收 68.3% 較2025年前三季成⾧ 11.2% 較2025年全年增加 營收總額（億元） 營收年度 12.652020 13.592021 13.522022 11.852023 16.182024 17.422025 19.382026前三季 客戶營收組成變化 單位：新台幣百萬元 2016–2025為全年 2026為1–9月累計，期間⾧度不同 8",
+            "各產品類別營收組成 53.3% 49.4% 32.9% 22.4% 32.6% 33.6% 51.4% 60.6% 14.0% 17.0% 15.7% 17.0% 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 2023 2024 2025 2026前三季 櫥櫃及掛件 衛浴五金 窗簾五金 60.6% 衛浴五金占比 2026年前三季 水五金 量產首年 營收占比逾30% 9",
+            "未來發展方向 01 深化水五金業務 延續量產成果 擴大既有客戶產品合作 拓展產品應用範圍 02 提升製造效率 精進生產管理 加強製程整合 持續優化生產流程 03 拓展產品與合作 運用表面處理能力 開發新產品應用 尋求策略合作機會 13",
+            "國際鋅價與各年度毛利率 LME現貨結算價月平均，2021年1月至2026年11月（截至11/27） 3,751 美元／噸 2026年11月均價（截至11/27） +17.7% 較2025年11月均價 3,677 11/27現貨結算價，美元／噸 2023–2024年回落後，2026年再度走高 鋅價上升推高壓鑄材料成本；報價調整時差、產品組合與良率將影響毛利。 資料：Westmetall，LME鋅現貨結算價月均值（非三個月期貨）；11月截至11/27。毛利率取自第10頁。 2021–2025為全年毛利率，2026為前三"
+          ],
+          "outlookTone": {
+            "label": "正面看好",
+            "score": 85,
+            "basis": "正向訊號 5、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：1)本公司受邀參加元大證券舉辦之實體暨線上法人說明會,期望藉此活動讓投資人了解本公司之營運近況、競爭利基及未來發展策略。 (2)本次會議採線上報名: 法說會報名連結:https://www.yuanta.com.tw/prod/icevent/icevent?id=df5ba352-0979-4885-923e-d281e985e351",
+            "[zh PDF] --- page 1 --- 泰金-KY 6629 法人說明會 2026年12月9日 --- page 2 --- 2026年前三季營運績效 19.38 億元 營收年增68.3%，超越歷年全年高點 3.47 億元 歸屬母公司淨利年增111.3% 4.8 元 上半年每股現金股利 逾30% 水五金量產首年營收占比 負債比 23.8% 流動比 334.7% 2 9.03 元 前三季每股盈餘（EPS） --- page 3 -",
+            "6629 泰金-KY 16 [en PDF] --- page 1 --- 泰金-KY 6629 法人說明會 2026年12月9日 --- page 2 --- 2026年前三季營運績效 19.38 億元 營收年增68.3%，超越歷年全年高點 3.47 億元 歸屬母公司淨利年增111.3% 4.8 元 上半年每股現金股利 逾30% 水五金量產首年營收占比 負債比 23.8% 流動比 334.7% 2 9.03 元 前三季每股盈餘（EPS",
+            "12 --- page 13 --- 未來發展方向 01 深化水五金業務 延續量產成果 擴大既有客戶產品合作 拓展產品應用範圍 02 提升製造效率 精進生產管理 加強製程整合 持續優化生產流程 03 拓展產品與合作 運用表面處理能力 開發新產品應用 尋求策略合作機會 13 --- page 14 --- 美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶",
+            "12 --- page 13 --- 未來發展方向 01 深化水五金業務 延續量產成果 擴大既有客戶產品合作 拓展產品應用範圍 02 提升製造效率 精進生產管理 加強製程整合 持續優化生產流程 03 拓展產品與合作 運用表面處理能力 開發新產品應用 尋求策略合作機會 13 --- page 14 --- 美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶",
+            "2026H1預定2026/12/28除息、2027/2/1發放。未來配息仍依獲利、資金需求及董事會決議。"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 6629 泰金-KY 深度法說分析\n\n### 一頁結論\n- 展望評價：正面看好（85 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 5、保守訊號 0。\n- 判讀：正向訊號較集中，通常代表公司對需求、訂單或產品組合的能見度較高。仍要確認這些動能是否能轉成營收與毛利。 \n\n### 營運與財務重點\n- [zh PDF] --- page 1 --- 泰金-KY 6629 法人說明會 2026年12月9日 --- page 2 --- 2026年前三季營運績效 19.38 億元 營收年增68.3%，超越歷年全年高點 3.47 億元 歸屬母公司淨利年增111.3% 4.8 元 上半年每股現金股利 逾30% 水五金量產首年營收占比 負債比 23.8% 流動比 334.7% 2 9.03 元 前三季每股盈餘（EPS） --- page 3 -\n- 6629 泰金-KY 16 [en PDF] --- page 1 --- 泰金-KY 6629 法人說明會 2026年12月9日 --- page 2 --- 2026年前三季營運績效 19.38 億元 營收年增68.3%，超越歷年全年高點 3.47 億元 歸屬母公司淨利年增111.3% 4.8 元 上半年每股現金股利 逾30% 水五金量產首年營收占比 負債比 23.8% 流動比 334.7% 2 9.03 元 前三季每股盈餘（EPS\n- 2026H1預定2026/12/28除息、2027/2/1發放。未來配息仍依獲利、資金需求及董事會決議。\n- 現金股利與股東回饋 2021–2026年持續配發現金股利 每股盈餘／現金股利（元） 股利配發率 現金流改善，為持續配息提供支持 2026上半年每股4.80元已決議，配發率74.3% 配發率＝每股現金股利÷同期基本EPS；2026H1 EPS為6.46元。全年與半年期間不同。 2026H1預定2026/12/28除息、2027/2/1發放。未來配息仍依獲利、資金需求及董事會決議。 12\n- 2026年前三季營運績效 19.38 億元 營收年增68.3%，超越歷年全年高點 3.47 億元 歸屬母公司淨利年增111.3% 4.8 元 上半年每股現金股利 逾30% 水五金量產首年營收占比 負債比 23.8% 流動比 334.7% 2 9.03 元 前三季每股盈餘（EPS）\n- 美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶 成屋銷售，季調年率 5.1 個月 成屋待售庫存月數 2026年10月年增率 -8.8% -8.7% -3.2% -12% -8% -4% 0% 成屋銷售 住宅建照 獨棟開工 裝修需求仍具規模，成⾧偏緩 5,250 億美元 2027年前3季支出預測 年增約1.5%（Harvard JCHS） 對泰金的意涵 房貸成本高、交易降溫 新屋與換屋相關需求承壓 維修汰換仍是需求來源 須以新品與\n\n### 展望與成長利基\n- 現金股利與股東回饋 2021–2026年持續配發現金股利 每股盈餘／現金股利（元） 股利配發率 現金流改善，為持續配息提供支持 2026上半年每股4.80元已決議，配發率74.3% 配發率＝每股現金股利÷同期基本EPS；2026H1 EPS為6.46元。全年與半年期間不同。 2026H1預定2026/12/28除息、2027/2/1發放。未來配息仍依獲利、資金需求及董事會決議。 12\n- 2026年前三季營運績效 19.38 億元 營收年增68.3%，超越歷年全年高點 3.47 億元 歸屬母公司淨利年增111.3% 4.8 元 上半年每股現金股利 逾30% 水五金量產首年營收占比 負債比 23.8% 流動比 334.7% 2 9.03 元 前三季每股盈餘（EPS）\n- 美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶 成屋銷售，季調年率 5.1 個月 成屋待售庫存月數 2026年10月年增率 -8.8% -8.7% -3.2% -12% -8% -4% 0% 成屋銷售 住宅建照 獨棟開工 裝修需求仍具規模，成⾧偏緩 5,250 億美元 2027年前3季支出預測 年增約1.5%（Harvard JCHS） 對泰金的意涵 房貸成本高、交易降溫 新屋與換屋相關需求承壓 維修汰換仍是需求來源 須以新品與\n- 多樣化表面處理與色彩管理 滿足居家五金設計需求 鍍層、耐蝕與色差檢測 支持量產品質㇐致性 6\n- 營收變化 19.38 億元 2026年前三季營收 68.3% 較2025年前三季成⾧ 11.2% 較2025年全年增加 營收總額（億元） 營收年度 12.652020 13.592021 13.522022 11.852023 16.182024 17.422025 19.382026前三季 客戶營收組成變化 單位：新台幣百萬元 2016–2025為全年 2026為1–9月累計，期間⾧度不同 8\n- 各產品類別營收組成 53.3% 49.4% 32.9% 22.4% 32.6% 33.6% 51.4% 60.6% 14.0% 17.0% 15.7% 17.0% 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 2023 2024 2025 2026前三季 櫥櫃及掛件 衛浴五金 窗簾五金 60.6% 衛浴五金占比 2026年前三季 水五金 量產首年 營收占比逾30% 9\n- 未來發展方向 01 深化水五金業務 延續量產成果 擴大既有客戶產品合作 拓展產品應用範圍 02 提升製造效率 精進生產管理 加強製程整合 持續優化生產流程 03 拓展產品與合作 運用表面處理能力 開發新產品應用 尋求策略合作機會 13\n- 國際鋅價與各年度毛利率 LME現貨結算價月平均，2021年1月至2026年11月（截至11/27） 3,751 美元／噸 2026年11月均價（截至11/27） +17.7% 較2025年11月均價 3,677 11/27現貨結算價，美元／噸 2023–2024年回落後，2026年再度走高 鋅價上升推高壓鑄材料成本；報價調整時差、產品組合與良率將影響毛利。 資料：Westmetall，LME鋅現貨結算價月均值（非三個月期貨）；11月截至11/27。毛利率取自第10頁。 2021–2025為全年毛利率，2026為前三\n\n### 產品、客戶與市場位置\n- 12 --- page 13 --- 未來發展方向 01 深化水五金業務 延續量產成果 擴大既有客戶產品合作 拓展產品應用範圍 02 提升製造效率 精進生產管理 加強製程整合 持續優化生產流程 03 拓展產品與合作 運用表面處理能力 開發新產品應用 尋求策略合作機會 13 --- page 14 --- 美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶\n- 美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶 成屋銷售，季調年率 5.1 個月 成屋待售庫存月數 2026年10月年增率 -8.8% -8.7% -3.2% -12% -8% -4% 0% 成屋銷售 住宅建照 獨棟開工 裝修需求仍具規模，成⾧偏緩 5,250 億美元 2027年前3季支出預測 年增約1.5%（Harvard JCHS） 對泰金的意涵 房貸成本高、交易降溫 新屋與換屋相關需求承壓 維修汰換仍是需求來源 須以新品與\n- 多樣化表面處理與色彩管理 滿足居家五金設計需求 鍍層、耐蝕與色差檢測 支持量產品質㇐致性 6\n- 營收變化 19.38 億元 2026年前三季營收 68.3% 較2025年前三季成⾧ 11.2% 較2025年全年增加 營收總額（億元） 營收年度 12.652020 13.592021 13.522022 11.852023 16.182024 17.422025 19.382026前三季 客戶營收組成變化 單位：新台幣百萬元 2016–2025為全年 2026為1–9月累計，期間⾧度不同 8\n- 各產品類別營收組成 53.3% 49.4% 32.9% 22.4% 32.6% 33.6% 51.4% 60.6% 14.0% 17.0% 15.7% 17.0% 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 2023 2024 2025 2026前三季 櫥櫃及掛件 衛浴五金 窗簾五金 60.6% 衛浴五金占比 2026年前三季 水五金 量產首年 營收占比逾30% 9\n- 未來發展方向 01 深化水五金業務 延續量產成果 擴大既有客戶產品合作 拓展產品應用範圍 02 提升製造效率 精進生產管理 加強製程整合 持續優化生產流程 03 拓展產品與合作 運用表面處理能力 開發新產品應用 尋求策略合作機會 13\n\n### 風險與不確定性\n- 美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶 成屋銷售，季調年率 5.1 個月 成屋待售庫存月數 2026年10月年增率 -8.8% -8.7% -3.2% -12% -8% -4% 0% 成屋銷售 住宅建照 獨棟開工 裝修需求仍具規模，成⾧偏緩 5,250 億美元 2027年前3季支出預測 年增約1.5%（Harvard JCHS） 對泰金的意涵 房貸成本高、交易降溫 新屋與換屋相關需求承壓 維修汰換仍是需求來源 須以新品與\n- 國際鋅價與各年度毛利率 LME現貨結算價月平均，2021年1月至2026年11月（截至11/27） 3,751 美元／噸 2026年11月均價（截至11/27） +17.7% 較2025年11月均價 3,677 11/27現貨結算價，美元／噸 2023–2024年回落後，2026年再度走高 鋅價上升推高壓鑄材料成本；報價調整時差、產品組合與良率將影響毛利。 資料：Westmetall，LME鋅現貨結算價月均值（非三個月期貨）；11月截至11/27。毛利率取自第10頁。 2021–2025為全年毛利率，2026為前三\n\n### Q&A 與管理層口氣\n- 美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶 成屋銷售，季調年率 5.1 個月 成屋待售庫存月數 2026年10月年增率 -8.8% -8.7% -3.2% -12% -8% -4% 0% 成屋銷售 住宅建照 獨棟開工 裝修需求仍具規模，成⾧偏緩 5,250 億美元 2027年前3季支出預測 年增約1.5%（Harvard JCHS） 對泰金的意涵 房貸成本高、交易降溫 新屋與換屋相關需求承壓 維修汰換仍是需求來源 須以新品與\n- 國際鋅價與各年度毛利率 LME現貨結算價月平均，2021年1月至2026年11月（截至11/27） 3,751 美元／噸 2026年11月均價（截至11/27） +17.7% 較2025年11月均價 3,677 11/27現貨結算價，美元／噸 2023–2024年回落後，2026年再度走高 鋅價上升推高壓鑄材料成本；報價調整時差、產品組合與良率將影響毛利。 資料：Westmetall，LME鋅現貨結算價月均值（非三個月期貨）；11月截至11/27。毛利率取自第10頁。 2021–2025為全年毛利率，2026為前三\n\n### 評分利基點\n- 加分主因：[zh PDF] --- page 1 --- 泰金-KY 6629 法人說明會 2026年12月9日 --- page 2 --- 2026年前三季營運績效 19.38 億元 營收年增68.3%，超越歷年全年高點 3.47 億元 歸屬母公司淨利年增111.3% 4.8 元 上半年每股現金股利 逾30% 水五金量產首年營收占比 負債比 23.8% 流動比 334.7% 2 9.03 元 前三季每股盈餘（EPS） --- page 3 -；6629 泰金-KY 16 [en PDF] --- page 1 --- 泰金-KY 6629 法人說明會 2026年12月9日 --- page 2 --- 2026年前三季營運績效 19.38 億元 營收年增68.3%，超越歷年全年高點 3.47 億元 歸屬母公司淨利年增111.3% 4.8 元 上半年每股現金股利 逾30% 水五金量產首年營收占比 負債比 23.8% 流動比 334.7% 2 9.03 元 前三季每股盈餘（EPS；12 --- page 13 --- 未來發展方向 01 深化水五金業務 延續量產成果 擴大既有客戶產品合作 拓展產品應用範圍 02 提升製造效率 精進生產管理 加強製程整合 持續優化生產流程 03 拓展產品與合作 運用表面處理能力 開發新產品應用 尋求策略合作機會 13 --- page 14 --- 美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶。\n- 扣分或保留：美國房市現況與產業展望 截至2026/11/30可得資料，主要指標為2026年10月 7.33% 30年房貸利率（月均） 375 萬戶 成屋銷售，季調年率 5.1 個月 成屋待售庫存月數 2026年10月年增率 -8.8% -8.7% -3.2% -12% -8% -4% 0% 成屋銷售 住宅建照 獨棟開工 裝修需求仍具規模，成⾧偏緩 5,250 億美元 2027年前3季支出預測 年增約1.5%（Harvard JCHS） 對泰金的意涵 房貸成本高、交易降溫 新屋與換屋相關需求承壓 維修汰換仍是需求來源 須以新品與；國際鋅價與各年度毛利率 LME現貨結算價月平均，2021年1月至2026年11月（截至11/27） 3,751 美元／噸 2026年11月均價（截至11/27） +17.7% 較2025年11月均價 3,677 11/27現貨結算價，美元／噸 2023–2024年回落後，2026年再度走高 鋅價上升推高壓鑄材料成本；報價調整時差、產品組合與良率將影響毛利。 資料：Westmetall，LME鋅現貨結算價月均值（非三個月期貨）；11月截至11/27。毛利率取自第10頁。 2021–2025為全年毛利率，2026為前三。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "6683",
+          "name": "雍智科技",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "台北市中山區明水路700號12樓(凱基證券大樓)",
+          "topic": "本公司受邀參加凱基證券舉辦之法人說明會,將由公司經營團隊說明營運展望。",
+          "companyWebsite": "https://www.ksmt.com.tw/investor1_03",
+          "chinesePdf": "",
+          "englishPdf": "",
+          "mediaUrl": "",
+          "mediaStatus": "缺影音",
+          "transcriptStatus": "缺影音",
+          "outlookBullets": [
+            "未從簡報或轉錄稿擷取到明確展望段落。"
+          ],
+          "outlookTone": {
+            "label": "中性觀望",
+            "score": 50,
+            "basis": "正向訊號 0、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加凱基證券舉辦之法人說明會,將由公司經營團隊說明營運展望。",
+            "缺少可摘要的簡報文字或轉錄稿。"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 6683 雍智科技 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（50 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 0、保守訊號 0。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- 未使用 LLM 摘要，以下為程式抽取的初步重點。\n- MOPS 擇要訊息：本公司受邀參加凱基證券舉辦之法人說明會,將由公司經營團隊說明營運展望。\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### 展望與成長利基\n- 未從簡報或轉錄稿擷取到明確展望段落。\n\n### 產品、客戶與市場位置\n- 尚未擷取到足夠的產品或市場資訊。\n\n### 風險與不確定性\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 扣分或保留：缺少可摘要的簡報文字或轉錄稿。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "6887",
+          "name": "寶綠特-KY",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "臺北市中山區明水路700號(凱基證券)",
+          "topic": "說明本公司之營運概況、財務及業務相關資訊。",
+          "companyWebsite": "https://bo-re-tech.group/",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/688720261207M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/688720261207E001.pdf",
+          "mediaUrl": "http://irconference.twse.com.tw/6887_5_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "營運彙總與評估；其中含有前瞻性 之論述、將受風險、不確定性及推論所影響，部分將超出我們的控制之外，實際結論可能與這些前瞻性論 述大為不同。 簡報中所提供之資訊（包含對未來之看法），並未明示或暗示地表達或保證其具有正確性、完整性及可靠 性；亦不代表本公司、產業狀況及後續重大發展之完整論述。 對未來之展望反映公司截至目前為止之看法，若有任何變更或調整時，本公司不負責隨時提供及更新。 本簡報及其內容未經本公司書面許可，任何第三者不得任意取用。",
+            "浙寶在手訂單概況與結構 寶綠特-KY 6887 ｜ 法人說明會 11 單位：新臺幣／截至 2026 年 9 月底 九月底在手訂單 22.60億元 區域分布 產品類型 1% 6% 10% 11% 72% 日本／臺灣地區 其他 中東 中國大陸 南亞 1% 2% 5% 12% 80% B to B（瓶到瓶） 備品備件 化纖線 單機 清洗線 金額依浙寶訂單管理資料統計，非經會計師核閱之財報數據；不等同已認列營收或未來營收、獲利保證。 區域及產品占比為九月底在手訂單結構，非營收或客戶家數占比",
+            "綠色材料：產品組成與市場布局 寶綠特-KY 6887 ｜ 法人說明會 16 29.87% 70.13% 再生塑料 化學纖維 產品營收組成 2026 年 1–9 月／材料部門對外收入占比 銷售市場與開發方向 銷售市場：中國、歐洲、美洲 市場開發重點：深耕既有市場，持續拓展歐美及日本 再生塑料：食品級與循環包裝 產品聚焦：rPET、食品級 rPET、rPP，及托盒循環再生材料 客戶與應用：製瓶、食品包裝、片材及托盤加工供應鏈 化學纖維：功能性與高附加價值 產品聚焦：再生聚酯短纖、複合纖維及差異化、功能性材料 客戶與應用",
+            "綠色材料事業群展望：推動新產能建設與產品品質升級 1 2 3 4 5 推動新產能建設，深化垂直整合 提升營運效率與經營管理能力 加速國際市場與品牌客戶開發 強化食品級再生材料技術與品質 深耕高附加價值產品 寶綠特-KY 6887 ｜ 法人說明會 18",
+            "Zhejiang Boretech Order Backlog Overview Boretech-KY 6887 | Investor Conference 11 As of Sep 30, 2026 / Amounts in NT$ Backlog at End of September NT$2,260 M By Region By Product 1% 6% 10% 11% 72% Japan / Taiwan Others Middle East Mainland China South Asia 1%",
+            "綠色工程事業群展望：推動整合服務與研發商業化 1 2 3 4 5 推動 EPC＋O&M 整合服務模式 推出熱裂解及托盤到托盤的新產品 強化專案管理與經營獲利能力 完善全球售後服務體系 強化研發與工程資源整合 寶綠特-KY 6887 ｜ 法人說明會 13",
+            "Outlooks reflect the Company's views as of the date hereof. The Company undertakes no obligation to provide or update them in the event of any change or adjustment. This presentation and its contents may not be used by any third party without the Company's pri",
+            "Green Engineering Outlook: Integrated Services & R&D 1 2 3 4 5 Promote the EPC + O&M integrated service model Launch pyrolysis and tray-to-tray products Strengthen project management and profitability Enhance the global after-sales service network Integrate R&"
+          ],
+          "outlookTone": {
+            "label": "中性偏正面",
+            "score": 59,
+            "basis": "正向訊號 3、保守訊號 2"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：說明本公司之營運概況、財務及業務相關資訊。",
+            "區域及產品占比為九月底在手訂單結構，非營收或客戶家數占比 --- page 13 --- 綠色工程事業群：市場環境與法規背景 中國大陸：市場規模領先，深化既有市 場布局 • 驅動因素：全球主要PET生產與消費市 場；十五五規劃持續推動資源循環利 用產業發展 印度：政策推動，拓展食品級rPET市場 機會 • 驅動因素：rPET使用比例目標提升； 食品級rPET法規及認證制度建立 非洲：回收基礎設施待完善，具備 長期開發潛力 • 驅動因素：",
+            "05 --- page 7 --- 2026 年前三季度合併損益與同期比較 項目（新臺幣百萬元） 2026年 1–9月 2025年 1–9月 變化 營業收入 3,255.41 3,345.02 -2.7% 營業毛利 848.65 727.84 +16.6% 毛利率（%） 26.07% 21.76% +4.31pp 營業利益 227.42 183.53 +23.9% 稅前淨利 219.65 236.83 -7.25% 歸屬母公司淨利 12",
+            "寶綠特-KY 6887 ｜ 法人說明會 06 --- page 8 --- 季度營運趨勢：2025／2026 年同期比較 寶綠特-KY 6887 ｜ 法人說明會 07 合併營收與毛利率 營業利益與營業利益率 14.24 10.24 8.978.58 15.25 8.73 0.00 5.00 10.00 15.00 20.00 Q1 Q2 Q3 2025 營收 2026 營收 1.48 0.21 0.15 -0.19 2.60 -0.14",
+            "重點工作 交付與回款協調 協調生產與交付排程、客戶出貨款，改善出貨 進度 補充訂單來源 加強新案開發與簽約，充實在手訂單 應收帳款與合約管理 處理合約爭議與逾期款項，強化付款及履約管 理 印度境內外服務與供應鏈整合 整合印度境內及海外項目的安裝、調試與維護， 結合在地設備製造、污水處理設備採購及清洗 耗材開發，提升交付與服務能力 1 2 3 4 綠色工程部門損益 單位：新臺幣仟元／2026、2025 年前九月比較 --- page 12",
+            "page 19 --- 綠色材料事業群展望：推動新產能建設與產品品質升級 1 2 3 4 5 推動新產能建設，深化垂直整合 提升營運效率與經營管理能力 加速國際市場與品牌客戶開發 強化食品級再生材料技術與品質 深耕高附加價值產品 寶綠特-KY 6887 ｜ 法人說明會 18 --- page 20 --- 問答交流 Q&A 投資人資訊：www.bo-re-tech.group 投資人信箱：investor@bo-re-tech.com"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 6887 寶綠特-KY 深度法說分析\n\n### 一頁結論\n- 展望評價：中性偏正面（59 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 3、保守訊號 2。\n- 判讀：方向偏正面，但管理層仍保留部分彈性，較適合追蹤接單、毛利率與下一季財測是否延續。 \n\n### 營運與財務重點\n- 區域及產品占比為九月底在手訂單結構，非營收或客戶家數占比 --- page 13 --- 綠色工程事業群：市場環境與法規背景 中國大陸：市場規模領先，深化既有市 場布局 • 驅動因素：全球主要PET生產與消費市 場；十五五規劃持續推動資源循環利 用產業發展 印度：政策推動，拓展食品級rPET市場 機會 • 驅動因素：rPET使用比例目標提升； 食品級rPET法規及認證制度建立 非洲：回收基礎設施待完善，具備 長期開發潛力 • 驅動因素：\n- 05 --- page 7 --- 2026 年前三季度合併損益與同期比較 項目（新臺幣百萬元） 2026年 1–9月 2025年 1–9月 變化 營業收入 3,255.41 3,345.02 -2.7% 營業毛利 848.65 727.84 +16.6% 毛利率（%） 26.07% 21.76% +4.31pp 營業利益 227.42 183.53 +23.9% 稅前淨利 219.65 236.83 -7.25% 歸屬母公司淨利 12\n- 寶綠特-KY 6887 ｜ 法人說明會 06 --- page 8 --- 季度營運趨勢：2025／2026 年同期比較 寶綠特-KY 6887 ｜ 法人說明會 07 合併營收與毛利率 營業利益與營業利益率 14.24 10.24 8.978.58 15.25 8.73 0.00 5.00 10.00 15.00 20.00 Q1 Q2 Q3 2025 營收 2026 營收 1.48 0.21 0.15 -0.19 2.60 -0.14\n- 浙寶在手訂單概況與結構 寶綠特-KY 6887 ｜ 法人說明會 11 單位：新臺幣／截至 2026 年 9 月底 九月底在手訂單 22.60億元 區域分布 產品類型 1% 6% 10% 11% 72% 日本／臺灣地區 其他 中東 中國大陸 南亞 1% 2% 5% 12% 80% B to B（瓶到瓶） 備品備件 化纖線 單機 清洗線 金額依浙寶訂單管理資料統計，非經會計師核閱之財報數據；不等同已認列營收或未來營收、獲利保證。 區域及產品占比為九月底在手訂單結構，非營收或客戶家數占比\n- 綠色材料：產品組成與市場布局 寶綠特-KY 6887 ｜ 法人說明會 16 29.87% 70.13% 再生塑料 化學纖維 產品營收組成 2026 年 1–9 月／材料部門對外收入占比 銷售市場與開發方向 銷售市場：中國、歐洲、美洲 市場開發重點：深耕既有市場，持續拓展歐美及日本 再生塑料：食品級與循環包裝 產品聚焦：rPET、食品級 rPET、rPP，及托盒循環再生材料 客戶與應用：製瓶、食品包裝、片材及托盤加工供應鏈 化學纖維：功能性與高附加價值 產品聚焦：再生聚酯短纖、複合纖維及差異化、功能性材料 客戶與應用\n- 綠色工程事業群展望：推動整合服務與研發商業化 1 2 3 4 5 推動 EPC＋O&M 整合服務模式 推出熱裂解及托盤到托盤的新產品 強化專案管理與經營獲利能力 完善全球售後服務體系 強化研發與工程資源整合 寶綠特-KY 6887 ｜ 法人說明會 13\n\n### 展望與成長利基\n- 營運彙總與評估；其中含有前瞻性 之論述、將受風險、不確定性及推論所影響，部分將超出我們的控制之外，實際結論可能與這些前瞻性論 述大為不同。 簡報中所提供之資訊（包含對未來之看法），並未明示或暗示地表達或保證其具有正確性、完整性及可靠 性；亦不代表本公司、產業狀況及後續重大發展之完整論述。 對未來之展望反映公司截至目前為止之看法，若有任何變更或調整時，本公司不負責隨時提供及更新。 本簡報及其內容未經本公司書面許可，任何第三者不得任意取用。\n- 浙寶在手訂單概況與結構 寶綠特-KY 6887 ｜ 法人說明會 11 單位：新臺幣／截至 2026 年 9 月底 九月底在手訂單 22.60億元 區域分布 產品類型 1% 6% 10% 11% 72% 日本／臺灣地區 其他 中東 中國大陸 南亞 1% 2% 5% 12% 80% B to B（瓶到瓶） 備品備件 化纖線 單機 清洗線 金額依浙寶訂單管理資料統計，非經會計師核閱之財報數據；不等同已認列營收或未來營收、獲利保證。 區域及產品占比為九月底在手訂單結構，非營收或客戶家數占比\n- 綠色材料：產品組成與市場布局 寶綠特-KY 6887 ｜ 法人說明會 16 29.87% 70.13% 再生塑料 化學纖維 產品營收組成 2026 年 1–9 月／材料部門對外收入占比 銷售市場與開發方向 銷售市場：中國、歐洲、美洲 市場開發重點：深耕既有市場，持續拓展歐美及日本 再生塑料：食品級與循環包裝 產品聚焦：rPET、食品級 rPET、rPP，及托盒循環再生材料 客戶與應用：製瓶、食品包裝、片材及托盤加工供應鏈 化學纖維：功能性與高附加價值 產品聚焦：再生聚酯短纖、複合纖維及差異化、功能性材料 客戶與應用\n- 綠色材料事業群展望：推動新產能建設與產品品質升級 1 2 3 4 5 推動新產能建設，深化垂直整合 提升營運效率與經營管理能力 加速國際市場與品牌客戶開發 強化食品級再生材料技術與品質 深耕高附加價值產品 寶綠特-KY 6887 ｜ 法人說明會 18\n- Zhejiang Boretech Order Backlog Overview Boretech-KY 6887 | Investor Conference 11 As of Sep 30, 2026 / Amounts in NT$ Backlog at End of September NT$2,260 M By Region By Product 1% 6% 10% 11% 72% Japan / Taiwan Others Middle East Mainland China South Asia 1%\n- 綠色工程事業群展望：推動整合服務與研發商業化 1 2 3 4 5 推動 EPC＋O&M 整合服務模式 推出熱裂解及托盤到托盤的新產品 強化專案管理與經營獲利能力 完善全球售後服務體系 強化研發與工程資源整合 寶綠特-KY 6887 ｜ 法人說明會 13\n- Outlooks reflect the Company's views as of the date hereof. The Company undertakes no obligation to provide or update them in the event of any change or adjustment. This presentation and its contents may not be used by any third party without the Company's pri\n- Green Engineering Outlook: Integrated Services & R&D 1 2 3 4 5 Promote the EPC + O&M integrated service model Launch pyrolysis and tray-to-tray products Strengthen project management and profitability Enhance the global after-sales service network Integrate R&\n\n### 產品、客戶與市場位置\n- 區域及產品占比為九月底在手訂單結構，非營收或客戶家數占比 --- page 13 --- 綠色工程事業群：市場環境與法規背景 中國大陸：市場規模領先，深化既有市 場布局 • 驅動因素：全球主要PET生產與消費市 場；十五五規劃持續推動資源循環利 用產業發展 印度：政策推動，拓展食品級rPET市場 機會 • 驅動因素：rPET使用比例目標提升； 食品級rPET法規及認證制度建立 非洲：回收基礎設施待完善，具備 長期開發潛力 • 驅動因素：\n- 重點工作 交付與回款協調 協調生產與交付排程、客戶出貨款，改善出貨 進度 補充訂單來源 加強新案開發與簽約，充實在手訂單 應收帳款與合約管理 處理合約爭議與逾期款項，強化付款及履約管 理 印度境內外服務與供應鏈整合 整合印度境內及海外項目的安裝、調試與維護， 結合在地設備製造、污水處理設備採購及清洗 耗材開發，提升交付與服務能力 1 2 3 4 綠色工程部門損益 單位：新臺幣仟元／2026、2025 年前九月比較 --- page 12\n- page 19 --- 綠色材料事業群展望：推動新產能建設與產品品質升級 1 2 3 4 5 推動新產能建設，深化垂直整合 提升營運效率與經營管理能力 加速國際市場與品牌客戶開發 強化食品級再生材料技術與品質 深耕高附加價值產品 寶綠特-KY 6887 ｜ 法人說明會 18 --- page 20 --- 問答交流 Q&A 投資人資訊：www.bo-re-tech.group 投資人信箱：investor@bo-re-tech.com\n- 浙寶在手訂單概況與結構 寶綠特-KY 6887 ｜ 法人說明會 11 單位：新臺幣／截至 2026 年 9 月底 九月底在手訂單 22.60億元 區域分布 產品類型 1% 6% 10% 11% 72% 日本／臺灣地區 其他 中東 中國大陸 南亞 1% 2% 5% 12% 80% B to B（瓶到瓶） 備品備件 化纖線 單機 清洗線 金額依浙寶訂單管理資料統計，非經會計師核閱之財報數據；不等同已認列營收或未來營收、獲利保證。 區域及產品占比為九月底在手訂單結構，非營收或客戶家數占比\n- 綠色材料：產品組成與市場布局 寶綠特-KY 6887 ｜ 法人說明會 16 29.87% 70.13% 再生塑料 化學纖維 產品營收組成 2026 年 1–9 月／材料部門對外收入占比 銷售市場與開發方向 銷售市場：中國、歐洲、美洲 市場開發重點：深耕既有市場，持續拓展歐美及日本 再生塑料：食品級與循環包裝 產品聚焦：rPET、食品級 rPET、rPP，及托盒循環再生材料 客戶與應用：製瓶、食品包裝、片材及托盤加工供應鏈 化學纖維：功能性與高附加價值 產品聚焦：再生聚酯短纖、複合纖維及差異化、功能性材料 客戶與應用\n- 綠色材料事業群展望：推動新產能建設與產品品質升級 1 2 3 4 5 推動新產能建設，深化垂直整合 提升營運效率與經營管理能力 加速國際市場與品牌客戶開發 強化食品級再生材料技術與品質 深耕高附加價值產品 寶綠特-KY 6887 ｜ 法人說明會 18\n\n### 風險與不確定性\n- 營運彙總與評估；其中含有前瞻性 之論述、將受風險、不確定性及推論所影響，部分將超出我們的控制之外，實際結論可能與這些前瞻性論 述大為不同。 簡報中所提供之資訊（包含對未來之看法），並未明示或暗示地表達或保證其具有正確性、完整性及可靠 性；亦不代表本公司、產業狀況及後續重大發展之完整論述。 對未來之展望反映公司截至目前為止之看法，若有任何變更或調整時，本公司不負責隨時提供及更新。 本簡報及其內容未經本公司書面許可，任何第三者不得任意取用。\n\n### Q&A 與管理層口氣\n- 區域及產品占比為九月底在手訂單結構，非營收或客戶家數占比 --- page 13 --- 綠色工程事業群：市場環境與法規背景 中國大陸：市場規模領先，深化既有市 場布局 • 驅動因素：全球主要PET生產與消費市 場；十五五規劃持續推動資源循環利 用產業發展 印度：政策推動，拓展食品級rPET市場 機會 • 驅動因素：rPET使用比例目標提升； 食品級rPET法規及認證制度建立 非洲：回收基礎設施待完善，具備 長期開發潛力 • 驅動因素：\n- 05 --- page 7 --- 2026 年前三季度合併損益與同期比較 項目（新臺幣百萬元） 2026年 1–9月 2025年 1–9月 變化 營業收入 3,255.41 3,345.02 -2.7% 營業毛利 848.65 727.84 +16.6% 毛利率（%） 26.07% 21.76% +4.31pp 營業利益 227.42 183.53 +23.9% 稅前淨利 219.65 236.83 -7.25% 歸屬母公司淨利 12\n- 寶綠特-KY 6887 ｜ 法人說明會 06 --- page 8 --- 季度營運趨勢：2025／2026 年同期比較 寶綠特-KY 6887 ｜ 法人說明會 07 合併營收與毛利率 營業利益與營業利益率 14.24 10.24 8.978.58 15.25 8.73 0.00 5.00 10.00 15.00 20.00 Q1 Q2 Q3 2025 營收 2026 營收 1.48 0.21 0.15 -0.19 2.60 -0.14\n- 重點工作 交付與回款協調 協調生產與交付排程、客戶出貨款，改善出貨 進度 補充訂單來源 加強新案開發與簽約，充實在手訂單 應收帳款與合約管理 處理合約爭議與逾期款項，強化付款及履約管 理 印度境內外服務與供應鏈整合 整合印度境內及海外項目的安裝、調試與維護， 結合在地設備製造、污水處理設備採購及清洗 耗材開發，提升交付與服務能力 1 2 3 4 綠色工程部門損益 單位：新臺幣仟元／2026、2025 年前九月比較 --- page 12\n- page 19 --- 綠色材料事業群展望：推動新產能建設與產品品質升級 1 2 3 4 5 推動新產能建設，深化垂直整合 提升營運效率與經營管理能力 加速國際市場與品牌客戶開發 強化食品級再生材料技術與品質 深耕高附加價值產品 寶綠特-KY 6887 ｜ 法人說明會 18 --- page 20 --- 問答交流 Q&A 投資人資訊：www.bo-re-tech.group 投資人信箱：investor@bo-re-tech.com\n- 浙寶在手訂單概況與結構 寶綠特-KY 6887 ｜ 法人說明會 11 單位：新臺幣／截至 2026 年 9 月底 九月底在手訂單 22.60億元 區域分布 產品類型 1% 6% 10% 11% 72% 日本／臺灣地區 其他 中東 中國大陸 南亞 1% 2% 5% 12% 80% B to B（瓶到瓶） 備品備件 化纖線 單機 清洗線 金額依浙寶訂單管理資料統計，非經會計師核閱之財報數據；不等同已認列營收或未來營收、獲利保證。 區域及產品占比為九月底在手訂單結構，非營收或客戶家數占比\n\n### 評分利基點\n- 加分主因：區域及產品占比為九月底在手訂單結構，非營收或客戶家數占比 --- page 13 --- 綠色工程事業群：市場環境與法規背景 中國大陸：市場規模領先，深化既有市 場布局 • 驅動因素：全球主要PET生產與消費市 場；十五五規劃持續推動資源循環利 用產業發展 印度：政策推動，拓展食品級rPET市場 機會 • 驅動因素：rPET使用比例目標提升； 食品級rPET法規及認證制度建立 非洲：回收基礎設施待完善，具備 長期開發潛力 • 驅動因素：；重點工作 交付與回款協調 協調生產與交付排程、客戶出貨款，改善出貨 進度 補充訂單來源 加強新案開發與簽約，充實在手訂單 應收帳款與合約管理 處理合約爭議與逾期款項，強化付款及履約管 理 印度境內外服務與供應鏈整合 整合印度境內及海外項目的安裝、調試與維護， 結合在地設備製造、污水處理設備採購及清洗 耗材開發，提升交付與服務能力 1 2 3 4 綠色工程部門損益 單位：新臺幣仟元／2026、2025 年前九月比較 --- page 12；page 19 --- 綠色材料事業群展望：推動新產能建設與產品品質升級 1 2 3 4 5 推動新產能建設，深化垂直整合 提升營運效率與經營管理能力 加速國際市場與品牌客戶開發 強化食品級再生材料技術與品質 深耕高附加價值產品 寶綠特-KY 6887 ｜ 法人說明會 18 --- page 20 --- 問答交流 Q&A 投資人資訊：www.bo-re-tech.group 投資人信箱：investor@bo-re-tech.com。\n- 扣分或保留：營運彙總與評估；其中含有前瞻性 之論述、將受風險、不確定性及推論所影響，部分將超出我們的控制之外，實際結論可能與這些前瞻性論 述大為不同。 簡報中所提供之資訊（包含對未來之看法），並未明示或暗示地表達或保證其具有正確性、完整性及可靠 性；亦不代表本公司、產業狀況及後續重大發展之完整論述。 對未來之展望反映公司截至目前為止之看法，若有任何變更或調整時，本公司不負責隨時提供及更新。 本簡報及其內容未經本公司書面許可，任何第三者不得任意取用。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "7827",
+          "name": "漢康-KY創",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "宏遠證券總公司(台北市信義路四段236號7樓 703會議室)",
+          "topic": "本公司受邀參加宏遠證券舉辦之法人說明會。",
+          "companyWebsite": "https://www.hanchorbio.com/investors/shareholders/briefing/",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/782720261209M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/782720261209E001.pdf",
+          "mediaUrl": "https://youtu.be/bg5mHI4LqtM",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "© HanchorBio IncConfidential 116 自體免疫疾病為次世代B細胞清除平臺提供龐大且持續擴大的機會 爲什麽優先佈局自體免疫? 機會:龐大且持續成長的市場、經驗驗證的B細胞生物學以及廣泛的適應症潛力， 為HCB206創造具吸引力的機會 1. Strategic Marke Research. Autoimune Drugs Marke ReportUpdated Version 2026.2025. 2. Resarch Nester. Aurtoimune Disease Therapeu",
+            "2 © HanchorBio IncConfidential Forward-Looking Statements 通過參加會議或以任何形式獲取或閱讀本簡報，即表示您知悉並同意受以下條款與條件的約束 本簡報爲嚴格保密文件，僅供接收人內部使用未經HanchorBio（以下簡稱“HanchorBio”或“公司”）事先書面同意，不得將本材料的全部或部 分以複製、再製作、傳播、散佈、披露或提供給任何協力廠商等方式用於任何目的 本簡報僅用於提供資訊，不構成亦不應被解釋爲任何有關公司或其他實體的證券投資建議或買賣建議 本簡報未",
+            "5 © HanchorBio IncConfidential HCB301 臨床評估與下一步規劃 HanchorBio在 FDA 宣佈臨床試驗暫停前，即已啟動科學再評估，以深入瞭解安全性特徵並為未 來臨床開發提供依據 身為以科學為本的公司，我們的目標不僅是解除臨床試驗暫停， 更要為未來臨床開發建立科學穩健的基礎 01 臨床經驗 第一期試驗發現嚴重血小板減 少症（thrombocytopenia） ，同時觀察到初步臨床活性， 顯示有必要進行全面的效益風 險評估。 02 主動進行科學再評估 在試驗暫停前，Hanchor",
+            "7 © HanchorBio IncConfidential HCB301：明確盡快回覆FDA的行動方案與前進路徑 我們已制定明確行動計畫處理 HCB301，同時持續推進核心全球開發計畫 三項平行工作整合臨床證據、科學研究與法規要求，為未來開發決策提供指引 01 臨床資料分析 彙整臨床資料，評估安全性、初步活性與整體效 益風險 02 科學評估 針對研究臨床觀察所衍生的問題，進一步釐清科 學問題 03 臨床安全性評估 在效益風險脈絡下，檢視現有安全措施、病人入 組資格與適合的適應症 04 法規回應 整合證據並準備完整",
+            "11 © HanchorBio IncConfidential 公司帳上現金充足，銀行授信提供資金彈性 截至 2026 年第三季末 金額為新台幣 帳上現金 14.38 尚未動用銀行授信額度 25.78 董事長劉世高增持及延長持股閉鎖 約 1 億元買進逾千張 11 月 24 日公佈近一週買進情形，超過原訂 500 張目標。 自願延長閉鎖至少 6 個月 資料來源：所提供的第三季財務數據、漢康生技內部資訊 億元 億元",
+            "22 © HanchorBio IncConfidential OrbiMed× Vivo Capital：生技投資的合併與收購案例 代表案例 OrbiMed Vivo Capital 收購方 交易規模 投資回報 比較基準（每股美元 ） Pharmasset HCV 抗病毒 基金持股 — Gilead 2012 完成 110 億美元 30.4 × IPO 4.50 至收購137 IPO 價已調整拆股 Prometheus TL1A 抗體 基金持股 — Merck 2023 完成 108 億美元 10.5 × IPO",
+            "81 © HanchorBio IncConfidential 核心 適應症 下一個 開發機會 聚焦擴展 更廣泛 的機會 二線 GC/GEJ 主要價值驅動因素 註冊路徑： 最清晰的開發路徑 目前治療骨幹： ramucirumab + paclitaxel 治療方案 市場：US$4.7B → US$14.7B 二／三線 MSS CRC 胃腸道擴展 未滿足需求： 龐大的 IO 耐藥族群 聯合治療契合性： VEGF／EGFR／chemo 市場：US$12.4B → US$18.6B PD-1 後 HNSCC IO 耐藥擴",
+            "88 © HanchorBio IncConfidential HCB101 關鍵性註冊試驗啟動進度及未來規劃 第二線胃癌第 2b/3 期全球多區域臨床試驗（MRCT） 全球試驗布局 台灣 / 美國 / 日本 / 韓國 / 中國大陸 資料截至 2026 年 12 月 8 日。未來里程碑為規劃目標，實際時程及法規申請視臨床數據、主管機關溝通及試驗進度而定 2026 策略布局與試驗準備 2027 全球試驗執行與初步數據 2028 關鍵臨床與法規里程碑 Q2 已完成 完成美國 FDA 法規諮詢 Q3 已完成 完成初版試驗"
+          ],
+          "outlookTone": {
+            "label": "中性偏正面",
+            "score": 58,
+            "basis": "正向訊號 2、保守訊號 1"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加宏遠證券舉辦之法人說明會。",
+            "漢康生技 Orbimed 在台 唯一投資 150+位 碩博士專業人員 20+家 合夥人 --- page 22 --- 22 © HanchorBio IncConfidential OrbiMed× Vivo Capital：生技投資的合併與收購案例 代表案例 OrbiMed Vivo Capital 收購方 交易規模 投資回報 比較基準（每股美元 ） Pharmasset HCV 抗病毒 基金持股 — Gilead 2012 完成",
+            "12 Cohort 3A 合併 bevacizumab 與化療 Cohort 3B 合併 cetuximab 與化療 一線治療 (PD-1 抗體無效) CheckMate 9X8 隨機二期（以 MSS 為主）⁴ 加用 nivolumab 未顯著延長 PFS 兩組皆接受化療＋bevacizumab p = 0.30（整體試驗人群） 中位無惡化存活期（PFS） 加用 nivolumab 組 11.9 個月 對照組（未加用 nivolumab",
+            "2012,2012 215308 自體免疫疾病是致勝的正確領域 1 龐大且持續 成長的市場 2 強大且經驗驗證的 B 細胞生物學 3 持續存在的 未滿足需求 4 平臺 可擴展性 >1500 億美元 全球自體免疫 治療市場¹ 約 8% 年複合成長率 持續成長至 2030 年² B 細胞清除已在多種自 體免疫疾病中獲得臨床 驗證。³ 反應不完整 復發仍很常見 在許多自體免疫疾病中， 持久的疾病控制仍然 困難。⁴⁻⁵ 10+ 由 B 細胞驅動",
+            "page 147 --- 147 © HanchorBio IncConfidential 以內部研發增長和外部研發合作來 最大化平臺價值 FBDB 平臺引擎 加速管線擴展 最大化平臺價值 探索 驗 證 優 化 組裝 噬菌體展示 與篩選 人源化與 親和力 AI 蛋白質 設計 多特異性 設計 結構域 交換 Fc 效應 功能調節 長效回收 pH 開關 誘餌 FBDB 平臺 擴展內部管線 擴展外部管線 靶點識別 先導優化 臨床前開發 臨床開發",
+            "page 150 --- 150 © HanchorBio IncConfidential 公司概覽 橫跨亞洲、美國與歐洲的強 大執行能力支援全球開發 以臺灣上市公司爲基礎，結合國際開發能力推動全球執行 來源：HanchorBio投資人數據；證交所公司掛牌數據；HanchorBio新聞稿 2020 成立 TWSE: 7827 臺灣上市 ~160 員工人數 臨床階段 腫瘤與自體免疫 臺灣臺北 總部、藥物發現、制程開 發與 CMC 全球商務"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 7827 漢康-KY創 深度法說分析\n\n### 一頁結論\n- 展望評價：中性偏正面（58 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 2、保守訊號 1。\n- 判讀：方向偏正面，但管理層仍保留部分彈性，較適合追蹤接單、毛利率與下一季財測是否延續。 \n\n### 營運與財務重點\n- 2012,2012 215308 自體免疫疾病是致勝的正確領域 1 龐大且持續 成長的市場 2 強大且經驗驗證的 B 細胞生物學 3 持續存在的 未滿足需求 4 平臺 可擴展性 >1500 億美元 全球自體免疫 治療市場¹ 約 8% 年複合成長率 持續成長至 2030 年² B 細胞清除已在多種自 體免疫疾病中獲得臨床 驗證。³ 反應不完整 復發仍很常見 在許多自體免疫疾病中， 持久的疾病控制仍然 困難。⁴⁻⁵ 10+ 由 B 細胞驅動\n- © HanchorBio IncConfidential 116 自體免疫疾病為次世代B細胞清除平臺提供龐大且持續擴大的機會 爲什麽優先佈局自體免疫? 機會:龐大且持續成長的市場、經驗驗證的B細胞生物學以及廣泛的適應症潛力， 為HCB206創造具吸引力的機會 1. Strategic Marke Research. Autoimune Drugs Marke ReportUpdated Version 2026.2025. 2. Resarch Nester. Aurtoimune Disease Therapeu\n- 11 © HanchorBio IncConfidential 公司帳上現金充足，銀行授信提供資金彈性 截至 2026 年第三季末 金額為新台幣 帳上現金 14.38 尚未動用銀行授信額度 25.78 董事長劉世高增持及延長持股閉鎖 約 1 億元買進逾千張 11 月 24 日公佈近一週買進情形，超過原訂 500 張目標。 自願延長閉鎖至少 6 個月 資料來源：所提供的第三季財務數據、漢康生技內部資訊 億元 億元\n\n### 展望與成長利基\n- © HanchorBio IncConfidential 116 自體免疫疾病為次世代B細胞清除平臺提供龐大且持續擴大的機會 爲什麽優先佈局自體免疫? 機會:龐大且持續成長的市場、經驗驗證的B細胞生物學以及廣泛的適應症潛力， 為HCB206創造具吸引力的機會 1. Strategic Marke Research. Autoimune Drugs Marke ReportUpdated Version 2026.2025. 2. Resarch Nester. Aurtoimune Disease Therapeu\n- 2 © HanchorBio IncConfidential Forward-Looking Statements 通過參加會議或以任何形式獲取或閱讀本簡報，即表示您知悉並同意受以下條款與條件的約束 本簡報爲嚴格保密文件，僅供接收人內部使用未經HanchorBio（以下簡稱“HanchorBio”或“公司”）事先書面同意，不得將本材料的全部或部 分以複製、再製作、傳播、散佈、披露或提供給任何協力廠商等方式用於任何目的 本簡報僅用於提供資訊，不構成亦不應被解釋爲任何有關公司或其他實體的證券投資建議或買賣建議 本簡報未\n- 5 © HanchorBio IncConfidential HCB301 臨床評估與下一步規劃 HanchorBio在 FDA 宣佈臨床試驗暫停前，即已啟動科學再評估，以深入瞭解安全性特徵並為未 來臨床開發提供依據 身為以科學為本的公司，我們的目標不僅是解除臨床試驗暫停， 更要為未來臨床開發建立科學穩健的基礎 01 臨床經驗 第一期試驗發現嚴重血小板減 少症（thrombocytopenia） ，同時觀察到初步臨床活性， 顯示有必要進行全面的效益風 險評估。 02 主動進行科學再評估 在試驗暫停前，Hanchor\n- 7 © HanchorBio IncConfidential HCB301：明確盡快回覆FDA的行動方案與前進路徑 我們已制定明確行動計畫處理 HCB301，同時持續推進核心全球開發計畫 三項平行工作整合臨床證據、科學研究與法規要求，為未來開發決策提供指引 01 臨床資料分析 彙整臨床資料，評估安全性、初步活性與整體效 益風險 02 科學評估 針對研究臨床觀察所衍生的問題，進一步釐清科 學問題 03 臨床安全性評估 在效益風險脈絡下，檢視現有安全措施、病人入 組資格與適合的適應症 04 法規回應 整合證據並準備完整\n- 11 © HanchorBio IncConfidential 公司帳上現金充足，銀行授信提供資金彈性 截至 2026 年第三季末 金額為新台幣 帳上現金 14.38 尚未動用銀行授信額度 25.78 董事長劉世高增持及延長持股閉鎖 約 1 億元買進逾千張 11 月 24 日公佈近一週買進情形，超過原訂 500 張目標。 自願延長閉鎖至少 6 個月 資料來源：所提供的第三季財務數據、漢康生技內部資訊 億元 億元\n- 22 © HanchorBio IncConfidential OrbiMed× Vivo Capital：生技投資的合併與收購案例 代表案例 OrbiMed Vivo Capital 收購方 交易規模 投資回報 比較基準（每股美元 ） Pharmasset HCV 抗病毒 基金持股 — Gilead 2012 完成 110 億美元 30.4 × IPO 4.50 至收購137 IPO 價已調整拆股 Prometheus TL1A 抗體 基金持股 — Merck 2023 完成 108 億美元 10.5 × IPO\n- 81 © HanchorBio IncConfidential 核心 適應症 下一個 開發機會 聚焦擴展 更廣泛 的機會 二線 GC/GEJ 主要價值驅動因素 註冊路徑： 最清晰的開發路徑 目前治療骨幹： ramucirumab + paclitaxel 治療方案 市場：US$4.7B → US$14.7B 二／三線 MSS CRC 胃腸道擴展 未滿足需求： 龐大的 IO 耐藥族群 聯合治療契合性： VEGF／EGFR／chemo 市場：US$12.4B → US$18.6B PD-1 後 HNSCC IO 耐藥擴\n- 88 © HanchorBio IncConfidential HCB101 關鍵性註冊試驗啟動進度及未來規劃 第二線胃癌第 2b/3 期全球多區域臨床試驗（MRCT） 全球試驗布局 台灣 / 美國 / 日本 / 韓國 / 中國大陸 資料截至 2026 年 12 月 8 日。未來里程碑為規劃目標，實際時程及法規申請視臨床數據、主管機關溝通及試驗進度而定 2026 策略布局與試驗準備 2027 全球試驗執行與初步數據 2028 關鍵臨床與法規里程碑 Q2 已完成 完成美國 FDA 法規諮詢 Q3 已完成 完成初版試驗\n\n### 產品、客戶與市場位置\n- 2012,2012 215308 自體免疫疾病是致勝的正確領域 1 龐大且持續 成長的市場 2 強大且經驗驗證的 B 細胞生物學 3 持續存在的 未滿足需求 4 平臺 可擴展性 >1500 億美元 全球自體免疫 治療市場¹ 約 8% 年複合成長率 持續成長至 2030 年² B 細胞清除已在多種自 體免疫疾病中獲得臨床 驗證。³ 反應不完整 復發仍很常見 在許多自體免疫疾病中， 持久的疾病控制仍然 困難。⁴⁻⁵ 10+ 由 B 細胞驅動\n- page 147 --- 147 © HanchorBio IncConfidential 以內部研發增長和外部研發合作來 最大化平臺價值 FBDB 平臺引擎 加速管線擴展 最大化平臺價值 探索 驗 證 優 化 組裝 噬菌體展示 與篩選 人源化與 親和力 AI 蛋白質 設計 多特異性 設計 結構域 交換 Fc 效應 功能調節 長效回收 pH 開關 誘餌 FBDB 平臺 擴展內部管線 擴展外部管線 靶點識別 先導優化 臨床前開發 臨床開發\n- page 150 --- 150 © HanchorBio IncConfidential 公司概覽 橫跨亞洲、美國與歐洲的強 大執行能力支援全球開發 以臺灣上市公司爲基礎，結合國際開發能力推動全球執行 來源：HanchorBio投資人數據；證交所公司掛牌數據；HanchorBio新聞稿 2020 成立 TWSE: 7827 臺灣上市 ~160 員工人數 臨床階段 腫瘤與自體免疫 臺灣臺北 總部、藥物發現、制程開 發與 CMC 全球商務\n- © HanchorBio IncConfidential 116 自體免疫疾病為次世代B細胞清除平臺提供龐大且持續擴大的機會 爲什麽優先佈局自體免疫? 機會:龐大且持續成長的市場、經驗驗證的B細胞生物學以及廣泛的適應症潛力， 為HCB206創造具吸引力的機會 1. Strategic Marke Research. Autoimune Drugs Marke ReportUpdated Version 2026.2025. 2. Resarch Nester. Aurtoimune Disease Therapeu\n- 81 © HanchorBio IncConfidential 核心 適應症 下一個 開發機會 聚焦擴展 更廣泛 的機會 二線 GC/GEJ 主要價值驅動因素 註冊路徑： 最清晰的開發路徑 目前治療骨幹： ramucirumab + paclitaxel 治療方案 市場：US$4.7B → US$14.7B 二／三線 MSS CRC 胃腸道擴展 未滿足需求： 龐大的 IO 耐藥族群 聯合治療契合性： VEGF／EGFR／chemo 市場：US$12.4B → US$18.6B PD-1 後 HNSCC IO 耐藥擴\n- 88 © HanchorBio IncConfidential HCB101 關鍵性註冊試驗啟動進度及未來規劃 第二線胃癌第 2b/3 期全球多區域臨床試驗（MRCT） 全球試驗布局 台灣 / 美國 / 日本 / 韓國 / 中國大陸 資料截至 2026 年 12 月 8 日。未來里程碑為規劃目標，實際時程及法規申請視臨床數據、主管機關溝通及試驗進度而定 2026 策略布局與試驗準備 2027 全球試驗執行與初步數據 2028 關鍵臨床與法規里程碑 Q2 已完成 完成美國 FDA 法規諮詢 Q3 已完成 完成初版試驗\n\n### 風險與不確定性\n- 7 © HanchorBio IncConfidential HCB301：明確盡快回覆FDA的行動方案與前進路徑 我們已制定明確行動計畫處理 HCB301，同時持續推進核心全球開發計畫 三項平行工作整合臨床證據、科學研究與法規要求，為未來開發決策提供指引 01 臨床資料分析 彙整臨床資料，評估安全性、初步活性與整體效 益風險 02 科學評估 針對研究臨床觀察所衍生的問題，進一步釐清科 學問題 03 臨床安全性評估 在效益風險脈絡下，檢視現有安全措施、病人入 組資格與適合的適應症 04 法規回應 整合證據並準備完整\n- 22 © HanchorBio IncConfidential OrbiMed× Vivo Capital：生技投資的合併與收購案例 代表案例 OrbiMed Vivo Capital 收購方 交易規模 投資回報 比較基準（每股美元 ） Pharmasset HCV 抗病毒 基金持股 — Gilead 2012 完成 110 億美元 30.4 × IPO 4.50 至收購137 IPO 價已調整拆股 Prometheus TL1A 抗體 基金持股 — Merck 2023 完成 108 億美元 10.5 × IPO\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 加分主因：2012,2012 215308 自體免疫疾病是致勝的正確領域 1 龐大且持續 成長的市場 2 強大且經驗驗證的 B 細胞生物學 3 持續存在的 未滿足需求 4 平臺 可擴展性 >1500 億美元 全球自體免疫 治療市場¹ 約 8% 年複合成長率 持續成長至 2030 年² B 細胞清除已在多種自 體免疫疾病中獲得臨床 驗證。³ 反應不完整 復發仍很常見 在許多自體免疫疾病中， 持久的疾病控制仍然 困難。⁴⁻⁵ 10+ 由 B 細胞驅動；page 150 --- 150 © HanchorBio IncConfidential 公司概覽 橫跨亞洲、美國與歐洲的強 大執行能力支援全球開發 以臺灣上市公司爲基礎，結合國際開發能力推動全球執行 來源：HanchorBio投資人數據；證交所公司掛牌數據；HanchorBio新聞稿 2020 成立 TWSE: 7827 臺灣上市 ~160 員工人數 臨床階段 腫瘤與自體免疫 臺灣臺北 總部、藥物發現、制程開 發與 CMC 全球商務；© HanchorBio IncConfidential 116 自體免疫疾病為次世代B細胞清除平臺提供龐大且持續擴大的機會 爲什麽優先佈局自體免疫? 機會:龐大且持續成長的市場、經驗驗證的B細胞生物學以及廣泛的適應症潛力， 為HCB206創造具吸引力的機會 1. Strategic Marke Research. Autoimune Drugs Marke ReportUpdated Version 2026.2025. 2. Resarch Nester. Aurtoimune Disease Therapeu。\n- 扣分或保留：7 © HanchorBio IncConfidential HCB301：明確盡快回覆FDA的行動方案與前進路徑 我們已制定明確行動計畫處理 HCB301，同時持續推進核心全球開發計畫 三項平行工作整合臨床證據、科學研究與法規要求，為未來開發決策提供指引 01 臨床資料分析 彙整臨床資料，評估安全性、初步活性與整體效 益風險 02 科學評估 針對研究臨床觀察所衍生的問題，進一步釐清科 學問題 03 臨床安全性評估 在效益風險脈絡下，檢視現有安全措施、病人入 組資格與適合的適應症 04 法規回應 整合證據並準備完整；22 © HanchorBio IncConfidential OrbiMed× Vivo Capital：生技投資的合併與收購案例 代表案例 OrbiMed Vivo Capital 收購方 交易規模 投資回報 比較基準（每股美元 ） Pharmasset HCV 抗病毒 基金持股 — Gilead 2012 完成 110 億美元 30.4 × IPO 4.50 至收購137 IPO 價已調整拆股 Prometheus TL1A 抗體 基金持股 — Merck 2023 完成 108 億美元 10.5 × IPO。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 追蹤財務數字是否只是單季改善，或能延續成全年趨勢。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "8131",
+          "name": "福懋科",
+          "eventType": "法人說明會",
+          "time": "",
+          "location": "",
+          "topic": "",
+          "companyWebsite": "",
+          "chinesePdf": "",
+          "englishPdf": "",
+          "mediaUrl": "",
+          "mediaStatus": "未揭露",
+          "transcriptStatus": "缺影音",
+          "outlookBullets": [
+            "未從簡報或轉錄稿擷取到明確展望段落。"
+          ],
+          "outlookTone": {
+            "label": "中性觀望",
+            "score": 50,
+            "basis": "正向訊號 0、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "缺少可摘要的簡報文字或轉錄稿。"
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 8131 福懋科 深度法說分析\n\n### 一頁結論\n- 展望評價：中性觀望（50 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 0、保守訊號 0。\n- 判讀：目前資訊偏中性，正向題材與不確定因素並存，需等待更明確的量化指標。 \n\n### 營運與財務重點\n- 未使用 LLM 摘要，以下為程式抽取的初步重點。\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### 展望與成長利基\n- 未從簡報或轉錄稿擷取到明確展望段落。\n\n### 產品、客戶與市場位置\n- 尚未擷取到足夠的產品或市場資訊。\n\n### 風險與不確定性\n- 缺少可摘要的簡報文字或轉錄稿。\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 扣分或保留：缺少可摘要的簡報文字或轉錄稿。。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 留意保守訊號是否擴大，例如成本、需求遞延、區域調整或公司未量化的部分。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        },
+        {
+          "date": "2026-12-09",
+          "code": "8446",
+          "name": "華研",
+          "eventType": "法人說明會",
+          "time": "14:30",
+          "location": "台北市信義路四段236號7樓會議室",
+          "topic": "本公司受邀參加宏遠證券舉辦之法人說明會。",
+          "companyWebsite": "https://www.him.com.tw/about3.php?select_index=about6",
+          "chinesePdf": "https://mopsov.twse.com.tw/nas/STR/844620261208M001.pdf",
+          "englishPdf": "https://mopsov.twse.com.tw/nas/STR/844620261208E001.pdf",
+          "mediaUrl": "http://irconference.twse.com.tw/8446_17_20261209_ch.mp4",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
+          "outlookBullets": [
+            "公司簡介 產業概況 營運概況 財務績效 營運展望 2019 投資大慕影藝 《我們與惡的距離》 第54屆金鐘獎 獲獎 6 項 2019亞洲影藝 創意大獎 獲獎 2 項 2020 2022 2023 Karencici首張專輯 歌曲〈長期有效〉 榮獲2019金音獎 最佳節奏藍調單曲獎 ZZ世代 練習生徵選計劃 《做工的人》 第56屆金鐘獎 獲獎 4 項 2020亞洲影藝 創意大獎 獲獎 1 項 金曲獎提名最佳女歌手 《99% Angel 》 2022金音獎 最佳節奏藍調歌曲及專輯獎 與大慕影藝、凱擘影藝 、文策院共創大",
+            "公司簡介 產業概況 營運概況 財務績效 營運展望 2024 JUD陳泳希 林宥嘉第6張專輯 《王 Love, Lord》 babyMINT登RYM 華語專輯排行冠軍 曾沛慈加盟華研 動力火車 第11張專輯《結伴》 夢幻合作 林俊傑、告五人、玖壹壹 閻奕格獲頒 hito好聲音獎 babyMINT∞ 正式出道 〈Booooooring〉 大巨蛋首演 JUD陳泳希〈相濡以沫〉 入圍第59屆金鐘獎 戲劇類節目原創歌曲獎 《未來少女》榮獲 第59屆金鐘獎 綜藝節目獎",
+            "公司簡介 產業概況 營運概況 財務績效 營運展望 2026 Julia吳卓源 加盟華研 劉子絢榮獲 第31屆紅星大獎 最佳女主角獎 曾沛慈參加《乘風2026》 榮獲「年度總冠軍」 陳小霞《老翅膀》專輯 榮獲第37屆金曲獎 年度評審團獎 babyMINT Taiwan Beats 越南之夜 新男團L.O.O.O.P誕生 《我們與惡的距離II》 第61屆金鐘獎 獲獎 4 項",
+            "公司簡介 產業概況 營運概況 財務績效 營運展望 圖資來源：IFPI Global Music Report 2026",
+            "圖資來源：IFPI Global Music Report 2026 69.6% Streaming share of global revenue +8.0% Physical revenue growth +6.4% Global revenue growth +8.8% Growth in subscription streaming revenues 52.4% Subscription streaming share of revenue 837m Users of subscription accoun",
+            "公司簡介 產業概況 營運概況 財務績效 營運展望 文策院2024年臺灣文化內容產業調查報告 圖資來源：2024年臺灣文化內容產業調查報告(2026年7月發布) 2020～2024年臺灣音樂市場銷售概況",
+            "公司簡介 產業概況 營運概況 財務績效 營運展望 *YouTube觀看次數 知名資深唱作人 第21屆金曲獎「最佳作曲人」 第37屆金曲獎「評審團獎」 知名作品包含十年、魔鬼中的天使、 下一個天亮、他不愛我、約定、成全等 陳小霞 《天籟之戰2》總冠軍 鋼鐵直男外型搭配溫暖醇厚嗓音 耿斯漢 第2屆《超級星光大道》第6名 唱而優則演《終極》系列要角 第61屆金馬獎「最佳女配角」入圍 《乘風2026》年度總冠軍 曾沛慈",
+            "資深音樂製作人 第20屆、第22屆金曲獎「最佳單曲製作人」 第36屆金曲獎「最佳專輯製作人」入圍 最會說故事的金獎導演 第54屆金鐘獎《我們與惡的距離 》最佳導演 第58屆金鐘獎《人選之人-造浪者》最佳導演 第61屆金鐘獎《我們與惡的距離 II》戲劇節目導演獎 公司簡介 產業概況 營運概況 財務績效 營運展望 *YouTube觀看次數 DD52、《做工的人》嶄露頭角 《原子少年》《未來少女》主持人 林葦妮 王治平 林君陽"
+          ],
+          "outlookTone": {
+            "label": "中性偏正面",
+            "score": 64,
+            "basis": "正向訊號 2、保守訊號 0"
+          },
+          "summaryBullets": [
+            "未使用 LLM 摘要，以下為程式抽取的初步重點。",
+            "MOPS 擇要訊息：本公司受邀參加宏遠證券舉辦之法人說明會。",
+            "葛西瓦 JUD 陳泳希 / 音樂產房: 葉子(Live) 品妡、栩栩、丞妘 / I’m not perfect 鄭馥儀 / 樓梯間唱的歌 耿斯漢 / 浪人情歌 babyMINT / i 曾沛慈 /眼淚KTV feat.王霏霏、孟佳、 徐夢潔 李友廷 /Dream Light, HBO原創影 集《來！金來號！》 主題曲 高晨翔SHON / Shot I'd Never Miss〉 --- page 31 --- 近期作品 – 2026出版",
+            "9 --- page 2 --- 大 綱 一、公司 簡介 二、產業概 況 三、營運概況 四、財務績效 五、營運展望 --- page 3 --- 一、公司簡介 --- page 4 --- More Information 公司簡介 產業概況 營運概況 財務績效 營運展望 集團簡介 華研音樂經紀 股份有限公司 洗耳恭聽 股份有限公司 HIM International Music PTE LTD HIM International SD",
+            "展望未來，本公司將持續深耕華語音樂及影 視文創產業，並隨著AI科技發展及ESG永續潮流， 逐步將之整合至營運策略及理念，期許建構華人 世界最具影響力的文化創意內容平台，並長期提 升企業永續價值。",
+            "＋How 電視劇《還珠》片尾曲 郁可唯 / 紙星星 (電視劇《梟起青壤》 插曲) JUD陳泳希 首張迷你粵語EP / 都是自己拿來的 鄭馥儀 / 雨落下 《凶宅專賣店》 影集原聲帶 黃若欣 首張EP / 黃花 Plucked --- page 30 --- 近期作品 – 2026出版發行 公司簡介 產業概況 營運概況 財務績效 營運展望 郁可唯 / 一覺醒來 (《最親愛的陌生人》 電影宣傳曲) 動力火車 / I Need You 李友廷",
+            "page 53 --- 公司簡介 產業概況 營運概況 財務績效 營運展望 1."
+          ],
+          "financialBullets": [],
+          "riskBullets": [],
+          "qnaBullets": [],
+          "crossCheckBullets": [],
+          "sourceReport": "../法說整理/reports/ir_summary_2026-12-09.md",
+          "detailMarkdown": "## 8446 華研 深度法說分析\n\n### 一頁結論\n- 展望評價：中性偏正面（64 分）。\n- 資料基礎：本次尚未取得可用語音轉錄，評估主要依簡報與 MOPS 擇要訊息；若後續補入影音，分數與判讀可再更新。\n- 評分依據：正向訊號 2、保守訊號 0。\n- 判讀：方向偏正面，但管理層仍保留部分彈性，較適合追蹤接單、毛利率與下一季財測是否延續。 \n\n### 營運與財務重點\n- 未使用 LLM 摘要，以下為程式抽取的初步重點。\n- MOPS 擇要訊息：本公司受邀參加宏遠證券舉辦之法人說明會。\n- 葛西瓦 JUD 陳泳希 / 音樂產房: 葉子(Live) 品妡、栩栩、丞妘 / I’m not perfect 鄭馥儀 / 樓梯間唱的歌 耿斯漢 / 浪人情歌 babyMINT / i 曾沛慈 /眼淚KTV feat.王霏霏、孟佳、 徐夢潔 李友廷 /Dream Light, HBO原創影 集《來！金來號！》 主題曲 高晨翔SHON / Shot I'd Never Miss〉 --- page 31 --- 近期作品 – 2026出版\n- 9 --- page 2 --- 大 綱 一、公司 簡介 二、產業概 況 三、營運概況 四、財務績效 五、營運展望 --- page 3 --- 一、公司簡介 --- page 4 --- More Information 公司簡介 產業概況 營運概況 財務績效 營運展望 集團簡介 華研音樂經紀 股份有限公司 洗耳恭聽 股份有限公司 HIM International Music PTE LTD HIM International SD\n- 展望未來，本公司將持續深耕華語音樂及影 視文創產業，並隨著AI科技發展及ESG永續潮流， 逐步將之整合至營運策略及理念，期許建構華人 世界最具影響力的文化創意內容平台，並長期提 升企業永續價值。\n- ＋How 電視劇《還珠》片尾曲 郁可唯 / 紙星星 (電視劇《梟起青壤》 插曲) JUD陳泳希 首張迷你粵語EP / 都是自己拿來的 鄭馥儀 / 雨落下 《凶宅專賣店》 影集原聲帶 黃若欣 首張EP / 黃花 Plucked --- page 30 --- 近期作品 – 2026出版發行 公司簡介 產業概況 營運概況 財務績效 營運展望 郁可唯 / 一覺醒來 (《最親愛的陌生人》 電影宣傳曲) 動力火車 / I Need You 李友廷\n\n### 展望與成長利基\n- 公司簡介 產業概況 營運概況 財務績效 營運展望 2019 投資大慕影藝 《我們與惡的距離》 第54屆金鐘獎 獲獎 6 項 2019亞洲影藝 創意大獎 獲獎 2 項 2020 2022 2023 Karencici首張專輯 歌曲〈長期有效〉 榮獲2019金音獎 最佳節奏藍調單曲獎 ZZ世代 練習生徵選計劃 《做工的人》 第56屆金鐘獎 獲獎 4 項 2020亞洲影藝 創意大獎 獲獎 1 項 金曲獎提名最佳女歌手 《99% Angel 》 2022金音獎 最佳節奏藍調歌曲及專輯獎 與大慕影藝、凱擘影藝 、文策院共創大\n- 公司簡介 產業概況 營運概況 財務績效 營運展望 2024 JUD陳泳希 林宥嘉第6張專輯 《王 Love, Lord》 babyMINT登RYM 華語專輯排行冠軍 曾沛慈加盟華研 動力火車 第11張專輯《結伴》 夢幻合作 林俊傑、告五人、玖壹壹 閻奕格獲頒 hito好聲音獎 babyMINT∞ 正式出道 〈Booooooring〉 大巨蛋首演 JUD陳泳希〈相濡以沫〉 入圍第59屆金鐘獎 戲劇類節目原創歌曲獎 《未來少女》榮獲 第59屆金鐘獎 綜藝節目獎\n- 公司簡介 產業概況 營運概況 財務績效 營運展望 2026 Julia吳卓源 加盟華研 劉子絢榮獲 第31屆紅星大獎 最佳女主角獎 曾沛慈參加《乘風2026》 榮獲「年度總冠軍」 陳小霞《老翅膀》專輯 榮獲第37屆金曲獎 年度評審團獎 babyMINT Taiwan Beats 越南之夜 新男團L.O.O.O.P誕生 《我們與惡的距離II》 第61屆金鐘獎 獲獎 4 項\n- 公司簡介 產業概況 營運概況 財務績效 營運展望 圖資來源：IFPI Global Music Report 2026\n- 圖資來源：IFPI Global Music Report 2026 69.6% Streaming share of global revenue +8.0% Physical revenue growth +6.4% Global revenue growth +8.8% Growth in subscription streaming revenues 52.4% Subscription streaming share of revenue 837m Users of subscription accoun\n- 公司簡介 產業概況 營運概況 財務績效 營運展望 文策院2024年臺灣文化內容產業調查報告 圖資來源：2024年臺灣文化內容產業調查報告(2026年7月發布) 2020～2024年臺灣音樂市場銷售概況\n- 公司簡介 產業概況 營運概況 財務績效 營運展望 *YouTube觀看次數 知名資深唱作人 第21屆金曲獎「最佳作曲人」 第37屆金曲獎「評審團獎」 知名作品包含十年、魔鬼中的天使、 下一個天亮、他不愛我、約定、成全等 陳小霞 《天籟之戰2》總冠軍 鋼鐵直男外型搭配溫暖醇厚嗓音 耿斯漢 第2屆《超級星光大道》第6名 唱而優則演《終極》系列要角 第61屆金馬獎「最佳女配角」入圍 《乘風2026》年度總冠軍 曾沛慈\n- 資深音樂製作人 第20屆、第22屆金曲獎「最佳單曲製作人」 第36屆金曲獎「最佳專輯製作人」入圍 最會說故事的金獎導演 第54屆金鐘獎《我們與惡的距離 》最佳導演 第58屆金鐘獎《人選之人-造浪者》最佳導演 第61屆金鐘獎《我們與惡的距離 II》戲劇節目導演獎 公司簡介 產業概況 營運概況 財務績效 營運展望 *YouTube觀看次數 DD52、《做工的人》嶄露頭角 《原子少年》《未來少女》主持人 林葦妮 王治平 林君陽\n\n### 產品、客戶與市場位置\n- 展望未來，本公司將持續深耕華語音樂及影 視文創產業，並隨著AI科技發展及ESG永續潮流， 逐步將之整合至營運策略及理念，期許建構華人 世界最具影響力的文化創意內容平台，並長期提 升企業永續價值。\n- 公司簡介 產業概況 營運概況 財務績效 營運展望 2026 Julia吳卓源 加盟華研 劉子絢榮獲 第31屆紅星大獎 最佳女主角獎 曾沛慈參加《乘風2026》 榮獲「年度總冠軍」 陳小霞《老翅膀》專輯 榮獲第37屆金曲獎 年度評審團獎 babyMINT Taiwan Beats 越南之夜 新男團L.O.O.O.P誕生 《我們與惡的距離II》 第61屆金鐘獎 獲獎 4 項\n- 公司簡介 產業概況 營運概況 財務績效 營運展望 文策院2024年臺灣文化內容產業調查報告 圖資來源：2024年臺灣文化內容產業調查報告(2026年7月發布) 2020～2024年臺灣音樂市場銷售概況\n\n### 風險與不確定性\n- 本次摘要未擷取到明確風險或保守訊號。\n\n### Q&A 與管理層口氣\n- 本次摘要未擷取到明確 Q&A 或管理層口氣補充。\n\n### 評分利基點\n- 加分主因：葛西瓦 JUD 陳泳希 / 音樂產房: 葉子(Live) 品妡、栩栩、丞妘 / I’m not perfect 鄭馥儀 / 樓梯間唱的歌 耿斯漢 / 浪人情歌 babyMINT / i 曾沛慈 /眼淚KTV feat.王霏霏、孟佳、 徐夢潔 李友廷 /Dream Light, HBO原創影 集《來！金來號！》 主題曲 高晨翔SHON / Shot I'd Never Miss〉 --- page 31 --- 近期作品 – 2026出版；圖資來源：IFPI Global Music Report 2026 69.6% Streaming share of global revenue +8.0% Physical revenue growth +6.4% Global revenue growth +8.8% Growth in subscription streaming revenues 52.4% Subscription streaming share of revenue 837m Users of subscription accoun。\n- 可信度：尚缺語音轉錄，較難判斷管理層口氣、Q&A 細節與未寫在簡報中的展望。\n\n### 後續追蹤清單\n- 下一次更新優先比對本次展望是否落實為營收、毛利率或接單成長。 \n- 此評分是法說內容品質與展望強弱的閱讀輔助，不等同買賣建議。"
+        }
+      ]
+    },
     {
       "generatedAt": "2026-12-08T14:08:02.696Z",
       "queryDate": "2026-12-08",
