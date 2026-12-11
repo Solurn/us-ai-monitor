@@ -1,6 +1,76 @@
 window.selfReportHistory = {
   "items": [
     {
+      "generatedAt": "2026-12-11T22:42:44+08:00",
+      "queryDate": "2026-12-11",
+      "displayDate": "115年12月11日",
+      "checkedAt": "2026-12-11T22:42:44+08:00",
+      "checkedQueryDate": "2026-12-11",
+      "checkedDisplayDate": "115年12月11日",
+      "checkedCount": 2,
+      "checkedSkipped": {
+        "bond_subject": 1,
+        "missing_financials": 1,
+        "duplicate": 2,
+        "detail_error": 0
+      },
+      "count": 2,
+      "skipped": {
+        "bond_subject": 1,
+        "missing_financials": 1,
+        "duplicate": 2,
+        "detail_error": 0
+      },
+      "rows": [
+        {
+          "code": "7714",
+          "name": "創泓科技",
+          "market": "上櫃",
+          "announcement_date": "115/12/11",
+          "subject": "本公司有價證券近期多次達公布注意交易資訊標準， 故公告相關訊息，以利投資人區別暸解。",
+          "month_label": "單月",
+          "monthly_revenue": 194.18,
+          "monthly_pre_tax_income": 21.61,
+          "monthly_parent_income": 17.37,
+          "monthly_eps": 0.83,
+          "quarter_eps": 2.99,
+          "tax_margin_pct": 11.12884952106293,
+          "operating_margin_pct": 8.94530847667113,
+          "previous_quarter_monthly_eps": 0.9966666666666667,
+          "reference_quarter": "2026Q3",
+          "reference_tax_margin_pct": 12.41,
+          "reference_operating_margin_pct": 12.83,
+          "tax_margin_delta_pct": -1.2811504789370698,
+          "operating_margin_delta_pct": -3.88469152332887,
+          "detail_key": "otc:7714:20261211:141548:1"
+        },
+        {
+          "code": "7767",
+          "name": "仁大資訊",
+          "market": "上櫃",
+          "announcement_date": "115/12/11",
+          "subject": "本公司有價證券近期達公佈注意交易資訊標準， 故公告相關訊息，以利投資人區別暸解",
+          "month_label": "11月",
+          "monthly_revenue": 518.0,
+          "monthly_pre_tax_income": 31.0,
+          "monthly_parent_income": 25.0,
+          "monthly_eps": 0.83,
+          "quarter_eps": 1.03,
+          "tax_margin_pct": 5.984555984555985,
+          "operating_margin_pct": 4.826254826254826,
+          "previous_quarter_monthly_eps": 0.3433333333333333,
+          "reference_quarter": "2026Q3",
+          "reference_tax_margin_pct": 4.26,
+          "reference_operating_margin_pct": 4.31,
+          "tax_margin_delta_pct": 1.7245559845559848,
+          "operating_margin_delta_pct": 0.5162548262548263,
+          "detail_key": "otc:7767:20261211:144116:1"
+        }
+      ],
+      "image": "./assets/self-report/self-report-2026-12-11.png",
+      "source": "公開資訊觀測站 / CMoney 財務比率"
+    },
+    {
       "generatedAt": "2026-12-10T22:07:01+08:00",
       "queryDate": "2026-12-10",
       "displayDate": "115年12月10日",
@@ -2362,76 +2432,6 @@ window.selfReportHistory = {
         }
       ],
       "image": "./assets/self-report/self-report-2026-11-12.png",
-      "source": "公開資訊觀測站 / CMoney 財務比率"
-    },
-    {
-      "generatedAt": "2026-11-10T22:08:01+08:00",
-      "queryDate": "2026-11-10",
-      "displayDate": "115年11月10日",
-      "checkedAt": "2026-11-10T22:08:01+08:00",
-      "checkedQueryDate": "2026-11-10",
-      "checkedDisplayDate": "115年11月10日",
-      "checkedCount": 2,
-      "checkedSkipped": {
-        "bond_subject": 5,
-        "missing_financials": 0,
-        "duplicate": 0,
-        "detail_error": 0
-      },
-      "count": 2,
-      "skipped": {
-        "bond_subject": 5,
-        "missing_financials": 0,
-        "duplicate": 0,
-        "detail_error": 0
-      },
-      "rows": [
-        {
-          "code": "1416",
-          "name": "廣豐",
-          "market": "上市",
-          "announcement_date": "115/11/10",
-          "subject": "本公司有價證券於集中交易市場達公布注意交易資訊標準 故公布相關財務業務等重大訊息，以利投資人區別瞭解。",
-          "month_label": "單月",
-          "monthly_revenue": 50.72,
-          "monthly_pre_tax_income": 46.74,
-          "monthly_parent_income": 17.6,
-          "monthly_eps": 0.1,
-          "quarter_eps": 0.45,
-          "tax_margin_pct": 92.15299684542587,
-          "operating_margin_pct": 34.700315457413254,
-          "previous_quarter_monthly_eps": 0.15,
-          "reference_quarter": "2026Q2",
-          "reference_tax_margin_pct": 72.75,
-          "reference_operating_margin_pct": 8.39,
-          "tax_margin_delta_pct": 19.402996845425875,
-          "operating_margin_delta_pct": 26.310315457413253,
-          "detail_key": "sii:1416:20261110:160039:4"
-        },
-        {
-          "code": "2467",
-          "name": "志聖",
-          "market": "上市",
-          "announcement_date": "115/11/10",
-          "subject": "因本公司有價證券於集中交易市場達公布注意交易資訊標準， 故公布相關財務業務等重大訊息，以利投資人區別瞭解",
-          "month_label": "單月",
-          "monthly_revenue": 1013.0,
-          "monthly_pre_tax_income": 240.0,
-          "monthly_parent_income": 167.0,
-          "monthly_eps": 1.05,
-          "quarter_eps": 3.51,
-          "tax_margin_pct": 23.692003948667324,
-          "operating_margin_pct": 16.48568608094768,
-          "previous_quarter_monthly_eps": 1.17,
-          "reference_quarter": "2026Q3",
-          "reference_tax_margin_pct": 24.73,
-          "reference_operating_margin_pct": 20.09,
-          "tax_margin_delta_pct": -1.0379960513326765,
-          "operating_margin_delta_pct": -3.60431391905232,
-          "detail_key": "sii:2467:20261110:154939:1"
-        }
-      ],
-      "image": "./assets/self-report/self-report-2026-11-10.png",
       "source": "公開資訊觀測站 / CMoney 財務比率"
     }
   ]
