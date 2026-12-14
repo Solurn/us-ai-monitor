@@ -1,12 +1,12 @@
 window.irSummaryHistory = {
-  "generatedAt": "2026-12-11T14:45:24.483Z",
+  "generatedAt": "2026-12-14T13:11:52.071Z",
   "sourceRoot": "C:\\Users\\user\\Desktop\\Codex專案\\法說整理",
   "retentionDays": 30,
   "maxMeetingDate": "",
   "latestDate": "2026-12-11",
   "items": [
     {
-      "generatedAt": "2026-12-11T14:45:24.483Z",
+      "generatedAt": "2026-12-14T13:11:52.071Z",
       "queryDate": "2026-12-11",
       "displayDate": "2026-12-11",
       "count": 38,
@@ -1000,9 +1000,9 @@ window.irSummaryHistory = {
           "companyWebsite": "https://www.ch-forging.com.tw",
           "chinesePdf": "",
           "englishPdf": "",
-          "mediaUrl": "",
-          "mediaStatus": "缺影音",
-          "transcriptStatus": "缺影音",
+          "mediaUrl": "https://www.youtube.com/watch?v=VvMWBrkV-Lk",
+          "mediaStatus": "有影音",
+          "transcriptStatus": "未產生",
           "outlookBullets": [
             "未從簡報或轉錄稿擷取到明確展望段落。"
           ],
