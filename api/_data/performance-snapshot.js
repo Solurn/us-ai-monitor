@@ -1,181 +1,171 @@
 window.marketPerformanceSnapshot = {
-  "generatedAt": "2026-12-18T01:15:17.160Z",
+  "generatedAt": "2026-12-19T01:02:38.231Z",
   "lookbackLabel": "Recent 21 trading days",
   "scope": "US tickers only",
   "items": {
-    "US:ALAB": {
-      "asOf": "2026-12-16",
-      "pct": 2.50568716812284,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:AEHR": {
-      "asOf": "2026-12-16",
-      "pct": -4.609647891766158,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:AMAT": {
-      "asOf": "2026-12-16",
-      "pct": -12.947896103787473,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:ADBE": {
-      "asOf": "2026-12-16",
-      "pct": -18.17886228483867,
-      "provider": "Yahoo daily snapshot"
-    },
     "US:AMD": {
-      "asOf": "2026-12-16",
-      "pct": -9.881412448022592,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:AAOI": {
-      "asOf": "2026-12-16",
-      "pct": -26.37289611969432,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:AMKR": {
-      "asOf": "2026-12-16",
-      "pct": -9.016152022355358,
+      "asOf": "2026-12-17",
+      "pct": 0.7488903649603088,
       "provider": "Yahoo daily snapshot"
     },
     "US:AMZN": {
-      "asOf": "2026-12-16",
-      "pct": -2.894280005380092,
+      "asOf": "2026-12-17",
+      "pct": 0.5971452711897701,
       "provider": "Yahoo daily snapshot"
     },
-    "US:ANET": {
-      "asOf": "2026-12-16",
-      "pct": 9.138057933627778,
+    "US:ALAB": {
+      "asOf": "2026-12-17",
+      "pct": 12.386574054376958,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:AEHR": {
+      "asOf": "2026-12-17",
+      "pct": 10.595087384864058,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:ADBE": {
+      "asOf": "2026-12-17",
+      "pct": -14.052220621811031,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:AAOI": {
+      "asOf": "2026-12-17",
+      "pct": -17.64705733484774,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:AMKR": {
+      "asOf": "2026-12-17",
+      "pct": -1.4390539640195057,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:AMAT": {
+      "asOf": "2026-12-17",
+      "pct": -6.488561391992306,
       "provider": "Yahoo daily snapshot"
     },
     "US:ARM": {
-      "asOf": "2026-12-16",
-      "pct": -2.433595939078861,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:ASML": {
-      "asOf": "2026-12-16",
-      "pct": -5.496916809030976,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:AVGO": {
-      "asOf": "2026-12-16",
-      "pct": 8.18236331095042,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:APH": {
-      "asOf": "2026-12-16",
-      "pct": -2.4128326759390664,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:CARR": {
-      "asOf": "2026-12-16",
-      "pct": -4.993222581354863,
+      "asOf": "2026-12-17",
+      "pct": 5.022087760793706,
       "provider": "Yahoo daily snapshot"
     },
     "US:CDNS": {
-      "asOf": "2026-12-16",
-      "pct": -0.7109788131489411,
+      "asOf": "2026-12-17",
+      "pct": 4.948367065511737,
       "provider": "Yahoo daily snapshot"
     },
     "US:CEG": {
-      "asOf": "2026-12-16",
-      "pct": -9.293789735627838,
+      "asOf": "2026-12-17",
+      "pct": -0.014924662897288039,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:CARR": {
+      "asOf": "2026-12-17",
+      "pct": -4.247857206038995,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:ASML": {
+      "asOf": "2026-12-17",
+      "pct": 0.9464153942164808,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:AVGO": {
+      "asOf": "2026-12-17",
+      "pct": 13.890509614064314,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:ANET": {
+      "asOf": "2026-12-17",
+      "pct": 17.83606926648867,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:APH": {
+      "asOf": "2026-12-17",
+      "pct": 1.3619708056764455,
       "provider": "Yahoo daily snapshot"
     },
     "US:COHR": {
-      "asOf": "2026-12-16",
-      "pct": 27.306700246054827,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:CIEN": {
-      "asOf": "2026-12-16",
-      "pct": 8.487348996875017,
+      "asOf": "2026-12-17",
+      "pct": 36.2847359790247,
       "provider": "Yahoo daily snapshot"
     },
     "US:CRDO": {
-      "asOf": "2026-12-16",
-      "pct": -23.262366037634006,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:CRM": {
-      "asOf": "2026-12-16",
-      "pct": -27.02601920762117,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:CSCO": {
-      "asOf": "2026-12-16",
-      "pct": 27.115960424330606,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:DELL": {
-      "asOf": "2026-12-16",
-      "pct": 0.6707298380716584,
+      "asOf": "2026-12-17",
+      "pct": -13.561918493320418,
       "provider": "Yahoo daily snapshot"
     },
     "US:DDOG": {
-      "asOf": "2026-12-16",
-      "pct": 7.775079482790079,
+      "asOf": "2026-12-17",
+      "pct": 21.824678926168446,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:CRM": {
+      "asOf": "2026-12-17",
+      "pct": -18.1369514725492,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:CIEN": {
+      "asOf": "2026-12-17",
+      "pct": 12.502826235113721,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:DELL": {
+      "asOf": "2026-12-17",
+      "pct": 8.355277581942186,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:CSCO": {
+      "asOf": "2026-12-17",
+      "pct": 31.658080556330535,
       "provider": "Yahoo daily snapshot"
     },
     "US:ETN": {
-      "asOf": "2026-12-16",
-      "pct": -6.423656594271668,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:FLEX": {
-      "asOf": "2026-12-16",
-      "pct": 8.970586645337002,
+      "asOf": "2026-12-17",
+      "pct": -1.6107480975736936,
       "provider": "Yahoo daily snapshot"
     },
     "US:FN": {
-      "asOf": "2026-12-16",
-      "pct": 16.195618641067526,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:FIX": {
-      "asOf": "2026-12-16",
-      "pct": 9.011225671604238,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:GNRC": {
-      "asOf": "2026-12-16",
-      "pct": 17.686673146569216,
+      "asOf": "2026-12-17",
+      "pct": 24.864181021644164,
       "provider": "Yahoo daily snapshot"
     },
     "US:GOOGL": {
-      "asOf": "2026-12-16",
-      "pct": -6.245594651227603,
+      "asOf": "2026-12-17",
+      "pct": -0.0999281824049288,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:FLEX": {
+      "asOf": "2026-12-17",
+      "pct": 19.304968282009323,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:GNRC": {
+      "asOf": "2026-12-17",
+      "pct": 21.69519108246992,
       "provider": "Yahoo daily snapshot"
     },
     "US:GEV": {
-      "asOf": "2026-12-16",
-      "pct": 0.4583731637476259,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:GLW": {
-      "asOf": "2026-12-16",
-      "pct": -0.54629541401305,
+      "asOf": "2026-12-17",
+      "pct": 3.2426869681551445,
       "provider": "Yahoo daily snapshot"
     },
     "US:HPE": {
-      "asOf": "2026-12-16",
-      "pct": -4.7455424070322145,
+      "asOf": "2026-12-17",
+      "pct": 2.2998510952087683,
       "provider": "Yahoo daily snapshot"
     },
-    "US:INTC": {
-      "asOf": "2026-12-16",
-      "pct": -3.2810521989765853,
+    "US:GLW": {
+      "asOf": "2026-12-17",
+      "pct": 3.2261038518914305,
       "provider": "Yahoo daily snapshot"
     },
-    "US:INTU": {
-      "asOf": "2026-12-16",
-      "pct": -21.897784305119263,
+    "US:FIX": {
+      "asOf": "2026-12-17",
+      "pct": 10.091721006774057,
       "provider": "Yahoo daily snapshot"
     },
-    "US:JBL": {
-      "asOf": "2026-12-16",
-      "pct": 16.477557070042828,
+    "US:LITE": {
+      "asOf": "2026-12-17",
+      "pct": 24.903123292831427,
       "provider": "Yahoo daily snapshot"
     },
     "US:JNPR": {
@@ -183,149 +173,159 @@ window.marketPerformanceSnapshot = {
       "asOf": "",
       "provider": "Quote source unavailable"
     },
-    "US:JCI": {
-      "asOf": "2026-12-16",
-      "pct": -0.058446689217449777,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:LITE": {
-      "asOf": "2026-12-16",
-      "pct": 15.465201912345467,
-      "provider": "Yahoo daily snapshot"
-    },
     "US:LRCX": {
-      "asOf": "2026-12-16",
-      "pct": -12.313241231515915,
+      "asOf": "2026-12-17",
+      "pct": -5.2399299525340055,
       "provider": "Yahoo daily snapshot"
     },
     "US:KLAC": {
-      "asOf": "2026-12-16",
-      "pct": -2.1186460888543537,
+      "asOf": "2026-12-17",
+      "pct": 4.662427785689586,
       "provider": "Yahoo daily snapshot"
     },
-    "US:META": {
-      "asOf": "2026-12-16",
-      "pct": 8.221452755848354,
+    "US:INTC": {
+      "asOf": "2026-12-17",
+      "pct": 6.199025008428704,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:JBL": {
+      "asOf": "2026-12-17",
+      "pct": 26.431591161414886,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:JCI": {
+      "asOf": "2026-12-17",
+      "pct": 3.0736406671779792,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:INTU": {
+      "asOf": "2026-12-17",
+      "pct": -14.57963723477396,
       "provider": "Yahoo daily snapshot"
     },
     "US:MDB": {
-      "asOf": "2026-12-16",
-      "pct": -18.197024796253384,
+      "asOf": "2026-12-17",
+      "pct": -9.667479705703578,
       "provider": "Yahoo daily snapshot"
     },
-    "US:MKSI": {
-      "asOf": "2026-12-16",
-      "pct": 0.46481892824442256,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:MOD": {
-      "asOf": "2026-12-16",
-      "pct": 93.86441242559806,
+    "US:META": {
+      "asOf": "2026-12-17",
+      "pct": 13.723398023150105,
       "provider": "Yahoo daily snapshot"
     },
     "US:MRVL": {
-      "asOf": "2026-12-16",
-      "pct": 9.486786755799436,
+      "asOf": "2026-12-17",
+      "pct": 18.79117649321772,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:MOD": {
+      "asOf": "2026-12-17",
+      "pct": 95.18231330683365,
       "provider": "Yahoo daily snapshot"
     },
     "US:MSFT": {
-      "asOf": "2026-12-16",
-      "pct": -18.47525695354687,
+      "asOf": "2026-12-17",
+      "pct": -13.24272663570219,
       "provider": "Yahoo daily snapshot"
     },
     "US:MU": {
-      "asOf": "2026-12-16",
-      "pct": 11.511495681309942,
+      "asOf": "2026-12-17",
+      "pct": 20.688641276788125,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:MKSI": {
+      "asOf": "2026-12-17",
+      "pct": 5.415613516549178,
       "provider": "Yahoo daily snapshot"
     },
     "US:NOW": {
-      "asOf": "2026-12-16",
-      "pct": -23.608733456817372,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:NVDA": {
-      "asOf": "2026-12-16",
-      "pct": -21.045216305111676,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:NXT": {
-      "asOf": "2026-12-16",
-      "pct": -18.127863906154428,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:ONTO": {
-      "asOf": "2026-12-16",
-      "pct": -10.728261499207594,
+      "asOf": "2026-12-17",
+      "pct": -14.811627459874025,
       "provider": "Yahoo daily snapshot"
     },
     "US:PLTR": {
-      "asOf": "2026-12-16",
-      "pct": 14.071954242850019,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:ORCL": {
-      "asOf": "2026-12-16",
-      "pct": -5.600804747714257,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:PWR": {
-      "asOf": "2026-12-16",
-      "pct": 3.4323236923694913,
+      "asOf": "2026-12-17",
+      "pct": 24.425144410756943,
       "provider": "Yahoo daily snapshot"
     },
     "US:SMCI": {
-      "asOf": "2026-12-16",
-      "pct": -7.9504583161274445,
+      "asOf": "2026-12-17",
+      "pct": 5.3852575695036595,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:PWR": {
+      "asOf": "2026-12-17",
+      "pct": 9.018758930468893,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:ONTO": {
+      "asOf": "2026-12-17",
+      "pct": -2.6607268740318464,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:NXT": {
+      "asOf": "2026-12-17",
+      "pct": -3.7589251420133767,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:NVDA": {
+      "asOf": "2026-12-17",
+      "pct": -11.379133974930083,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:ORCL": {
+      "asOf": "2026-12-17",
+      "pct": 4.356523596722147,
       "provider": "Yahoo daily snapshot"
     },
     "US:QCOM": {
-      "asOf": "2026-12-16",
-      "pct": -6.711367951491322,
+      "asOf": "2026-12-17",
+      "pct": 0.8039817319325435,
       "provider": "Yahoo daily snapshot"
     },
     "US:SNPS": {
-      "asOf": "2026-12-16",
-      "pct": 2.2182967037792274,
+      "asOf": "2026-12-17",
+      "pct": 8.911390482041922,
       "provider": "Yahoo daily snapshot"
     },
     "US:SNOW": {
-      "asOf": "2026-12-16",
-      "pct": 0.10693226770922908,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:TEL": {
-      "asOf": "2026-12-16",
-      "pct": -4.34762188427068,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:TER": {
-      "asOf": "2026-12-16",
-      "pct": 2.4967695978062086,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:TSM": {
-      "asOf": "2026-12-16",
-      "pct": -10.724331771702863,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:UBER": {
-      "asOf": "2026-12-16",
-      "pct": -16.70238460281528,
+      "asOf": "2026-12-17",
+      "pct": 4.436867166131951,
       "provider": "Yahoo daily snapshot"
     },
     "US:VRT": {
-      "asOf": "2026-12-16",
-      "pct": -3.996392303656618,
+      "asOf": "2026-12-17",
+      "pct": -0.021008187822977843,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:UBER": {
+      "asOf": "2026-12-17",
+      "pct": -14.358374660607797,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:TER": {
+      "asOf": "2026-12-17",
+      "pct": 8.976003471638512,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:TSM": {
+      "asOf": "2026-12-17",
+      "pct": -0.7284036529801239,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:TEL": {
+      "asOf": "2026-12-17",
+      "pct": -0.9083589030130931,
       "provider": "Yahoo daily snapshot"
     },
     "US:TT": {
-      "asOf": "2026-12-16",
-      "pct": -4.443737669249554,
+      "asOf": "2026-12-17",
+      "pct": -3.94519845788505,
       "provider": "Yahoo daily snapshot"
     },
     "US:VST": {
-      "asOf": "2026-12-16",
-      "pct": 0.084511837167061,
+      "asOf": "2026-12-17",
+      "pct": 6.567045516253191,
       "provider": "Yahoo daily snapshot"
     }
   }
