@@ -1,5 +1,5 @@
 window.marketPerformanceSnapshot = {
-  "generatedAt": "2026-12-29T04:08:05.988Z",
+  "generatedAt": "2026-12-30T02:28:38.612Z",
   "lookbackLabel": "Recent 21 trading days",
   "scope": "US tickers only",
   "items": {
@@ -23,16 +23,6 @@ window.marketPerformanceSnapshot = {
       "pct": 9.724708480484638,
       "provider": "Yahoo daily snapshot"
     },
-    "US:AMD": {
-      "asOf": "2026-12-28",
-      "pct": 19.235033455241798,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:AMAT": {
-      "asOf": "2026-12-28",
-      "pct": -2.3105606435621717,
-      "provider": "Yahoo daily snapshot"
-    },
     "US:ANET": {
       "asOf": "2026-12-28",
       "pct": 43.11238159644389,
@@ -43,14 +33,29 @@ window.marketPerformanceSnapshot = {
       "pct": 8.100708840471954,
       "provider": "Yahoo daily snapshot"
     },
-    "US:AMKR": {
+    "US:AMD": {
       "asOf": "2026-12-28",
-      "pct": -2.717054424721144,
+      "pct": 19.235033455241798,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:AMAT": {
+      "asOf": "2026-12-28",
+      "pct": -2.3105606435621717,
       "provider": "Yahoo daily snapshot"
     },
     "US:ARM": {
       "asOf": "2026-12-28",
       "pct": 15.856604223503712,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:ASML": {
+      "asOf": "2026-12-28",
+      "pct": 7.599689400235002,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:AMKR": {
+      "asOf": "2026-12-28",
+      "pct": -2.717054424721144,
       "provider": "Yahoo daily snapshot"
     },
     "US:AMZN": {
@@ -63,19 +68,14 @@ window.marketPerformanceSnapshot = {
       "pct": 34.321616297681814,
       "provider": "Yahoo daily snapshot"
     },
-    "US:CARR": {
-      "asOf": "2026-12-28",
-      "pct": -6.048241268908407,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:ASML": {
-      "asOf": "2026-12-28",
-      "pct": 7.599689400235002,
-      "provider": "Yahoo daily snapshot"
-    },
     "US:CDNS": {
       "asOf": "2026-12-28",
       "pct": -5.585133576102385,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:CARR": {
+      "asOf": "2026-12-28",
+      "pct": -6.048241268908407,
       "provider": "Yahoo daily snapshot"
     },
     "US:CEG": {
@@ -83,14 +83,14 @@ window.marketPerformanceSnapshot = {
       "pct": 16.90751401975834,
       "provider": "Yahoo daily snapshot"
     },
-    "US:COHR": {
-      "asOf": "2026-12-28",
-      "pct": 28.446912107696143,
-      "provider": "Yahoo daily snapshot"
-    },
     "US:CIEN": {
       "asOf": "2026-12-28",
       "pct": 9.687386186770123,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:COHR": {
+      "asOf": "2026-12-28",
+      "pct": 28.446912107696143,
       "provider": "Yahoo daily snapshot"
     },
     "US:CRDO": {
@@ -103,14 +103,14 @@ window.marketPerformanceSnapshot = {
       "pct": -20.881297364549333,
       "provider": "Yahoo daily snapshot"
     },
-    "US:DDOG": {
-      "asOf": "2026-12-28",
-      "pct": 22.925749623568326,
-      "provider": "Yahoo daily snapshot"
-    },
     "US:CSCO": {
       "asOf": "2026-12-28",
       "pct": 40.33970406695337,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:DDOG": {
+      "asOf": "2026-12-28",
+      "pct": 22.925749623568326,
       "provider": "Yahoo daily snapshot"
     },
     "US:DELL": {
@@ -123,14 +123,14 @@ window.marketPerformanceSnapshot = {
       "pct": 7.86209977420577,
       "provider": "Yahoo daily snapshot"
     },
-    "US:FN": {
-      "asOf": "2026-12-28",
-      "pct": 20.372794796948032,
-      "provider": "Yahoo daily snapshot"
-    },
     "US:FLEX": {
       "asOf": "2026-12-28",
       "pct": 26.952244849648277,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:FN": {
+      "asOf": "2026-12-28",
+      "pct": 20.372794796948032,
       "provider": "Yahoo daily snapshot"
     },
     "US:ETN": {
@@ -143,9 +143,9 @@ window.marketPerformanceSnapshot = {
       "pct": 14.138465294471153,
       "provider": "Yahoo daily snapshot"
     },
-    "US:GNRC": {
+    "US:GLW": {
       "asOf": "2026-12-28",
-      "pct": 18.736212653312528,
+      "pct": 6.813649218485572,
       "provider": "Yahoo daily snapshot"
     },
     "US:GOOGL": {
@@ -153,9 +153,9 @@ window.marketPerformanceSnapshot = {
       "pct": 6.246795011834362,
       "provider": "Yahoo daily snapshot"
     },
-    "US:GLW": {
+    "US:GNRC": {
       "asOf": "2026-12-28",
-      "pct": 6.813649218485572,
+      "pct": 18.736212653312528,
       "provider": "Yahoo daily snapshot"
     },
     "US:HPE": {
@@ -168,16 +168,6 @@ window.marketPerformanceSnapshot = {
       "pct": 7.288410716056548,
       "provider": "Yahoo daily snapshot"
     },
-    "US:INTU": {
-      "asOf": "2026-12-28",
-      "pct": 3.0178169329429796,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:JNPR": {
-      "pct": null,
-      "asOf": "",
-      "provider": "Quote source unavailable"
-    },
     "US:JBL": {
       "asOf": "2026-12-28",
       "pct": 30.57771311189072,
@@ -187,6 +177,16 @@ window.marketPerformanceSnapshot = {
       "asOf": "2026-12-28",
       "pct": 4.051281156994048,
       "provider": "Yahoo daily snapshot"
+    },
+    "US:INTU": {
+      "asOf": "2026-12-28",
+      "pct": 3.0178169329429796,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:JNPR": {
+      "pct": null,
+      "asOf": "",
+      "provider": "Quote source unavailable"
     },
     "US:KLAC": {
       "asOf": "2026-12-28",
@@ -228,11 +228,6 @@ window.marketPerformanceSnapshot = {
       "pct": 86.11559836860553,
       "provider": "Yahoo daily snapshot"
     },
-    "US:MU": {
-      "asOf": "2026-12-28",
-      "pct": 24.118088942307693,
-      "provider": "Yahoo daily snapshot"
-    },
     "US:MSFT": {
       "asOf": "2026-12-28",
       "pct": -5.347699075608822,
@@ -248,6 +243,11 @@ window.marketPerformanceSnapshot = {
       "pct": -4.989950968493616,
       "provider": "Yahoo daily snapshot"
     },
+    "US:MU": {
+      "asOf": "2026-12-28",
+      "pct": 24.118088942307693,
+      "provider": "Yahoo daily snapshot"
+    },
     "US:NXT": {
       "asOf": "2026-12-28",
       "pct": 11.769826058867434,
@@ -258,24 +258,19 @@ window.marketPerformanceSnapshot = {
       "pct": 1.6555365695971873,
       "provider": "Yahoo daily snapshot"
     },
-    "US:ORCL": {
-      "asOf": "2026-12-28",
-      "pct": 13.313440697650423,
-      "provider": "Yahoo daily snapshot"
-    },
     "US:PLTR": {
       "asOf": "2026-12-28",
       "pct": 26.425827956519864,
       "provider": "Yahoo daily snapshot"
     },
+    "US:ORCL": {
+      "asOf": "2026-12-28",
+      "pct": 13.313440697650423,
+      "provider": "Yahoo daily snapshot"
+    },
     "US:PWR": {
       "asOf": "2026-12-28",
       "pct": 18.333430476671566,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:SMCI": {
-      "asOf": "2026-12-28",
-      "pct": 14.671815335263375,
       "provider": "Yahoo daily snapshot"
     },
     "US:QCOM": {
@@ -293,14 +288,14 @@ window.marketPerformanceSnapshot = {
       "pct": 3.786811937240569,
       "provider": "Yahoo daily snapshot"
     },
+    "US:SMCI": {
+      "asOf": "2026-12-28",
+      "pct": 14.671815335263375,
+      "provider": "Yahoo daily snapshot"
+    },
     "US:TEL": {
       "asOf": "2026-12-28",
       "pct": 4.629283498537074,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:TER": {
-      "asOf": "2026-12-28",
-      "pct": 7.499412736194769,
       "provider": "Yahoo daily snapshot"
     },
     "US:TSM": {
@@ -308,14 +303,19 @@ window.marketPerformanceSnapshot = {
       "pct": 1.6620910504977044,
       "provider": "Yahoo daily snapshot"
     },
+    "US:TER": {
+      "asOf": "2026-12-28",
+      "pct": 7.499412736194769,
+      "provider": "Yahoo daily snapshot"
+    },
+    "US:TT": {
+      "asOf": "2026-12-28",
+      "pct": -2.401606567254355,
+      "provider": "Yahoo daily snapshot"
+    },
     "US:VRT": {
       "asOf": "2026-12-28",
       "pct": 8.196347184679848,
-      "provider": "Yahoo daily snapshot"
-    },
-    "US:UBER": {
-      "asOf": "2026-12-28",
-      "pct": -8.274299909608633,
       "provider": "Yahoo daily snapshot"
     },
     "US:VST": {
@@ -323,9 +323,9 @@ window.marketPerformanceSnapshot = {
       "pct": 21.983189800055403,
       "provider": "Yahoo daily snapshot"
     },
-    "US:TT": {
+    "US:UBER": {
       "asOf": "2026-12-28",
-      "pct": -2.401606567254355,
+      "pct": -8.274299909608633,
       "provider": "Yahoo daily snapshot"
     }
   }
